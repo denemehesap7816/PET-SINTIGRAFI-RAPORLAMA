@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f7fb">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <title>Sintigrafi · İfade Kütüphanesi</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./library.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <button id="home" class="brand">
+      <img src="./icon-192.png" width="42" height="42" alt="">
+      <span><strong>Sintigrafi</strong><small>Raporlama kütüphanesi</small></span>
+    </button>
+    <nav id="systems" aria-label="Kütüphane bölümleri"></nav>
+  </aside>
+  <main>
+    <header class="toolbar">
+      <label class="search" id="search-box">
+        <input id="search" type="search" placeholder="Kütüphanede ara…" aria-label="Kütüphanede ara" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <button id="favorites" class="favorite-toggle">Favoriler</button>
+    </header>
+    <div class="content" id="content"></div>
+  </main>
+  <dialog id="editor">
+    <form method="dialog">
+      <div class="dialog-head"><h2>İfadeyi düzenle</h2><button value="close" class="icon-button" aria-label="Kapat">✕</button></div>
+      <label for="draft" id="draft-label"></label>
+      <textarea id="draft" rows="8" autocomplete="off" spellcheck="false"></textarea>
+      <button type="button" id="copy-draft" class="primary">Metni kopyala</button>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
