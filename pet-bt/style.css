@@ -87,3 +87,7 @@ textarea{display:block;margin:8px 0 12px;resize:vertical}
 }
 @media(max-width:355px){.favorite-toggle svg{display:none}}
 .card footer a{display:inline-flex;align-items:center;min-height:36px;color:var(--accent);text-underline-offset:2px}
+.menu-options details{border-top:1px solid var(--line)}
+.menu-options summary{cursor:pointer;padding:12px 0;font-size:14px;color:var(--accent)}
+.menu-choices{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 12px}
+.menu-choices .chip{min-height:44px;max-width:100%;white-space:normal;text-align:left}

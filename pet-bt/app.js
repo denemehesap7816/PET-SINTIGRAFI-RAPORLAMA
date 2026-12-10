@@ -169,7 +169,7 @@ function card(item) {
     link.setAttribute('aria-label', item.source.label + ' kılavuz kaynağı');
     attribution.append(link);
   } else {
-    attribution.textContent = 'PDF s. ' + item.page;
+    attribution.textContent = (item.edition || 'PDF') + ' s. ' + item.page;
   }
   footer.append(attribution);
   node.append(footer);
@@ -237,6 +237,23 @@ function renderGenerator() {
   content.append(panel, reference);
 }
 
+function renderMenuOptions() {
+  const panel = element('section', 'panel menu-options');
+  panel.append(element('h2', '', 'Tanımlama ve anatomi seçenekleri'));
+  for (const [label, options] of Object.entries(library.menuOptions)) {
+    const group = element('details');
+    const choices = element('div', 'menu-choices');
+    group.append(element('summary', '', label), choices);
+    group.addEventListener('toggle', () => {
+      if (group.open && !choices.childElementCount) {
+        choices.append(...options.map(option => button('chip', option, '', () => copy(option, label))));
+      }
+    });
+    panel.append(group);
+  }
+  content.append(panel);
+}
+
 function render() {
   content.replaceChildren();
   const terms = folded(search.value).trim().split(/\s+/).filter(Boolean);
@@ -288,6 +305,7 @@ function render() {
     if (block.notes.length) region.append(element('p', 'note', block.notes.join(' ')));
     content.append(region);
   }
+  if (section.id === 14) renderMenuOptions();
 }
 
 render();
