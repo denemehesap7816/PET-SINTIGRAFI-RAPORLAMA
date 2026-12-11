@@ -89,3 +89,12 @@ textarea{display:block;margin:8px 0 12px;resize:vertical}
 .sources{padding-left:22px;line-height:1.55}
 .sources li{margin:8px 0}
 .sources a{color:var(--accent)}
+.phrase-group{margin-top:22px}
+.phrase-group>h3{margin:0 0 10px;font-size:16px;color:var(--accent)}
+.exam-options summary{cursor:pointer;padding:9px 0;color:var(--accent)}
+.exam-options>summary{font-weight:650}
+.exam-options>details{border-top:1px solid var(--line)}
+.option-field{margin:8px 0 14px}
+.option-field h3{margin:0 0 6px;font-size:14px}
+.option-choices{display:flex;flex-wrap:wrap;gap:6px}
+.option-choices .secondary{min-height:44px;max-width:100%;text-align:left;overflow-wrap:anywhere}

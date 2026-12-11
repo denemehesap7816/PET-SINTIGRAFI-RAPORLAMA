@@ -248,6 +248,216 @@ const library = {
               "label": "Sonuç - skar ve iskemi",
               "text": "(...) bölgede skar lehine fiks defekt ve komşuluğunda indüklenebilir iskemi bulguları mevcuttur.",
               "page": 6
+            },
+            {
+              "label": "Bazal inferior iskemi",
+              "text": "Bazal inferior segmentte stresle ortaya çıkan, istirahatte normale dönen sınırlı perfüzyon defekti izlenmiştir.",
+              "page": 8,
+              "id": "1.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Apikoanterior iskemi",
+              "text": "Apikal anterior segment ve apeks düzeyinde stres görüntülerinde belirginleşen perfüzyon azalması mevcuttur.",
+              "page": 8,
+              "id": "1.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Anterolateral iskemi",
+              "text": "Bazal ve mid anterolateral segmentlerde istirahat görüntülerinde düzelen perfüzyon defekti izlenmiştir.",
+              "page": 8,
+              "id": "1.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "İnferolateral skar",
+              "text": "Mid ve bazal inferolateral segmentlerde fiks defekte eşlik eden sistolik kalınlaşma kaybı mevcuttur.",
+              "page": 8,
+              "id": "1.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Apikal skar",
+              "text": "Apeks ve komşu apikal segmentlerde kalıcı perfüzyon azalması ile bölgesel akinezi izlenmiştir.",
+              "page": 8,
+              "id": "1.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Fiks defekt, hareket korunmuş",
+              "text": "Fiks perfüzyon azalması izlenen segmentlerde sistolik duvar kalınlaşması korunmuştur; atenüasyon olasılığı ön plandadır.",
+              "page": 8,
+              "id": "1.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Küçük reversibl defekt",
+              "text": "Sol ventrikül miyokardının sınırlı bir alanını ilgilendiren hafif şiddette reversibl perfüzyon defekti mevcuttur.",
+              "page": 8,
+              "id": "1.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Geniş iskemi",
+              "text": "Birden fazla komşu segmenti kapsayan geniş yayılımlı, orta-ileri şiddette reversibl perfüzyon defekti izlenmiştir.",
+              "page": 8,
+              "id": "1.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Fiks komponent baskın",
+              "text": "Perfüzyon defektinin büyük kısmı istirahatte devam etmekte, yalnızca periferinde sınırlı reversibilite izlenmektedir.",
+              "page": 8,
+              "id": "1.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Reversibl komponent baskın",
+              "text": "Stres defektinin büyük kısmı istirahatte düzelmekte olup küçük bir rezidüel fiks komponent mevcuttur.",
+              "page": 8,
+              "id": "1.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Stres TPD",
+              "text": "Stres toplam perfüzyon defisiti (TPD) % (...), istirahat TPD % (...) olarak hesaplanmıştır.",
+              "page": 8,
+              "id": "1.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "İskemik yük",
+              "text": "Yazılım temelli analizde reversibl perfüzyon defektinin sol ventrikül miyokardına oranı % (...) olarak hesaplanmıştır.",
+              "page": 9,
+              "id": "1.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Stres sonrası stunning",
+              "text": "Stres sonrasında (...) segmentlerde istirahate göre yeni gelişen hareket ve kalınlaşma azalması izlenmiştir; postiskemik disfonksiyon olasılığı mevcuttur.",
+              "page": 9,
+              "id": "1.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Paradoksal septum",
+              "text": "Septal segmentlerde paradoksal hareket izlenmekte olup perfüzyon ve klinik ile birlikte değerlendirilmelidir.",
+              "page": 9,
+              "id": "1.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Küçük ventrikül",
+              "text": "Sol ventrikül kavitesi küçük olup otomatik ESV ve EF ölçümleri küçük kalp etkisinden etkilenmiş olabilir.",
+              "page": 9,
+              "id": "1.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "Hacim karşılaştırması",
+              "text": "Önceki incelemeye göre EDV (...) mL'den (...) mL'ye değişmiştir; aynı yöntemle elde edilen ölçümler karşılaştırılmıştır.",
+              "page": 9,
+              "id": "1.1-v2-16",
+              "edition": "V2"
+            },
+            {
+              "label": "Hiperdinamik fonksiyon",
+              "text": "Sol ventrikül sistolik boşalması artmış görünümde olup ölçülen LVEF % (...)'dir; küçük kavite etkisi dikkate alınmıştır.",
+              "page": 9,
+              "id": "1.1-v2-17",
+              "edition": "V2"
+            },
+            {
+              "label": "Prone düzelme",
+              "text": "Supin görüntülerde inferior duvarda izlenen defekt prone görüntülerde kaybolmaktadır; pozisyona bağlı atenüasyon lehinedir.",
+              "page": 9,
+              "id": "1.1-v2-18",
+              "edition": "V2"
+            },
+            {
+              "label": "Prone persistan",
+              "text": "İnferior duvar defekti prone seride de izlenmekte olup salt pozisyonel atenüasyonla açıklanamamaktadır.",
+              "page": 9,
+              "id": "1.1-v2-19",
+              "edition": "V2"
+            },
+            {
+              "label": "AC yeni defekt",
+              "text": "Yalnızca atenüasyon düzeltilmiş seride ortaya çıkan (...) defekti emisyon-BT hizalanması yönünden incelenmiştir.",
+              "page": 9,
+              "id": "1.1-v2-20",
+              "edition": "V2"
+            },
+            {
+              "label": "Meme pozisyonu değişikliği",
+              "text": "Stres ve rest arasındaki meme dokusu pozisyon farklılığı anterior duvarda yalancı reversibiliteye neden olmuş olabilir.",
+              "page": 9,
+              "id": "1.1-v2-21",
+              "edition": "V2"
+            },
+            {
+              "label": "Barsak süperpozisyonu",
+              "text": "İnferior duvar komşuluğundaki yoğun intestinal aktivite nedeniyle bu segmentlerde perfüzyon değerlendirmesi sınırlıdır.",
+              "page": 9,
+              "id": "1.1-v2-22",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstrakardiyak odak",
+              "text": "Görüntü alanına giren (...) lokalizasyonunda beklenmedik fokal radyofarmasötik tutulumu izlenmiştir; anatomik korelasyon önerilir.",
+              "page": 9,
+              "id": "1.1-v2-23",
+              "edition": "V2"
+            },
+            {
+              "label": "Stres EKG uyumsuzluğu",
+              "text": "Perfüzyon görüntülerinde belirgin iskemi izlenmemesine rağmen stres EKG'sinde (...) saptanmıştır; klinik bütünlük içinde yorumlanmalıdır.",
+              "page": 9,
+              "id": "1.1-v2-24",
+              "edition": "V2"
+            },
+            {
+              "label": "Farmakolojik stres",
+              "text": "Farmakolojik stres sırasında gözlenen semptomlar (...), hemodinamik yanıt (...) ve EKG değişiklikleri (...) olarak kaydedilmiştir.",
+              "page": 9,
+              "id": "1.1-v2-25",
+              "edition": "V2"
+            },
+            {
+              "label": "Kafein etkisi",
+              "text": "Yakın zamanda metilksantin tüketimi bildirilmiş olup vazodilatör stres yanıtı ve test duyarlılığı etkilenmiş olabilir.",
+              "page": 9,
+              "id": "1.1-v2-26",
+              "edition": "V2"
+            },
+            {
+              "label": "Stres-only",
+              "text": "Stres görüntüleri normal perfüzyon ve korunmuş fonksiyon ile uyumlu olduğundan uygulanan stres-only protokolünde rest görüntüleme yapılmamıştır.",
+              "page": 9,
+              "id": "1.1-v2-27",
+              "edition": "V2"
+            },
+            {
+              "label": "Rest-only",
+              "text": "Yalnızca istirahat perfüzyonu değerlendirilmiş olup indüklenebilir iskemi hakkında yorum yapılamamaktadır.",
+              "page": 9,
+              "id": "1.1-v2-28",
+              "edition": "V2"
+            },
+            {
+              "label": "İnterval iskemi azalması",
+              "text": "Önceki çalışmaya kıyasla reversibl defektin yaygınlığı azalmış, fiks komponent belirgin değişiklik göstermemiştir.",
+              "page": 9,
+              "id": "1.1-v2-29",
+              "edition": "V2"
+            },
+            {
+              "label": "Yeni koroner alan",
+              "text": "Önceki incelemede normal perfüzyon gösteren (...) segmentlerde yeni reversibl defekt gelişmiştir.",
+              "page": 10,
+              "id": "1.1-v2-30",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -305,6 +515,48 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgede korunmuş miyokard canlılığı lehine bulgular izlenmiştir; revaskülarizasyon yararı klinik ve anatomik verilerle birlikte değerlendirilmelidir.",
               "page": 7
+            },
+            {
+              "label": "Geç dolum",
+              "text": "Erken görüntülerde ileri derecede azalmış aktivite gösteren (...) segmentte geç görüntülerde kısmi dolum izlenmiştir.",
+              "page": 10,
+              "id": "1.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezidüel aktivite",
+              "text": "Fiks görünümlü defekt içerisinde düşük düzeyde rezidüel aktivite mevcuttur; canlı doku tamamen dışlanamaz.",
+              "page": 10,
+              "id": "1.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterojen canlılık",
+              "text": "(...) duvarda canlılık lehine redistribüsyon gösteren segmentlerin yanı sıra kalıcı ileri defekt gösteren segmentler bulunmaktadır.",
+              "page": 10,
+              "id": "1.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç çekim eksikliği",
+              "text": "Planlanan geç redistribüsyon görüntüleri elde edilemediğinden canlılık değerlendirmesi tamamlanamamıştır.",
+              "page": 11,
+              "id": "1.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Düşük sayım",
+              "text": "Geç görüntülerin düşük sayım istatistiği küçük rezidüel canlı doku alanlarının değerlendirilmesini kısıtlamaktadır.",
+              "page": 11,
+              "id": "1.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Fonksiyon uyumsuzluğu",
+              "text": "Duvar hareket bozukluğu bulunan segmentlerde nispeten korunmuş Tl-201 tutulumu izlenmektedir.",
+              "page": 11,
+              "id": "1.2-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -379,6 +631,48 @@ const library = {
               "label": "Sonuç",
               "text": "Sol ventrikül sistolik fonksiyonu korunmuştur/azalmıştır (LVEF: % ...).",
               "page": 7
+            },
+            {
+              "label": "Sağ ventrikül fonksiyonu",
+              "text": "Uygun görüntüleme ve analiz koşullarında sağ ventrikül ejeksiyon fraksiyonu % (...) olarak ölçülmüştür.",
+              "page": 11,
+              "id": "1.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Ventriküler asenkroni",
+              "text": "Faz analizinde sol ventrikül kasılma zamanlamasında heterojenite izlenmiştir.",
+              "page": 11,
+              "id": "1.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Antineoplastik tedavi takibi",
+              "text": "Önceki MUGA'da % (...) olan LVEF güncel çalışmada % (...) olup (...) yüzde puan değişim göstermiştir.",
+              "page": 12,
+              "id": "1.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Arka plan ROI",
+              "text": "Sol atriyal aktivitenin ventrikül ROI'sine süperpozisyonu ejeksiyon fraksiyonu ölçümünü etkileyebilir.",
+              "page": 12,
+              "id": "1.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Aritmi etkisi",
+              "text": "Düzensiz R-R intervalleri nedeniyle kabul edilen siklus sayısı azalmış ve fonksiyon analizi sınırlanmıştır.",
+              "page": 12,
+              "id": "1.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Yetersiz ayrım",
+              "text": "Septal düzlemde sağ ve sol ventrikül kan havuzları yeterince ayrıştırılamadığından LVEF ölçüm güvenilirliği azalmıştır.",
+              "page": 12,
+              "id": "1.3-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -461,6 +755,69 @@ const library = {
               "label": "Sonuç - koşullu",
               "text": "Monoklonal protein araştırmasının (serum serbest hafif zincirleri, serum ve idrar immünfiksasyonu) negatif olması ve uygun klinik/görüntüleme bulguları varlığında ATTR kardiyak amiloidozu lehine değerlendirilir.",
               "page": 8
+            },
+            {
+              "label": "Planar pozitif, SPECT negatif",
+              "text": "Planar projeksiyonda kardiyak silüet üzerinde aktivite izlenmekle birlikte SPECT/BT'de miyokardiyal lokalizasyon doğrulanmamıştır.",
+              "page": 13,
+              "id": "1.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Kan havuzu baskın",
+              "text": "Sol ventrikül kavitesi içinde persistan kan havuzu aktivitesi izlenmiş olup miyokard tutulumu güvenilir biçimde derecelendirilememiştir.",
+              "page": 13,
+              "id": "1.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Fokal miyokard aktivitesi",
+              "text": "Miyokardın (...) segmentinde sınırlı fokal tutulum mevcuttur; yakın dönem miyokard hasarı dahil alternatif nedenler göz önünde bulundurulmalıdır.",
+              "page": 13,
+              "id": "1.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kaburga süperpozisyonu",
+              "text": "Kardiyak silüet üzerindeki aktivitenin SPECT/BT'de komşu kostaya ait olduğu belirlenmiştir.",
+              "page": 13,
+              "id": "1.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Grade 1 belirsizliği",
+              "text": "Miyokard tutulumu kemik aktivitesinden düşük düzeyde olup ATTR açısından kesin tanısal değildir.",
+              "page": 13,
+              "id": "1.4-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Monoklonal protein varlığı",
+              "text": "Miyokard tutulumu izlenmekle birlikte monoklonal protein araştırmasının anormal olması nedeniyle AL/ATTR ayrımı sintigrafi ile yapılamaz.",
+              "page": 13,
+              "id": "1.4-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Monoklonal tarama eksik",
+              "text": "Sintigrafik bulgular ATTR lehine olmakla birlikte serum serbest hafif zincir ve serum/idrar immünfiksasyon sonuçları olmadan nonbiyopsi tanısı konulamaz.",
+              "page": 13,
+              "id": "1.4-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "H/CL kısıtlılığı",
+              "text": "Planar H/CL oranı (...) olarak ölçülmüştür; kan havuzu ve kostal aktivite etkisi nedeniyle tek başına tanısal kabul edilmemiştir.",
+              "page": 13,
+              "id": "1.4-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif, klinik şüphe yüksek",
+              "text": "Miyokardda anlamlı kemik ajanı tutulumu saptanmamıştır; erken hastalık, bazı ATTR varyantları veya AL amiloidoz dışlanamaz.",
+              "page": 13,
+              "id": "1.4-v2-09",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -523,6 +880,41 @@ const library = {
               "label": "Sonuç",
               "text": "Kardiyak sempatik innervasyonun azaldığını düşündüren sintigrafik bulgular izlenmiştir.",
               "page": 9
+            },
+            {
+              "label": "Erken-geç oran",
+              "text": "Erken H/M oranı (...), geç H/M oranı (...) olarak hesaplanmıştır; kullanılan kolimatör ve yöntemle ilişkili referanslar esas alınmıştır.",
+              "page": 14,
+              "id": "1.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Bölgesel denervasyon",
+              "text": "SPECT görüntülerinde (...) duvarında diğer miyokard segmentlerine göre belirgin MIBG tutulum azalması izlenmiştir.",
+              "page": 14,
+              "id": "1.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Perfüzyon-innervasyon uyumsuzluğu",
+              "text": "Korunmuş perfüzyon gösteren (...) segmentte MIBG tutulumu azalmıştır; sempatik innervasyon bozukluğu lehinedir.",
+              "page": 14,
+              "id": "1.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Düşük geç sayım",
+              "text": "Geç görüntülerde miyokard sınırları düşük sayım nedeniyle güçlükle seçilmektedir.",
+              "page": 14,
+              "id": "1.5-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "İlaç interferansı",
+              "text": "MIBG biyodağılımını etkileyebilecek ilaç kullanımı nedeniyle sempatik innervasyon değerlendirmesi sınırlıdır.",
+              "page": 14,
+              "id": "1.5-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -771,6 +1163,195 @@ const library = {
               "label": "Sonuç - pozitif",
               "text": "(...) lokalizasyonlarında kemik metastazı lehine osteoblastik aktivite artışları izlenmiştir.",
               "page": 11
+            },
+            {
+              "label": "Kafa kubbesi",
+              "text": "Kalvaryum (...) kesiminde fokal artmış osteoblastik aktivite izlenmiştir; BT morfolojisi ile birlikte değerlendirilmelidir.",
+              "page": 17,
+              "id": "2.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hiperostozis frontalis",
+              "text": "Frontal kemik iç tabulasına uyan simetrik aktivite artışı hiperostozis frontalis ile uyumludur.",
+              "page": 17,
+              "id": "2.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Mandibula dental",
+              "text": "Mandibula alveoler arkında izlenen fokal aktivite artışı odontojenik süreçler ile ilişkili olabilir.",
+              "page": 17,
+              "id": "2.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kosta seri odakları",
+              "text": "Ardışık kostalarda aynı aks üzerinde sıralanan fokal tutulumlar travmatik fraktür paterni lehinedir.",
+              "page": 17,
+              "id": "2.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Kostovertebral eklem",
+              "text": "Kostovertebral bileşke düzeylerinde dejeneratif nitelikte aktivite artışları izlenmiştir.",
+              "page": 17,
+              "id": "2.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Kostokondral tutulum",
+              "text": "Anterior kostokondral bileşkede sınırlı aktivite artışı nonspesifik olup travma/inflamasyon ile ilişkili olabilir.",
+              "page": 17,
+              "id": "2.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Sternotomi",
+              "text": "Sternal orta hatta sternotomi hattına uyan lineer artmış osteoblastik aktivite izlenmiştir.",
+              "page": 17,
+              "id": "2.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Skapula",
+              "text": "(...) skapula korpusunda fokal aktivite artışı mevcuttur; SPECT/BT ile lokalizasyon önerilir.",
+              "page": 17,
+              "id": "2.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Vertebra son plak",
+              "text": "(...) vertebra komşu son plaklarında aktivite artışının BT'deki disk dejenerasyonu ile örtüştüğü izlenmiştir.",
+              "page": 17,
+              "id": "2.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Faset tutulum",
+              "text": "(...) seviyesinde unilateral faset eklemine lokalize artmış osteoblastik aktivite izlenmiştir.",
+              "page": 17,
+              "id": "2.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Pedikül",
+              "text": "(...) vertebra pedikülünde eklem yüzlerinden bağımsız fokal aktivite artışı mevcuttur; metastatik süreç açısından şüphelidir.",
+              "page": 17,
+              "id": "2.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Sakral yetmezlik",
+              "text": "Sakral alalarda bilateral vertikal ve korpusta transvers aktivite artışı yetmezlik fraktürü paterni ile uyumludur.",
+              "page": 17,
+              "id": "2.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Pubik ramus",
+              "text": "(...) pubik ramusta fraktür hattına uyan fokal artmış aktivite izlenmiştir.",
+              "page": 17,
+              "id": "2.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Sakroiliak dejenerasyon",
+              "text": "Sakroiliak eklemlerin inferior kesimlerinde BT'deki dejeneratif değişikliklerle örtüşen aktivite artışı mevcuttur.",
+              "page": 18,
+              "id": "2.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Asetabular tutulum",
+              "text": "(...) asetabulum tavanında eklem yüzüne komşu artmış osteoblastik aktivite izlenmiştir.",
+              "page": 18,
+              "id": "2.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "Femur boynu",
+              "text": "(...) femur boynunda fokal aktivite artışı mevcuttur; yük taşıyan bölgede yapısal risk açısından anatomik değerlendirme önerilir.",
+              "page": 18,
+              "id": "2.1-v2-16",
+              "edition": "V2"
+            },
+            {
+              "label": "Stres reaksiyonu",
+              "text": "Tibia diafizinde kortikal sınırlı uzanan aktivite artışı stres reaksiyonu/fraktürü ile ilişkili olabilir.",
+              "page": 18,
+              "id": "2.1-v2-17",
+              "edition": "V2"
+            },
+            {
+              "label": "Shin splint",
+              "text": "Tibia posteromedial korteksi boyunca uzun segment lineer aktivite artışı medial tibial stres sendromu lehinedir.",
+              "page": 18,
+              "id": "2.1-v2-18",
+              "edition": "V2"
+            },
+            {
+              "label": "Avasküler nekroz",
+              "text": "Femur başında santral aktivite azalması ve çevresel artış izlenmiş olup osteonekroz açısından MRG korelasyonu önerilir.",
+              "page": 18,
+              "id": "2.1-v2-19",
+              "edition": "V2"
+            },
+            {
+              "label": "Subkondral tutulum",
+              "text": "(...) eklemde subkondral alana lokalize fokal tutulum BT'deki osteoartritik değişikliklerle örtüşmektedir.",
+              "page": 18,
+              "id": "2.1-v2-20",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterotopik ossifikasyon",
+              "text": "Periartiküler yumuşak dokuda BT'de ossifikasyonla örtüşen radyofarmasötik tutulumu izlenmiştir.",
+              "page": 18,
+              "id": "2.1-v2-21",
+              "edition": "V2"
+            },
+            {
+              "label": "Entezopati",
+              "text": "Büyük trokanter/kalkaneus tendon yapışma bölgesine uyan aktivite artışı entezopatik değişiklikler lehinedir.",
+              "page": 18,
+              "id": "2.1-v2-22",
+              "edition": "V2"
+            },
+            {
+              "label": "Renal aktivite azlığı",
+              "text": "İskelette yaygın yoğun aktiviteye eşlik eden böbrek görüntülenmesinde azalma mevcuttur; süperscan paterni değerlendirilmelidir.",
+              "page": 18,
+              "id": "2.1-v2-23",
+              "edition": "V2"
+            },
+            {
+              "label": "Metabolik kemik paterni",
+              "text": "Kalvaryum, mandibula ve periartiküler alanlarda simetrik yaygın artmış aktivite metabolik kemik hastalığı açısından korelasyon gerektirir.",
+              "page": 18,
+              "id": "2.1-v2-24",
+              "edition": "V2"
+            },
+            {
+              "label": "Osteolitik soğuk odak",
+              "text": "BT'de tanımlanan litik lezyonda belirgin osteoblastik aktivite artışı izlenmemiştir; sintigrafik negatiflik metastazı dışlamaz.",
+              "page": 18,
+              "id": "2.1-v2-25",
+              "edition": "V2"
+            },
+            {
+              "label": "Flare olasılığı",
+              "text": "Tedavi sonrası mevcut kemik odaklarında artan aktivite, eşlik eden morfolojik iyileşme ile birlikte osteoblastik onarım (flare) ile ilişkili olabilir.",
+              "page": 18,
+              "id": "2.1-v2-26",
+              "edition": "V2"
+            },
+            {
+              "label": "Yeni skleroz",
+              "text": "Önceki BT'de litik olan lezyonda skleroz gelişimi ve kemik ajanı tutulumu izlenmiştir; tedavi yanıtı diğer bulgularla birlikte değerlendirilmelidir.",
+              "page": 18,
+              "id": "2.1-v2-27",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -851,6 +1432,62 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgede aktif osseöz süreç lehine üç faz pozitifliği izlenmiştir; osteomiyelit ayrımı klinik, MRG ve gerektiğinde işaretli lökosit sintigrafisi ile yapılmalıdır.",
               "page": 12
+            },
+            {
+              "label": "Erken hiperemi, geç negatif",
+              "text": "Perfüzyon ve kan havuzu fazlarında artmış aktivite izlenmekle birlikte geç kemik fazında fokal osseöz artış saptanmamıştır.",
+              "page": 19,
+              "id": "2.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç faz baskın",
+              "text": "Erken fazlarda belirgin hiperemi olmaksızın geç görüntülerde fokal osteoblastik aktivite artışı izlenmiştir.",
+              "page": 19,
+              "id": "2.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Yumuşak doku yayılımı",
+              "text": "Kan havuzu fazında osseöz sınırları aşan diffüz aktivite artışı mevcuttur; geç fazda fokal kemik tutulumu eşlik etmemektedir.",
+              "page": 19,
+              "id": "2.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Ülser komşuluğu",
+              "text": "Ülser lokalizasyonuna komşu kemikte üç fazda artış izlenmiştir; osteomiyelit açısından ileri korelasyon gereklidir.",
+              "page": 19,
+              "id": "2.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Charcot paterni",
+              "text": "Orta ayak eklemleri boyunca periartiküler multifokal üç fazlı artış izlenmiştir; nöropatik artropati ile enfeksiyon ayrımı sınırlıdır.",
+              "page": 20,
+              "id": "2.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "İskemik ayak",
+              "text": "Distal ekstremitede erken faz aktivitesi belirgin düşük olup enfeksiyonun sintigrafik dışlanması kısıtlıdır.",
+              "page": 20,
+              "id": "2.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "CRPS erken",
+              "text": "Distal ekstremitede periartiküler ağırlıklı yaygın kan havuzu ve geç faz artışı CRPS ile ilişkili olabilir.",
+              "page": 20,
+              "id": "2.2-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "CRPS geç",
+              "text": "Periartiküler aktivite asimetrisi izlenmekle birlikte bulgu tek başına CRPS tanısı koydurmaz.",
+              "page": 20,
+              "id": "2.2-v2-08",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -930,6 +1567,62 @@ const library = {
               "label": "Sonuç",
               "text": "(...) komponent çevresinde aktif kemik remodelingini gösteren artmış osteoblastik aktivite izlenmiştir; mekanik ve enfeksiyöz nedenler klinik/radyolojik verilerle değerlendirilmelidir.",
               "page": 13
+            },
+            {
+              "label": "Femoral stem ucu",
+              "text": "Femoral komponent distal ucu çevresinde fokal artmış osteoblastik aktivite mevcuttur.",
+              "page": 21,
+              "id": "2.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Asetabular komponent",
+              "text": "Asetabular komponent üst kenarında kemik-protez arayüzüne lokalize aktivite artışı izlenmiştir.",
+              "page": 21,
+              "id": "2.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Tibial plato",
+              "text": "Tibial komponent medial plato komşuluğunda fokal artmış aktivite mevcuttur; mekanik yüklenme açısından değerlendirilebilir.",
+              "page": 21,
+              "id": "2.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Patellar tutulum",
+              "text": "Patellada izlenen belirgin aktivite artışı patellofemoral yüklenme/dejenerasyonla ilişkili olabilir.",
+              "page": 21,
+              "id": "2.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Arayüz boyunca tutulum",
+              "text": "Komponent çevresindeki lineer aktivite artışı BT'de izlenen radyolüsen arayüz ile örtüşmektedir; gevşeme açısından şüphelidir.",
+              "page": 21,
+              "id": "2.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Çimentolu komponent",
+              "text": "Çimento-kemik arayüzünde fokal tutulum artışı mevcuttur; önceki görüntüleme ve cerrahi tarih ile korelasyon gerekir.",
+              "page": 21,
+              "id": "2.3-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Postoperatif remodelling",
+              "text": "Cerrahi sonrası beklenebilecek yaygın periprostetik remodelling aktivitesi izlenmiştir; enfeksiyon ve gevşeme tek başına bu bulguyla ayrılmaz.",
+              "page": 21,
+              "id": "2.3-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Metal etkisi",
+              "text": "Metal kaynaklı BT artefaktı komponent çevresindeki ince kemik morfolojisinin değerlendirilmesini kısıtlamaktadır.",
+              "page": 21,
+              "id": "2.3-v2-08",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1082,6 +1775,111 @@ const library = {
               "label": "Sonuç - nodüler",
               "text": "(...) lobda hiperfonksiyone/hipofonksiyone nodüler alan izlenmiştir; USG ve TSH ile birlikte değerlendirilmesi önerilir.",
               "page": 15
+            },
+            {
+              "label": "Diffüz simetrik artış",
+              "text": "Her iki lob ve istmusta homojen artmış perteknetat tutulumu izlenmiştir; biyokimyasal hipertiroidi varlığında Graves lehinedir.",
+              "page": 23,
+              "id": "3.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Piramidal lob",
+              "text": "İstmustan superiora uzanan fonksiyone tiroid dokusu piramidal lob ile uyumludur.",
+              "page": 23,
+              "id": "3.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Sağ lob dominant",
+              "text": "Sağ lob boyutları sol loba göre artmış olup aktivite dağılımı heterojen karakterdedir.",
+              "page": 23,
+              "id": "3.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "İstmus nodülü",
+              "text": "İstmus düzeyinde çevre tiroid dokusuna göre azalmış tutulum gösteren nodüler alan izlenmiştir.",
+              "page": 23,
+              "id": "3.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Alt pol sıcak nodül",
+              "text": "(...) lob alt polünde çevre parankime göre artmış radyofarmasötik tutulumu gösteren nodüler alan mevcuttur.",
+              "page": 23,
+              "id": "3.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Nodül dışı baskılanma",
+              "text": "Hiperkaptan nodül dışında kalan tiroid parankiminde belirgin tutulum baskılanması izlenmiştir.",
+              "page": 23,
+              "id": "3.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Baskılanmamış sıcak nodül",
+              "text": "Artmış tutulum gösteren nodül komşuluğundaki tiroid dokusunda aktivite devam etmektedir.",
+              "page": 23,
+              "id": "3.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Mikst nodüler patern",
+              "text": "Her iki lobda farklı derecelerde artmış ve azalmış tutulum gösteren nodüler alanlar izlenmektedir.",
+              "page": 23,
+              "id": "3.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Fotopenik merkez",
+              "text": "Nodüler aktivite artışının santralinde fotopenik alan izlenmiştir; kistik/nekrotik komponent açısından USG korelasyonu önerilir.",
+              "page": 23,
+              "id": "3.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Retrosternal uzanım",
+              "text": "Tiroid alt polünden toraks girişine uzanan aktivite izlenmiş olup substernal uzanım açısından anatomik görüntüleme önerilir.",
+              "page": 23,
+              "id": "3.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Hemitroidektomi",
+              "text": "(...) lob operasyon lojunda fonksiyone tiroid dokusu izlenmemiştir; karşı lobda aktivite tutulumu mevcuttur.",
+              "page": 24,
+              "id": "3.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Ektopik lingual",
+              "text": "Dil kökü düzeyinde tiroid dokusu ile ilişkili olabilecek perteknetat tutulumu izlenmiştir; anatomik doğrulama önerilir.",
+              "page": 24,
+              "id": "3.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Tiroglossal trakt",
+              "text": "Orta hatta tiroid lojunun superiorunda fokal tutulum izlenmiştir; fonksiyone tiroglossal kanal kalıntısı ayırıcı tanıdadır.",
+              "page": 24,
+              "id": "3.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Düşük tutulum, klinik",
+              "text": "Biyokimyasal tirotoksikoza karşın tiroid bezinde ileri derecede azalmış tutulum izlenmiştir; destrüktif tiroidit, iyot yükü ve ilaç etkisi değerlendirilmelidir.",
+              "page": 24,
+              "id": "3.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Perteknetat-iyot uyumsuzluğu",
+              "text": "Perteknetat ile artmış tutulum gösteren nodülün iyot organifikasyonu bu inceleme ile değerlendirilemez.",
+              "page": 24,
+              "id": "3.1-v2-15",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1137,6 +1935,48 @@ const library = {
               "label": "Tedavi planlama",
               "text": "Ölçülen (...) saat uptake değeri % (...) olup aktivite planlaması için klinik ve tiroid hacmi ile birlikte kullanılabilir.",
               "page": 15
+            },
+            {
+              "label": "Erken ve geç ölçüm",
+              "text": "Radyoiyot uptake değerleri (...) ve (...) saatlerde sırasıyla % (...) ve % (...) olarak ölçülmüştür.",
+              "page": 24,
+              "id": "3.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hızlı turnover",
+              "text": "Erken uptake değerinin geç uptake değerinden yüksek olduğu izlenmiştir; hızlanmış iyot turnover'ı ile ilişkili olabilir.",
+              "page": 25,
+              "id": "3.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Düşük uptake ve iyot",
+              "text": "Yakın dönem iyotlu kontrast maruziyeti nedeniyle düşük uptake sonucunun yorumlanması sınırlıdır.",
+              "page": 25,
+              "id": "3.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Antitiroid ilaç etkisi",
+              "text": "Antitiroid ilaç kesilme süresi ve kullanımı uptake değerinin biyolojik yorumunda dikkate alınmalıdır.",
+              "page": 25,
+              "id": "3.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç ölçüm eksik",
+              "text": "Planlanan geç uptake ölçümü elde edilemediğinden tedavi dozimetresi için gerekli veri tamamlanamamıştır.",
+              "page": 25,
+              "id": "3.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Referans belirsizliği",
+              "text": "Uptake değeri % (...) olup laboratuvarın zaman ve yönteme özgü referans aralığıyla yorumlanmalıdır.",
+              "page": 25,
+              "id": "3.2-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1233,6 +2073,76 @@ const library = {
               "label": "Pozitif sonuç",
               "text": "(...) lokalizasyonunda hiperfonksiyone paratiroid dokusu (adenom olası) lehine sintigrafik bulgu izlenmiştir.",
               "page": 16
+            },
+            {
+              "label": "Üst paratiroid lokalizasyonu",
+              "text": "(...) tiroid lobu üst pol posteriorunda geç görüntülerde persistan sestamibi tutulumu gösteren nodül izlenmiştir.",
+              "page": 26,
+              "id": "3.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Alt paratiroid lokalizasyonu",
+              "text": "(...) tiroid lobu alt pol inferiorunda tiroid parankiminden ayrı persistan aktivite odağı mevcuttur.",
+              "page": 26,
+              "id": "3.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Trakeoözofageal oluk",
+              "text": "(...) trakeoözofageal olukta SPECT/BT ile lokalize edilen fokal persistan tutulum izlenmiştir.",
+              "page": 26,
+              "id": "3.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "İntratiroidal olasılık",
+              "text": "Tiroid parankimi içerisinde persistan sestamibi tutulumu izlenmiştir; intratiroidal paratiroid dokusu ile tiroid nodülü ayrımı gereklidir.",
+              "page": 26,
+              "id": "3.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Timik yerleşim",
+              "text": "Anterior mediastende timik doku komşuluğunda ektopik paratiroid odağı açısından şüpheli aktivite mevcuttur.",
+              "page": 26,
+              "id": "3.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Hızlı washout",
+              "text": "Erken görüntülerde izlenen fokal ekstratiroidal aktivite geç görüntülerde belirgin azalmıştır; hızlı washout gösteren paratiroid lezyonu olasılığı dışlanamaz.",
+              "page": 26,
+              "id": "3.3-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Tiroid nodülü taklidi",
+              "text": "Persistan sestamibi tutulumu BT/USG'de tiroid nodülü ile örtüşmekte olup paratiroid kökeni kesinleştirilememiştir.",
+              "page": 26,
+              "id": "3.3-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Çift odak",
+              "text": "Her iki tarafta tiroid dışı persistan aktivite odakları izlenmiştir; multiglandüler hastalık açısından değerlendirilmelidir.",
+              "page": 26,
+              "id": "3.3-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Subtraksiyon uyumsuzluğu",
+              "text": "Subtraksiyon görüntülerinde tiroid sınırında izlenen rezidüel aktivitenin hareket/hizalanma artefaktı olabileceği düşünülmüştür.",
+              "page": 26,
+              "id": "3.3-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif, biyokimya pozitif",
+              "text": "Biyokimyasal hiperparatiroidi varlığına karşın lokalize edilebilir hiperfonksiyone paratiroid odağı saptanmamıştır; küçük lezyon ve hiperplazi dışlanamaz.",
+              "page": 26,
+              "id": "3.3-v2-10",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1349,6 +2259,90 @@ const library = {
               "label": "Sonuç - yayılım",
               "text": "(...) lokalizasyonlarında iyot avid metastatik hastalık lehine tutulumlar izlenmiştir.",
               "page": 17
+            },
+            {
+              "label": "Santral boyun",
+              "text": "Santral servikal kompartmanda tiroid yatağı dışında fokal iyot tutulumu izlenmiştir; nodal tutulum açısından şüphelidir.",
+              "page": 28,
+              "id": "3.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Lateral boyun",
+              "text": "(...) servikal zincirde SPECT/BT'de lenf noduna lokalize iyot tutulumu mevcuttur.",
+              "page": 28,
+              "id": "3.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Tiroglossal kalıntı",
+              "text": "Orta hat suprahyoid/infrahyoid alandaki tutulum tiroglossal kanal kalıntısı ile ilişkili olabilir.",
+              "page": 28,
+              "id": "3.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Diffüz pulmoner patern",
+              "text": "Her iki akciğerde diffüz mikronodüler dağılımda iyot tutulumu izlenmiştir; uygun klinikte pulmoner metastatik tutulum lehinedir.",
+              "page": 28,
+              "id": "3.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Fokal pulmoner odak",
+              "text": "(...) akciğer nodülüne lokalize iyot tutulumu izlenmektedir.",
+              "page": 28,
+              "id": "3.4-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Kemik tutulum",
+              "text": "(...) kemiğindeki BT lezyonunda fokal iyot tutulumu mevcuttur; iyot-avid metastaz açısından anlamlıdır.",
+              "page": 28,
+              "id": "3.4-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Nonavid metastaz",
+              "text": "Bilinen (...) metastatik lezyonda iyot tutulumu saptanmamıştır; bu lezyonun iyot aviditesi gösterilememiştir.",
+              "page": 28,
+              "id": "3.4-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Tg yüksek, tarama negatif",
+              "text": "Stimüle Tg (...) olmasına karşın inceleme alanında patolojik iyot tutulumu saptanmamıştır; TgAb ve diğer görüntülemelerle korelasyon gereklidir.",
+              "page": 28,
+              "id": "3.4-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Özofagus retansiyonu",
+              "text": "Orta hatta torasik aktivitenin SPECT/BT'de özofagus lümenine lokalize olduğu izlenmiştir.",
+              "page": 28,
+              "id": "3.4-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Tükürük kontaminasyonu",
+              "text": "Boyun cildindeki yüzeyel aktivite, temizlik sonrası kaybolmuş olup kontaminasyon ile uyumludur.",
+              "page": 28,
+              "id": "3.4-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Meme tutulumu",
+              "text": "Meme dokusunda izlenen iyot tutulumu laktasyon/benign meme süreçleri ile ilişkili olabilir; klinik korelasyon önerilir.",
+              "page": 28,
+              "id": "3.4-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Dental aktivite",
+              "text": "Oral kavitedeki fokal aktivite diş protezi/sekresyon retansiyonu ile ilişkili olabilir.",
+              "page": 28,
+              "id": "3.4-v2-12",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1507,6 +2501,118 @@ const library = {
               "label": "Sonuç - skar",
               "text": "(...) böbrek (...) polünde kortikal skar lehine bulgular; relatif kortikal fonksiyon sağ % (...), sol % (...).",
               "page": 19
+            },
+            {
+              "label": "Üst pol kama defekti",
+              "text": "(...) böbrek üst polünde kortikal yerleşimli kama şeklinde azalmış DMSA tutulumu izlenmiştir.",
+              "page": 30,
+              "id": "4.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Alt pol skarı",
+              "text": "(...) böbrek alt polünde kortikal aktivite kaybına eşlik eden kontur retraksiyonu mevcuttur; skar lehinedir.",
+              "page": 30,
+              "id": "4.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Kontur korunmuş defekt",
+              "text": "(...) böbrek korteksinde fokal tutulum azalması izlenmekle birlikte dış kontur korunmuştur.",
+              "page": 30,
+              "id": "4.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kortikal incelme",
+              "text": "(...) böbrekte kortikal kalınlık azalmış görünümde olup parankimal aktivite dağılımı heterojendir.",
+              "page": 30,
+              "id": "4.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Orta zon defekti",
+              "text": "(...) böbrek orta kesim lateral korteksinde sınırlı fotopenik alan izlenmiştir.",
+              "page": 30,
+              "id": "4.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Pol dağılımı",
+              "text": "(...) böbrekte üst ve alt polde ayrı kortikal aktivite defektleri izlenmektedir.",
+              "page": 30,
+              "id": "4.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Kompansatuar hipertrofi",
+              "text": "(...) böbrekte boyut ve fonksiyon azalmasına karşılık kontralateral böbrek büyük ve aktivitesi baskın görünümde izlenmiştir.",
+              "page": 30,
+              "id": "4.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Tek böbrek",
+              "text": "(...) renal lojda fonksiyone kortikal doku izlenmemekte olup karşı böbrek tek fonksiyone renal ünite olarak görüntülenmiştir.",
+              "page": 30,
+              "id": "4.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Pelvik ektopi",
+              "text": "Pelvik lokalizasyondaki böbrekte kortikal aktivite dağılımı (...) olup derinlik etkisi relatif fonksiyon hesabında dikkate alınmıştır.",
+              "page": 30,
+              "id": "4.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Çapraz füzyon",
+              "text": "Her iki renal ünite aynı tarafta birleşik görünümde izlenmiş olup çapraz füzyone ektopi açısından anatomik korelasyon önerilir.",
+              "page": 30,
+              "id": "4.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Rotasyon",
+              "text": "(...) böbreğin rotasyon farklılığı nedeniyle posterior projeksiyondaki kortikal görünüm asimetriktir.",
+              "page": 30,
+              "id": "4.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Hiler fotopeni",
+              "text": "Renal hilusa uyan santral fotopenik görünüm toplayıcı sistem anatomisi ile uyumludur.",
+              "page": 31,
+              "id": "4.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Kistik lezyon karşılığı",
+              "text": "Kortikal fotopenik alanın önceki USG'de tanımlanan kistik lezyonla örtüştüğü izlenmiştir.",
+              "page": 31,
+              "id": "4.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Geometrik ortalama",
+              "text": "Relatif kortikal fonksiyon anterior ve posterior projeksiyonların geometrik ortalaması ile sağ % (...), sol % (...) olarak hesaplanmıştır.",
+              "page": 31,
+              "id": "4.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Yeni defekt",
+              "text": "Önceki incelemede izlenmeyen (...) pol korteksinde yeni fokal aktivite azalması mevcuttur.",
+              "page": 31,
+              "id": "4.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "Fonksiyon kaybı",
+              "text": "(...) böbreğin relatif kortikal fonksiyonu önceki % (...) değerinden % (...) düzeyine gerilemiştir.",
+              "page": 31,
+              "id": "4.1-v2-16",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1641,6 +2747,111 @@ const library = {
               "label": "Sonuç",
               "text": "(...) böbrekte azalmış parankimal fonksiyon ve gecikmiş ekskresyon izlenmiştir; drenajın diüretik yanıtı ile değerlendirilmesi önerilir.",
               "page": 20
+            },
+            {
+              "label": "Aortik bolus",
+              "text": "Abdominal aort düzeyinde bolus geçişi yeterli olup renal perfüzyon fazı değerlendirilebilir niteliktedir.",
+              "page": 32,
+              "id": "4.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Bozuk bolus",
+              "text": "Vasküler bolus geniş ve düşük amplitüdlü izlenmiş olup erken perfüzyon parametreleri sınırlı güvenilirliktedir.",
+              "page": 32,
+              "id": "4.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Perfüzyon asimetrisi",
+              "text": "(...) böbreğe ulaşan erken vasküler aktivite karşı böbreğe göre azalmış ve gecikmiştir.",
+              "page": 32,
+              "id": "4.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kortikal transit gecikmesi",
+              "text": "(...) böbrekte aktivitenin korteksten toplayıcı sisteme geçişinde belirgin gecikme izlenmiştir.",
+              "page": 32,
+              "id": "4.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Parankimal retansiyon",
+              "text": "Geç görüntülerde renal kortekste persistan aktivite izlenmiş olup azalmış parankimal transit mevcuttur.",
+              "page": 32,
+              "id": "4.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Pelvik retansiyon",
+              "text": "Kortikal boşalma korunmuş olmakla birlikte dilate pelvikalisiyel sistemde aktivite birikimi devam etmektedir.",
+              "page": 32,
+              "id": "4.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral yavaş transit",
+              "text": "Her iki böbrekte konsantrasyon ve ekskresyon fazları uzamış olup global renal fonksiyon bozukluğu ile ilişkili olabilir.",
+              "page": 32,
+              "id": "4.2-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Erken pik",
+              "text": "(...) böbrek renogramında erken pik sonrası hızlı aktivite azalması izlenmiştir.",
+              "page": 32,
+              "id": "4.2-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Plato eğrisi",
+              "text": "(...) böbrek renogramı konsantrasyon sonrası plato çizmekte olup spontan boşalma sınırlıdır.",
+              "page": 33,
+              "id": "4.2-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Yükselen eğri",
+              "text": "İnceleme süresince (...) böbrek renogramında progresif aktivite birikimi izlenmiştir.",
+              "page": 33,
+              "id": "4.2-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Mesane doluluğu",
+              "text": "Mesane doluluğuna bağlı geri basıncın üst üriner sistem drenajını etkilemiş olabileceği değerlendirilmiştir.",
+              "page": 33,
+              "id": "4.2-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Postmiksiyon boşalma",
+              "text": "Miksiyon sonrası görüntülerde pelvikalisiyel aktivitede belirgin azalma izlenmiştir.",
+              "page": 33,
+              "id": "4.2-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "ROI karşılaştırması",
+              "text": "Tüm böbrek ve kortikal ROI eğrileri farklılık göstermekte olup pelvis retansiyonu tüm böbrek eğrisini etkilemektedir.",
+              "page": 33,
+              "id": "4.2-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Derinlik düzeltmesi",
+              "text": "Renal derinlik asimetrisi nedeniyle relatif fonksiyon ve klirens ölçümlerinde yöntem kısıtlılığı mevcuttur.",
+              "page": 33,
+              "id": "4.2-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "GFR/klirens ayrımı",
+              "text": "Kullanılan radyofarmasötik ve hesaplama yöntemi (...) olup bildirilen (...) değeri yönteme özgü renal fonksiyon parametresidir.",
+              "page": 33,
+              "id": "4.2-v2-16",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1727,6 +2938,76 @@ const library = {
               "label": "Sonuç - normal",
               "text": "Bilateral üst üriner sistem drenajı korunmuş olup fonksiyonel obstrüksiyon lehine bulgu saptanmamıştır.",
               "page": 21
+            },
+            {
+              "label": "Yeterli diürez",
+              "text": "Diüretik sonrası idrar hacmi (...) mL olarak kaydedilmiş olup diüretik yanıt değerlendirmeye dahil edilmiştir.",
+              "page": 34,
+              "id": "4.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hızlı boşalma",
+              "text": "Diüretik uygulamasını takiben dilate toplayıcı sistem aktivitesi hızla azalmıştır; obstrüksiyon lehine bulgu izlenmemiştir.",
+              "page": 34,
+              "id": "4.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezervuar etkisi",
+              "text": "Geniş pelvikalisiyel sistemde uzamış aktivite retansiyonu bulunmasına karşın postmiksiyon görüntülerinde belirgin boşalma izlenmiştir.",
+              "page": 34,
+              "id": "4.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Gravite yanıtı",
+              "text": "Dik pozisyon sonrası retansiyone aktivitenin büyük kısmının boşaldığı izlenmiştir.",
+              "page": 34,
+              "id": "4.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Diürez yetersiz",
+              "text": "Diüretik sonrası düşük idrar çıkışı nedeniyle yavaş drenajın obstrüksiyonla ilişkisi güvenilir biçimde belirlenememiştir.",
+              "page": 34,
+              "id": "4.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "İleri fonksiyon kaybı",
+              "text": "Düşük parankimal tutulum nedeniyle toplayıcı sisteme yeterli aktivite ulaşmamış, obstrüksiyon değerlendirmesi sınırlı kalmıştır.",
+              "page": 34,
+              "id": "4.3-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Pelvik ROI T1/2",
+              "text": "Pelvis ROI'sinden hesaplanan diüretik sonrası T1/2 (...) dk olup tüm böbrek eğrisi ve postmiksiyon verileriyle birlikte değerlendirilmiştir.",
+              "page": 34,
+              "id": "4.3-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "T1/2 hesaplanamadı",
+              "text": "İzlem süresince aktivite yarı düzeyine inmediğinden drenaj T1/2 değeri hesaplanamamıştır.",
+              "page": 34,
+              "id": "4.3-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "NORA",
+              "text": "Normalize rezidüel aktivite (NORA) (...) olarak hesaplanmış olup yönteme özgü referanslar ile yorumlanmıştır.",
+              "page": 34,
+              "id": "4.3-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Cerrahi sonrası",
+              "text": "Piyeloplasti sonrası devam eden pelvik dilatasyona rağmen diüretik ve miksiyon sonrası drenaj korunmuştur.",
+              "page": 34,
+              "id": "4.3-v2-10",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1783,6 +3064,41 @@ const library = {
               "label": "Sonuç",
               "text": "Bulgular ACE inhibitörü ile indüklenen renal fonksiyon değişikliği açısından düşük/orta/yüksek olasılıklı patern göstermektedir.",
               "page": 22
+            },
+            {
+              "label": "Bazal normal, kaptopril anormal",
+              "text": "Bazal çalışmada korunmuş olan (...) renal fonksiyon kaptopril sonrası belirgin transit gecikmesi göstermiştir.",
+              "page": 35,
+              "id": "4.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Relatif fonksiyon düşüşü",
+              "text": "Kaptopril sonrası (...) böbreğin relatif fonksiyonu % (...) değerinden % (...) değerine gerilemiştir.",
+              "page": 35,
+              "id": "4.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral değişim",
+              "text": "ACE inhibitörü sonrası her iki böbrekte fonksiyon ve transit bozulması izlenmiştir; sistemik hemodinamik etkiler dikkate alınmalıdır.",
+              "page": 35,
+              "id": "4.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Hipotansiyon etkisi",
+              "text": "Kaptopril sonrası kan basıncı belirgin azalmış olup bilateral renogram değişikliklerinin spesifikliği sınırlıdır.",
+              "page": 35,
+              "id": "4.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Bazal bozukluk",
+              "text": "Bazal incelemede ileri fonksiyon kaybı bulunduğundan ek ACE inhibitörü etkisi güvenilir biçimde değerlendirilememiştir.",
+              "page": 35,
+              "id": "4.4-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1851,6 +3167,62 @@ const library = {
               "label": "Sonuç",
               "text": "Transplant böbrekte (...) derecede fonksiyonel bozulma izlenmiştir; USG/Doppler, laboratuvar ve gerektiğinde biyopsi ile korelasyon önerilir.",
               "page": 22
+            },
+            {
+              "label": "İliak fossa",
+              "text": "(...) iliak fossada izlenen transplant böbreğin erken perfüzyonu iliak arter aktivitesi ile karşılaştırılmıştır.",
+              "page": 36,
+              "id": "4.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Perfüzyon korunmuş, ekskresyon bozuk",
+              "text": "Greftte erken vasküler akım korunmasına karşın parankimal aktivite retansiyonu ve ekskresyon gecikmesi mevcuttur.",
+              "page": 36,
+              "id": "4.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Perfüzyon belirgin azalmış",
+              "text": "İliak vasküler aktiviteye göre greft perfüzyonu ileri derecede azalmıştır; vasküler nedenler açısından acil klinik/Doppler değerlendirme gereklidir.",
+              "page": 36,
+              "id": "4.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "ATN olasılığı",
+              "text": "Korunmuş görece perfüzyon ile belirgin parankimal retansiyon birlikteliği akut tübüler hasar ile ilişkili olabilir; rejeksiyonla örtüşme mümkündür.",
+              "page": 36,
+              "id": "4.5-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Greft dışı koleksiyon",
+              "text": "Greft komşuluğunda zamanla artan ekstrarenal aktivite birikimi üriner kaçak açısından şüphelidir.",
+              "page": 36,
+              "id": "4.5-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Lenfosel ayrımı",
+              "text": "Greft komşuluğundaki fotopenik koleksiyonun üriner aktivite ile dolumu izlenmemiştir; USG/BT ile korelasyon önerilir.",
+              "page": 36,
+              "id": "4.5-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Üreteroneosistostomi",
+              "text": "Greft üreterinin mesaneye giriş düzeyinde persistan aktivite retansiyonu izlenmiştir.",
+              "page": 37,
+              "id": "4.5-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Seri greft izlemi",
+              "text": "Önceki çalışmaya göre greft perfüzyonu ve parankimal transitinde (...) yönünde değişiklik izlenmiştir.",
+              "page": 37,
+              "id": "4.5-v2-08",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1918,6 +3290,55 @@ const library = {
               "label": "Sonuç",
               "text": "(...) taraflı, (...) fazında izlenen vezikoüreteral reflü lehine sintigrafik bulgular mevcuttur.",
               "page": 23
+            },
+            {
+              "label": "Dolum fazı reflüsü",
+              "text": "Mesane dolumu sırasında (...) üreter trasesinde retrograd aktivite geçişi izlenmiştir.",
+              "page": 37,
+              "id": "4.6-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Miksiyon fazı reflüsü",
+              "text": "Yalnızca miksiyon sırasında (...) üreter ve renal pelviste aktivite izlenmiştir.",
+              "page": 37,
+              "id": "4.6-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Distal üreter reflüsü",
+              "text": "Retrograd aktivite yalnızca distal üreter ile sınırlı kalmıştır.",
+              "page": 37,
+              "id": "4.6-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Pelvikalisiyel reflü",
+              "text": "Retrograd aktivite (...) böbrek pelvikalisiyel sistemine kadar ulaşmaktadır.",
+              "page": 37,
+              "id": "4.6-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "İntermittan reflü",
+              "text": "İzlem boyunca aralıklı ortaya çıkan ve spontan kaybolan retrograd üreteral aktivite izlenmiştir.",
+              "page": 38,
+              "id": "4.6-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezidü idrar",
+              "text": "Miksiyon sonrası mesanede rezidü aktivite mevcuttur; ölçüm yöntemi (...) ile rezidü hacim (...) mL olarak hesaplanmıştır.",
+              "page": 38,
+              "id": "4.6-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Yetersiz miksiyon",
+              "text": "Hasta inceleme sırasında miksiyon gerçekleştiremediğinden işeme fazında reflü değerlendirmesi yapılamamıştır.",
+              "page": 38,
+              "id": "4.6-v2-07",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -1978,6 +3399,55 @@ const library = {
               "label": "Sonuç",
               "text": "Sestamibi avid/nonavid renal kitle; BT/MRG ve ürolojik değerlendirme ile birlikte yorumlanması önerilir.",
               "page": 24
+            },
+            {
+              "label": "Kortekse benzer avidite",
+              "text": "Renal kitlede çevre kortekse yakın sestamibi tutulumu izlenmiştir; onkositik histoloji olasılığı desteklenebilir.",
+              "page": 38,
+              "id": "4.7-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Yoğun avidite",
+              "text": "Kitlede komşu renal kortekse göre belirgin artmış sestamibi tutulumu mevcuttur; histolojik alt tip kesinleştirilemez.",
+              "page": 38,
+              "id": "4.7-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterojen avidite",
+              "text": "Kitle içerisinde tutulumu korunmuş solid alanlarla düşük tutulumlu alanlar bir arada izlenmiştir.",
+              "page": 39,
+              "id": "4.7-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Nonavid solid kitle",
+              "text": "BT'de solid renal kitleye karşılık gelen alanda belirgin sestamibi tutulumu izlenmemiştir; renal hücreli karsinom olasılığı değerlendirilmelidir.",
+              "page": 39,
+              "id": "4.7-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Kistik komponent",
+              "text": "Kitledeki kistik/nekrotik komponentin düşük aktivitesi nedeniyle ölçüm canlı solid komponentten yapılmıştır.",
+              "page": 39,
+              "id": "4.7-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Tümör/korteks oranı",
+              "text": "Belirlenen ROI yöntemiyle tümör/normal renal korteks aktivite oranı (...) olarak hesaplanmıştır.",
+              "page": 39,
+              "id": "4.7-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Küçük endofitik kitle",
+              "text": "Endofitik ve küçük boyutlu lezyonun çevre kortikal aktiviteden ayrımı parsiyel volüm etkisi nedeniyle sınırlıdır.",
+              "page": 39,
+              "id": "4.7-v2-07",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2113,6 +3583,97 @@ const library = {
               "label": "Sonuç - belirsiz",
               "text": "Mevcut ventilasyon/perfüzyon değişiklikleri pulmoner emboli açısından tanısal değildir; klinik olasılığa göre ek değerlendirme önerilir.",
               "page": 25
+            },
+            {
+              "label": "Tek segment mismatch",
+              "text": "(...) lob (...) segmentinde ventilasyonun korunmasına karşın anatomik segment sınırlarına uyan perfüzyon defekti izlenmiştir.",
+              "page": 41,
+              "id": "5.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Multisegment mismatch",
+              "text": "Birden fazla vasküler segmentte ventilasyonla uyumsuz kama biçimli perfüzyon defektleri mevcuttur.",
+              "page": 41,
+              "id": "5.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Subsegmental uyumsuzluk",
+              "text": "(...) segmentin bir alt bölümünde ventilasyonla uyumsuz perfüzyon azalması izlenmiştir; yaygınlık ve klinik bağlam dikkate alınmalıdır.",
+              "page": 41,
+              "id": "5.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Nonsegmenter mismatch",
+              "text": "Perfüzyon azalması anatomik pulmoner arter segment dağılımına uymamaktadır.",
+              "page": 41,
+              "id": "5.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Ters mismatch",
+              "text": "(...) lokalizasyonunda ventilasyon defekti perfüzyon defektinden daha geniş izlenmektedir.",
+              "page": 41,
+              "id": "5.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "BT uyumlu defekt",
+              "text": "Perfüzyon defekti BT'deki atelektazi/konsolidasyonla aynı lokalizasyonda izlenmiştir.",
+              "page": 41,
+              "id": "5.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Amfizem paterni",
+              "text": "BT'de amfizematöz alanlara uyan heterojen ventilasyon ve perfüzyon azalması mevcuttur.",
+              "page": 41,
+              "id": "5.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Santral aerosol birikimi",
+              "text": "Santral hava yollarında belirgin aerosol birikimi ve periferik ventilasyon azalması izlenmiştir.",
+              "page": 41,
+              "id": "5.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Fissür defekti",
+              "text": "Fissür trasesine uyan ince lineer perfüzyon azalması izlenmiştir; segmenter emboli paterni göstermemektedir.",
+              "page": 41,
+              "id": "5.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Efüzyon ilişkili",
+              "text": "Plevral efüzyon komşuluğunda kompresyonla ilişkili eşleşmiş ventilasyon-perfüzyon azalması mevcuttur.",
+              "page": 41,
+              "id": "5.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Kronik tromboemboli şüphesi",
+              "text": "Bilateral segmenter perfüzyon defektleri önceki incelemede de mevcut olup klinik bağlamda kronik tromboembolik hastalık açısından değerlendirilmelidir.",
+              "page": 41,
+              "id": "5.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Rekanalizasyon paterni",
+              "text": "Önceden izlenen segmenter mismatch defektinin yaygınlığı azalmıştır.",
+              "page": 41,
+              "id": "5.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "MAA agregasyonu",
+              "text": "Pulmoner parankimde beklenmeyen küçük yoğun aktivite noktaları MAA agregasyonu/enjeksiyon tekniği ile ilişkili olabilir.",
+              "page": 41,
+              "id": "5.1-v2-13",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2170,6 +3731,41 @@ const library = {
               "label": "PPO",
               "text": "Preoperatif (...) değeri ve rezeksiyon alanının perfüzyon katkısı esas alınarak öngörülen postoperatif (...) değeri (...) olarak hesaplanmıştır.",
               "page": 26
+            },
+            {
+              "label": "Lober dağılım",
+              "text": "Sağ üst/orta/alt lob ve sol üst/alt lob perfüzyon katkıları sırasıyla % (...), % (...), % (...), % (...) ve % (...) olarak hesaplanmıştır.",
+              "page": 42,
+              "id": "5.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezeksiyon sonrası tahmin",
+              "text": "Planlanan rezeksiyon bölgesinin fonksiyonel perfüzyon katkısı % (...) olup tahmini postoperatif değerler klinik solunum fonksiyon testleriyle birlikte hesaplanabilir.",
+              "page": 42,
+              "id": "5.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Pnömonektomi sonrası",
+              "text": "Pnömonektomi tarafında pulmoner aktivite izlenmemekte olup karşı akciğerde perfüzyon dağılımı değerlendirilmiştir.",
+              "page": 42,
+              "id": "5.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Santral obstrüksiyon",
+              "text": "(...) akciğerde global perfüzyon azalması mevcuttur; santral vasküler/bronşiyal patoloji açısından korelasyon önerilir.",
+              "page": 42,
+              "id": "5.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "ROI yöntemi",
+              "text": "Kantifikasyon (...) projeksiyon/segmentasyon yöntemiyle gerçekleştirilmiş olup düzlemsel zonlar anatomik loblarla birebir eşleşmeyebilir.",
+              "page": 42,
+              "id": "5.2-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2219,6 +3815,34 @@ const library = {
               "label": "Sonuç",
               "text": "Sistemik MAA dağılımı sağdan sola şant lehinedir; intrakardiyak/intrapulmoner ayrım için ekokardiyografik korelasyon önerilir.",
               "page": 26
+            },
+            {
+              "label": "Serebral sistemik tutulum",
+              "text": "Beyin ve diğer sistemik organlarda MAA tutulumu izlenmiş olup sağdan sola şant lehinedir.",
+              "page": 43,
+              "id": "5.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Renal sistemik tutulum",
+              "text": "Her iki böbrek düzeyinde sistemik aktivite izlenmiştir; serbest perteknetat/ajan saflığı ile ayrım yapılmalıdır.",
+              "page": 43,
+              "id": "5.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Şant oranı yöntemi",
+              "text": "Pulmoner ve tüm vücut sayımlarına dayalı hesaplamada sağdan sola şant fraksiyonu % (...) olarak bulunmuştur.",
+              "page": 43,
+              "id": "5.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Lokalizasyon sınırlılığı",
+              "text": "Sistemik MAA dağılımı şant varlığını desteklemekle birlikte intrakardiyak ve intrapulmoner kaynak ayrımı bu inceleme ile kesinleştirilemez.",
+              "page": 43,
+              "id": "5.3-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2368,6 +3992,160 @@ const library = {
               "label": "Sonuç - belirsiz",
               "text": "Görsel ve kantitatif bulgular sınırda/uyumsuz olup presinaptik dopaminerjik defisit açısından kesin yorum yapılamamıştır.",
               "page": 28
+            },
+            {
+              "label": "Sağ posterior putamen",
+              "text": "Sağ posterior putamende belirgin tutulum azalması, sağ kaudat ve anterior putamende görece korunmuş aktivite izlenmiştir.",
+              "page": 45,
+              "id": "6.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Sol posterior putamen",
+              "text": "Sol posterior putamen aktivitesi karşı tarafa göre belirgin azalmış, kaudat başı tutulumu korunmuştur.",
+              "page": 45,
+              "id": "6.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral posterior baskın",
+              "text": "Her iki posterior putamende belirgin, anterior putamenlerde daha hafif DAT bağlanma kaybı izlenmiştir.",
+              "page": 45,
+              "id": "6.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Asimetrik bilateral",
+              "text": "Bilateral putaminal tutulum azalması (...) tarafta daha belirgindir.",
+              "page": 45,
+              "id": "6.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Anteroposterior gradyan",
+              "text": "Putaminal aktivitenin posterior kesimde anterior kesime göre belirgin azalması ile anteroposterior gradyan artmıştır.",
+              "page": 45,
+              "id": "6.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Kaudat ve putamen kaybı",
+              "text": "(...) striatumda hem kaudat hem putamen komponentlerinde yaygın bağlanma azalması mevcuttur.",
+              "page": 45,
+              "id": "6.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Kaudat baskın atipik",
+              "text": "Kaudat başında putamene göre daha belirgin aktivite kaybı izlenmiştir; yapısal patoloji ve klinik bulgularla korelasyon önerilir.",
+              "page": 45,
+              "id": "6.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Virgül kısalması",
+              "text": "(...) striatumun fizyolojik virgül biçiminde posteriora uzanımı kısalmıştır.",
+              "page": 45,
+              "id": "6.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Virgül korunmuş",
+              "text": "Bilateral striatumların virgül biçimli morfolojisi korunmuş olup belirgin bölgesel bağlanma kaybı izlenmemektedir.",
+              "page": 45,
+              "id": "6.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Hafif asimetri normal",
+              "text": "Hafif striatal asimetri mevcut olmakla birlikte posterior putamen aktivitesi korunmuştur; belirgin dejeneratif patern izlenmemiştir.",
+              "page": 45,
+              "id": "6.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "SBR sağ-sol",
+              "text": "Sağ/sol striatal SBR değerleri (...) / (...) olarak ölçülmüştür.",
+              "page": 45,
+              "id": "6.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Putamen Z",
+              "text": "Sağ/sol putamen Z-skorları (...) / (...) olarak hesaplanmıştır.",
+              "page": 45,
+              "id": "6.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Kaudat Z",
+              "text": "Sağ/sol kaudat Z-skorları (...) / (...) olarak hesaplanmıştır.",
+              "page": 45,
+              "id": "6.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Posterior-anterior Z",
+              "text": "Sağ posterior/anterior putamen Z-skorları (...) / (...), sol posterior/anterior putamen Z-skorları (...) / (...) olarak hesaplanmıştır.",
+              "page": 46,
+              "id": "6.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Putamen/kaudat oranı",
+              "text": "Sağ ve sol putamen/kaudat bağlanma oranları sırasıyla (...) ve (...) olarak bulunmuştur.",
+              "page": 46,
+              "id": "6.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "Asimetri indeksi",
+              "text": "Kullanılan yazılımın hesaplama yöntemine göre striatal asimetri indeksi % (...) olarak ölçülmüştür.",
+              "page": 46,
+              "id": "6.1-v2-16",
+              "edition": "V2"
+            },
+            {
+              "label": "Chang yöntemi",
+              "text": "Chang atenüasyon düzeltmesi uygulanarak rekonstrükte edilen seriler, bu yöntemle uyumlu referans veri tabanı ile değerlendirilmiştir.",
+              "page": 46,
+              "id": "6.1-v2-17",
+              "edition": "V2"
+            },
+            {
+              "label": "AC/NAC uyumsuzluğu",
+              "text": "Atenüasyon düzeltilmiş ve düzeltilmemiş serilerdeki kantitatif farklılıklar yöntem bağımlıdır; görsel bulgular birlikte değerlendirilmiştir.",
+              "page": 46,
+              "id": "6.1-v2-18",
+              "edition": "V2"
+            },
+            {
+              "label": "Görsel-kantitatif ayrışma",
+              "text": "Görsel olarak korunmuş striatal morfolojiye karşın (...) Z-skoru sınırda düşük olup teknik ve yaş uyumlu referanslar gözden geçirilmelidir.",
+              "page": 46,
+              "id": "6.1-v2-19",
+              "edition": "V2"
+            },
+            {
+              "label": "Vasküler fotopeni",
+              "text": "Striatal aktivite defekti MRG'de tanımlanan stratejik enfarktla örtüşmektedir; nörodejeneratif kayıp olarak tek başına yorumlanmamalıdır.",
+              "page": 46,
+              "id": "6.1-v2-20",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstrastriatal arka plan",
+              "text": "Ekstrastriatal arka plan aktivitesinin yüksekliği nedeniyle striatum-arka plan kontrastı düşüktür.",
+              "page": 46,
+              "id": "6.1-v2-21",
+              "edition": "V2"
+            },
+            {
+              "label": "İnterval putamen kaybı",
+              "text": "Karşılaştırılabilir seri incelemelerde (...) putamende önceki çalışmaya göre bağlanma azalması belirginleşmiştir.",
+              "page": 46,
+              "id": "6.1-v2-22",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2455,6 +4233,62 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgelerde izlenen perfüzyon azalması (...) paternini destekleyebilir; nöropsikolojik ve yapısal görüntüleme bulgularıyla korelasyon önerilir.",
               "page": 28
+            },
+            {
+              "label": "Alzheimer tipi patern",
+              "text": "Bilateral posterior temporopariyetal korteks, prekuneus ve posterior singulatta görece hipoperfüzyon izlenmiştir; klinik bağlamda Alzheimer tipi patern ile uyumlu olabilir.",
+              "page": 47,
+              "id": "6.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Frontal baskın",
+              "text": "Bilateral frontal korteks ve anterior singulatta belirginleşen hipoperfüzyon mevcuttur.",
+              "page": 47,
+              "id": "6.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Anterior temporal baskın",
+              "text": "(...) anterior temporal kortekste belirgin hipoperfüzyon izlenmektedir; frontotemporal spektrum klinik olarak değerlendirilmelidir.",
+              "page": 47,
+              "id": "6.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Oksipital azalma",
+              "text": "Bilateral oksipital kortekste görece azalmış perfüzyon mevcuttur; Lewy cisimcikli demans dahil ayırıcı tanı klinikle birlikte yapılmalıdır.",
+              "page": 47,
+              "id": "6.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Vasküler dağılım",
+              "text": "(...) arter sulama alanına uyan kortikal-subkortikal hipoperfüzyon izlenmiştir.",
+              "page": 47,
+              "id": "6.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Diaschisis",
+              "text": "Supratentoryal hipoperfüzyonun karşı taraf serebellar hemisferinde eşlik eden aktivite azalması çapraz serebellar diasşizis ile uyumludur.",
+              "page": 47,
+              "id": "6.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Atrofi etkisi",
+              "text": "MRG'deki belirgin kortikal atrofi nedeniyle parsiyel volüm etkisi relatif aktivite azalmasına katkıda bulunabilir.",
+              "page": 47,
+              "id": "6.2-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Z-skor haritası",
+              "text": "Yaş uyumlu referans veri tabanında (...) bölgelerinde perfüzyon Z-skorları düşük bulunmuştur; görsel inceleme ile birlikte yorumlanmıştır.",
+              "page": 47,
+              "id": "6.2-v2-08",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2522,6 +4356,48 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgedeki iktal hiperperfüzyon epileptojenik odak/ağ lokalizasyonu açısından destekleyici olup EEG ve MRG ile birlikte değerlendirilmelidir.",
               "page": 29
+            },
+            {
+              "label": "Mezial temporal iktal",
+              "text": "İktal görüntülemede (...) mezial temporal bölgede interiktal seriye göre belirgin hiperperfüzyon izlenmiştir.",
+              "page": 48,
+              "id": "6.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstratemporal odak",
+              "text": "İktal incelemede (...) frontal/pariyetal/oksipital kortekste fokal hiperperfüzyon mevcuttur.",
+              "page": 48,
+              "id": "6.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Yayılım paterni",
+              "text": "İktal hiperperfüzyon (...) bölgesinden komşu ve uzak kortikal alanlara uzanmaktadır; nöbet yayılımı olasılığı göz önünde bulundurulmuştur.",
+              "page": 48,
+              "id": "6.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç enjeksiyon",
+              "text": "Radyofarmasötik enjeksiyonu nöbet başlangıcından (...) saniye sonra gerçekleşmiş olup yayılım/postiktal patern etkisi mümkündür.",
+              "page": 48,
+              "id": "6.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "SISCOM",
+              "text": "İktal-interiktal subtraksiyonun MRG üzerine eşleştirilmesinde (...) lokalizasyonunda belirgin pozitif perfüzyon farkı izlenmiştir.",
+              "page": 48,
+              "id": "6.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "EEG uyumsuzluğu",
+              "text": "Sintigrafik hiperperfüzyon alanı EEG'de bildirilen başlangıç alanı ile tam örtüşmemektedir; multidisipliner korelasyon önerilir.",
+              "page": 48,
+              "id": "6.3-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2568,6 +4444,41 @@ const library = {
               "label": "Sonuç",
               "text": "(...) vasküler bölgede serebrovasküler rezervin azaldığını düşündüren bulgular mevcuttur.",
               "page": 29
+            },
+            {
+              "label": "Rezerv korunmuş",
+              "text": "Asetazolamid sonrası (...) vasküler alanda beklenen perfüzyon artışı izlenmiştir.",
+              "page": 49,
+              "id": "6.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezerv azalmış",
+              "text": "Bazal perfüzyonu korunmuş (...) bölgede asetazolamid sonrası yeterli göreceli artış izlenmemiştir.",
+              "page": 49,
+              "id": "6.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Steal paterni",
+              "text": "Asetazolamid sonrası (...) vasküler alanda bazale göre paradoksal relatif perfüzyon azalması izlenmiştir.",
+              "page": 49,
+              "id": "6.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral rezerv bozukluğu",
+              "text": "Her iki hemisferde yaygın yetersiz perfüzyon yanıtı izlenmiştir; global relatif normalizasyon etkisi dikkate alınmalıdır.",
+              "page": 49,
+              "id": "6.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Kantitatif rezerv",
+              "text": "Kullanılan analiz yöntemiyle (...) bölgesinin serebrovasküler rezerv değişimi % (...) olarak hesaplanmıştır.",
+              "page": 49,
+              "id": "6.4-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2623,6 +4534,41 @@ const library = {
               "label": "Sonuç",
               "text": "Teknik açıdan yeterli incelemede intrakraniyal perfüzyon yokluğu lehine sintigrafik bulgular izlenmiştir.",
               "page": 30
+            },
+            {
+              "label": "Ajan doğrulaması",
+              "text": "Kullanılan beyin perfüzyon ajanı (...) olup intrakraniyal parankimal dağılımı değerlendirmeye uygun teknik uygulanmıştır.",
+              "page": 50,
+              "id": "6.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstrakraniyal aktivite",
+              "text": "Skalp ve yüz yumuşak dokularında aktivite izlenmekle birlikte intrakraniyal parankimal tutulum izlenmemiştir.",
+              "page": 50,
+              "id": "6.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Posterior fossa değerlendirmesi",
+              "text": "Posterior fossa aktivitesi uygun tomografik/projeksiyon görüntülerde ayrıca incelenmiştir.",
+              "page": 50,
+              "id": "6.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Rezidü perfüzyon",
+              "text": "(...) intrakraniyal parankimde izlenen radyofarmasötik tutulumu nedeniyle tam perfüzyon yokluğu kriteri karşılanmamaktadır.",
+              "page": 50,
+              "id": "6.5-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Teknik yetersizlik",
+              "text": "Enjeksiyon veya görüntü kalitesindeki yetersizlik nedeniyle intrakraniyal perfüzyon yokluğu güvenilir biçimde gösterilememiştir.",
+              "page": 50,
+              "id": "6.5-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2685,6 +4631,48 @@ const library = {
               "label": "Şant geçiş yokluğu",
               "text": "İnceleme süresince distal şant segmentine/peritoneal kaviteye aktivite geçişi izlenmemiştir.",
               "page": 30
+            },
+            {
+              "label": "Konveksiteye geçiş",
+              "text": "Radyofarmasötiğin bazal sisternalardan serebral konveksitelere ulaşımı (...) saatte izlenmiştir.",
+              "page": 51,
+              "id": "6.6-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Asimetrik konveksite",
+              "text": "Konveksite düzeyinde BOS dağılımında (...) tarafta göreceli gecikme mevcuttur.",
+              "page": 51,
+              "id": "6.6-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Ventriküler retansiyon",
+              "text": "Geç görüntülerde ventriküler aktivitenin devam ettiği izlenmiştir; klinik ve MRG ile birlikte değerlendirilmelidir.",
+              "page": 51,
+              "id": "6.6-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Nazal aktivite",
+              "text": "Nazal kavite düzeyinde intratekal ajana ait olabilecek fokal aktivite izlenmiştir; örnek ölçümü ve anatomik korelasyon gereklidir.",
+              "page": 51,
+              "id": "6.6-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Şant distal geçiş",
+              "text": "Şant hattı boyunca aktivitenin distal peritoneal alana ulaştığı izlenmiştir.",
+              "page": 51,
+              "id": "6.6-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Şant gecikmesi",
+              "text": "Şant rezervuarında persistan aktivite izlenmekte olup distal geçiş gecikmiştir; teknik ve klinik koşullarla yorumlanmalıdır.",
+              "page": 51,
+              "id": "6.6-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2820,6 +4808,139 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bezlerde (...) derecede konsantrasyon ve/veya sekresyon disfonksiyonu mevcuttur.",
               "page": 31
+            },
+            {
+              "label": "Sağ parotis disfonksiyonu",
+              "text": "Sağ parotis bezinde erken konsantrasyon fazı ve sialogog sonrası boşalma diğer bezlere göre azalmıştır.",
+              "page": 53,
+              "id": "7.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Sol parotis sekresyon kaybı",
+              "text": "Sol parotis bezinde radyofarmasötik konsantrasyonu korunmuş olup sialogog sonrası aktivite azalması yetersizdir.",
+              "page": 53,
+              "id": "7.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Sağ submandibular tutulum azalması",
+              "text": "Sağ submandibular bezde progresif konsantrasyon diğer bezlere göre düşük düzeydedir.",
+              "page": 53,
+              "id": "7.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Sol submandibular retansiyon",
+              "text": "Sol submandibular bezde stimülasyon sonrasında persistan aktivite retansiyonu izlenmiştir.",
+              "page": 53,
+              "id": "7.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Parotis baskın disfonksiyon",
+              "text": "Bilateral parotis bezlerinde submandibular bezlere kıyasla daha belirgin fonksiyon kaybı izlenmektedir.",
+              "page": 53,
+              "id": "7.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Submandibular baskın disfonksiyon",
+              "text": "Her iki submandibular bezde tutulum ve sekresyon fazları parotis bezlerine kıyasla belirgin bozulmuştur.",
+              "page": 53,
+              "id": "7.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Dört bezde ileri kayıp",
+              "text": "Dört majör tükürük bezinde ileri derecede azalmış konsantrasyon ve belirgin yetersiz stimülasyon yanıtı mevcuttur.",
+              "page": 53,
+              "id": "7.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Spontan sekresyon",
+              "text": "Sialogog uygulanmadan önce bez aktivitesinde spontan azalma izlenmiştir; kantitatif sekresyon hesabı bu durumdan etkilenebilir.",
+              "page": 53,
+              "id": "7.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Sekresyon sonrası yeniden dolum",
+              "text": "Sialogog sonrası aktivite azalmasını takiben bezlerde yeniden konsantrasyon izlenmektedir.",
+              "page": 53,
+              "id": "7.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Oral aktivite artışı",
+              "text": "Sialogog sonrası oral kavitede aktivite artışı izlenmiş olup tükürük sekresyonuna geçiş ile uyumludur.",
+              "page": 53,
+              "id": "7.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Oral geçiş azlığı",
+              "text": "Stimülasyon sonrası oral kavite aktivitesinde beklenen artış belirgin değildir.",
+              "page": 53,
+              "id": "7.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Sekresyon asimetrisi",
+              "text": "Bilateral parotis bezlerinin stimülasyon sonrası boşalma eğrilerinde belirgin asimetri mevcuttur.",
+              "page": 53,
+              "id": "7.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Dört bez SF",
+              "text": "Sekresyon fraksiyonları sağ parotis % (...), sol parotis % (...), sağ submandibular % (...), sol submandibular % (...) olarak ölçülmüştür.",
+              "page": 53,
+              "id": "7.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Tmax değerleri",
+              "text": "Maksimum konsantrasyona ulaşma süreleri dört bez için sırasıyla (...) / (...) / (...) / (...) dk olarak hesaplanmıştır.",
+              "page": 54,
+              "id": "7.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Yetersiz stimülasyon",
+              "text": "Sialogog uygulamasının yetersiz veya standart dışı olması nedeniyle sekresyon yanıtı sınırlı güvenilirliktedir.",
+              "page": 54,
+              "id": "7.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "Süperpozisyon",
+              "text": "Submandibular bez ROI'sine oral kavite aktivitesinin süperpozisyonu kantitatif ölçümü etkilemektedir.",
+              "page": 54,
+              "id": "7.1-v2-16",
+              "edition": "V2"
+            },
+            {
+              "label": "Cerrahi sonrası",
+              "text": "(...) tükürük bezi cerrahi lojunda belirgin fonksiyone bez aktivitesi izlenmemiştir.",
+              "page": 54,
+              "id": "7.1-v2-17",
+              "edition": "V2"
+            },
+            {
+              "label": "İzole sekretuar bozukluk",
+              "text": "Bezlerin konsantrasyon fonksiyonu korunmuş olup esas patoloji stimülasyon sonrası sekresyon fazındadır.",
+              "page": 54,
+              "id": "7.1-v2-18",
+              "edition": "V2"
+            },
+            {
+              "label": "İzole konsantrasyon bozukluğu",
+              "text": "(...) bezinde konsantrasyon kapasitesi azalmış olmakla birlikte mevcut aktivitenin stimülasyon sonrası boşalması görece korunmuştur.",
+              "page": 54,
+              "id": "7.1-v2-19",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2929,6 +5050,97 @@ const library = {
               "label": "Sonuç",
               "text": "(...) paterninde hepatobiliyer fonksiyon bozukluğu izlenmiştir; klinik, laboratuvar ve USG/MRCP ile korelasyon önerilir.",
               "page": 32
+            },
+            {
+              "label": "Hepatik ekstraksiyon",
+              "text": "Vasküler fazı takiben karaciğer parankiminde hızlı ve homojen radyofarmasötik ekstraksiyonu izlenmiştir.",
+              "page": 55,
+              "id": "7.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Uzamış kan havuzu",
+              "text": "Kan havuzu aktivitesinin persistan olması ve yavaş hepatik ekstraksiyon hepatoselüler fonksiyon bozukluğu ile ilişkili olabilir.",
+              "page": 55,
+              "id": "7.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "İntrahepatik staz",
+              "text": "İntrahepatik safra yollarında persistan aktivite retansiyonu izlenmiştir.",
+              "page": 55,
+              "id": "7.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Koledok retansiyonu",
+              "text": "Koledok düzeyinde biriken aktivitenin duodenuma geçişi gecikmiştir.",
+              "page": 55,
+              "id": "7.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Safra kesesi geç dolum",
+              "text": "Safra kesesi ancak (...) dakika/saat gecikmiş görüntülerde vizüalize olmuştur.",
+              "page": 55,
+              "id": "7.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Bağırsak geç, kese erken",
+              "text": "Safra kesesi fizyolojik sürede görüntülenmiş olup intestinal aktivite geç görüntülerde ortaya çıkmıştır.",
+              "page": 55,
+              "id": "7.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Kese yok, bağırsak var",
+              "text": "İntestinal aktivite izlenmesine karşın uygun süre ve protokolde safra kesesi vizüalize olmamıştır.",
+              "page": 55,
+              "id": "7.2-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Kese kontraksiyonu",
+              "text": "Standart uyarı sonrası safra kesesi aktivitesinde progresif azalma izlenmiştir; ejeksiyon fraksiyonu % (...)'dir.",
+              "page": 55,
+              "id": "7.2-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Paradoksal dolum",
+              "text": "Stimülasyon sonrası safra kesesi aktivitesinde beklenen azalma yerine artış izlenmiştir; ölçüm ve protokol kontrol edilmelidir.",
+              "page": 55,
+              "id": "7.2-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Postkolesistektomi kaçak",
+              "text": "Safra kesesi lojunda/batın içinde giderek artan ekstrabiliyer aktivite safra kaçağı lehinedir.",
+              "page": 56,
+              "id": "7.2-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Dren aktivitesi",
+              "text": "Cerrahi dren trasesi ve dren torbasında zamanla artan aktivite izlenmiştir.",
+              "page": 56,
+              "id": "7.2-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Enterogastrik reflü",
+              "text": "İntestinal aktiviteyi takiben mide lümenine retrograd radyofarmasötik geçişi izlenmiştir.",
+              "page": 56,
+              "id": "7.2-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Uzun açlık etkisi",
+              "text": "Uzamış açlık öyküsü nedeniyle safra kesesi dolumunun gecikmesi yalancı pozitifliğe neden olabilir.",
+              "page": 56,
+              "id": "7.2-v2-13",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -2973,6 +5185,41 @@ const library = {
               "label": "Sonuç",
               "text": "Bağırsaklara biliyer ekskresyon gösterilememiştir; biliyer atrezi ve ağır hepatoselüler disfonksiyon ayrımı için ivedi pediatrik hepatobiliyer değerlendirme önerilir.",
               "page": 33
+            },
+            {
+              "label": "Erken hepatik tutulum",
+              "text": "Yenidoğanda erken hepatik ekstraksiyon korunmuş olmakla birlikte intestinal ekskresyon izlenmemiştir.",
+              "page": 56,
+              "id": "7.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hepatoselüler disfonksiyon",
+              "text": "Karaciğerde yavaş ekstraksiyon ve persistan kan havuzu aktivitesi belirgin hepatoselüler disfonksiyon lehinedir.",
+              "page": 56,
+              "id": "7.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç bağırsak geçişi",
+              "text": "(...) saatlik gecikmiş görüntülerde bağırsak aktivitesi net olarak izlenmiştir; biliyer açıklığı desteklemektedir.",
+              "page": 56,
+              "id": "7.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Üriner süperpozisyon",
+              "text": "Alt abdomen aktivitesinin bağırsak lümeni yerine üriner kontaminasyona ait olabileceği değerlendirilmiştir.",
+              "page": 57,
+              "id": "7.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekskresyon yokluğu",
+              "text": "Uygun gecikmiş görüntülerde intestinal ekskresyon gösterilememiştir; bulgu biliyer atrezi için özgül değildir.",
+              "page": 57,
+              "id": "7.3-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3039,6 +5286,55 @@ const library = {
               "label": "Sonuç - negatif",
               "text": "Ektopik gastrik mukoza lehine sintigrafik bulgu saptanmamıştır.",
               "page": 33
+            },
+            {
+              "label": "Eş zamanlı fokal tutulum",
+              "text": "Gastrik mukoza aktivitesiyle eş zamanlı ortaya çıkan ve paralel artış gösteren sağ alt kadran odağı izlenmiştir.",
+              "page": 57,
+              "id": "7.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Atipik lokalizasyon",
+              "text": "Orta abdominal bölgede gastrik aktiviteyle paralel artış gösteren fokal tutulum ektopik gastrik mukoza açısından şüphelidir.",
+              "page": 57,
+              "id": "7.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Mobil odak",
+              "text": "Dinamik seride yer değiştiren intestinal aktivite izlendiğinden sabit ektopik gastrik mukoza odağı lehine yorumlanmamıştır.",
+              "page": 58,
+              "id": "7.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Üreter taklidi",
+              "text": "Sağ alt kadranda izlenen aktivitenin üreter trasesine lokalize olduğu belirlenmiştir.",
+              "page": 58,
+              "id": "7.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Mesane komşuluğu",
+              "text": "Pelvik odak yoğun mesane aktivitesine komşu olup miksiyon sonrası görüntülerde ayrıca değerlendirilmiştir.",
+              "page": 58,
+              "id": "7.4-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "SPECT lokalizasyonu",
+              "text": "Şüpheli aktivite odağı SPECT/BT'de ince bağırsak ansı komşuluğuna lokalize edilmiştir.",
+              "page": 58,
+              "id": "7.4-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif kısıt",
+              "text": "Ektopik gastrik mukoza lehine fokal tutulum saptanmamış olup küçük veya gastrik mukoza içermeyen Meckel divertikülü dışlanamaz.",
+              "page": 58,
+              "id": "7.4-v2-07",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3112,6 +5408,69 @@ const library = {
               "label": "Sonuç",
               "text": "İlk aktivite ekstravazasyonu (...) düzeyinde izlenmiş olup aktif gastrointestinal kanama lehinedir. Bulgular klinik ekibe iletilmiştir (... zaman/kişi).",
               "page": 34
+            },
+            {
+              "label": "İlk ortaya çıkış",
+              "text": "İncelemenin (...) dakikasında (...) lokalizasyonunda vasküler yapıların dışında yeni aktivite birikimi izlenmiştir.",
+              "page": 59,
+              "id": "7.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Zamanla artış",
+              "text": "Tanımlanan odakta ardışık görüntüler boyunca aktivite yoğunluğu progresif artmaktadır.",
+              "page": 59,
+              "id": "7.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Antegrad yayılım",
+              "text": "Başlangıç odağından distal bağırsak anslarına doğru intraluminal aktivite ilerleyişi izlenmiştir.",
+              "page": 59,
+              "id": "7.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Retrograd yayılım",
+              "text": "İlk kanama odağından proksimal bağırsak segmentlerine doğru retrograd aktivite hareketi mevcuttur.",
+              "page": 59,
+              "id": "7.5-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "İntermittan kanama",
+              "text": "Dinamik seride aktivite ekstravazasyonu aralıklı ortaya çıkmakta olup inceleme boyunca kesintili kanama paterni göstermektedir.",
+              "page": 59,
+              "id": "7.5-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç aktivite, kaynak belirsiz",
+              "text": "Gecikmiş seride bağırsak lümeninde aktivite mevcut olmakla birlikte ilk ekstravazasyon odağı gösterilememiştir.",
+              "page": 59,
+              "id": "7.5-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Üst-alt ayrımı",
+              "text": "İlk aktivite birikimi (...) bölgesinde olup ince/kalın bağırsak kaynağı anatomik korelasyonla değerlendirilmiştir.",
+              "page": 59,
+              "id": "7.5-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Vasküler taklit",
+              "text": "Sabit aktivite odağının vasküler yapı ile uyumlu olduğu ve intraluminal hareket göstermediği izlenmiştir.",
+              "page": 59,
+              "id": "7.5-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif inceleme",
+              "text": "Görüntüleme süresince aktif gastrointestinal kanama lehine ekstravazasyon saptanmamıştır; intermittan kanama dışlanamaz.",
+              "page": 59,
+              "id": "7.5-v2-09",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3191,6 +5550,90 @@ const library = {
               "label": "Sonuç",
               "text": "Standardize solid öğün ile (...) derecede gecikmiş/hızlanmış gastrik boşalma izlenmiştir.",
               "page": 35
+            },
+            {
+              "label": "Retansiyon tablosu",
+              "text": "Gastrik retansiyon 1., 2. ve 4. saatlerde sırasıyla % (...), % (...) ve % (...) olarak hesaplanmıştır.",
+              "page": 60,
+              "id": "7.6-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Erken hızlı boşalma",
+              "text": "Erken zaman noktasındaki gastrik retansiyon kullanılan standart öğüne özgü alt referans sınırının altındadır.",
+              "page": 60,
+              "id": "7.6-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç gecikme",
+              "text": "Erken boşalma görece korunmuş olmakla birlikte geç zaman noktasında gastrik retansiyon artmıştır.",
+              "page": 60,
+              "id": "7.6-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Erken gecikme, geç normal",
+              "text": "Erken görüntülerde retansiyon artmış, 4. saat retansiyonu protokole özgü normal aralıkta ölçülmüştür.",
+              "page": 60,
+              "id": "7.6-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Rawdata T1/2",
+              "text": "Ham retansiyon eğrisinde aktivitenin %50 düzeyine ulaşma süresi (...) dk olarak ölçülmüştür.",
+              "page": 60,
+              "id": "7.6-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Fit T1/2",
+              "text": "Belirtilen eğri uyum yöntemiyle (örn. lineer fit) hesaplanan T1/2 (...) dk olup ham verideki gözlenen yarı boşalma süresiyle eşdeğer olmayabilir.",
+              "page": 60,
+              "id": "7.6-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "T1/2 ulaşılamadı",
+              "text": "Görüntüleme süresi içinde retansiyon %50'nin altına inmediğinden gözlenen T1/2 hesaplanamamıştır.",
+              "page": 60,
+              "id": "7.6-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Eksik öğün",
+              "text": "Standart öğünün yalnızca % (...) kadarı tüketilmiş olup standart referans değerlerle karşılaştırma sınırlıdır.",
+              "page": 60,
+              "id": "7.6-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Kusma",
+              "text": "İnceleme sırasında kusma meydana gelmiş olup retansiyon ölçümleri güvenilir değildir.",
+              "page": 61,
+              "id": "7.6-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Hiperglisemi",
+              "text": "İnceleme öncesi glukoz (...) mg/dL olarak ölçülmüş olup hipergliseminin gastrik boşalma üzerine etkisi dikkate alınmalıdır.",
+              "page": 61,
+              "id": "7.6-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Mide cerrahisi",
+              "text": "Cerrahiye bağlı değişen mide anatomisi nedeniyle standart sağlam mide referansları doğrudan uygulanamamıştır.",
+              "page": 61,
+              "id": "7.6-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Katı-sıvı ayrımı",
+              "text": "Katı faz boşalması (...) olup sıvı faz bu protokol kapsamında değerlendirilmemiştir.",
+              "page": 61,
+              "id": "7.6-v2-12",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3254,6 +5697,48 @@ const library = {
               "label": "Negatif reflü",
               "text": "İnceleme süresince gastroözofageal reflü gösterilememiştir.",
               "page": 36
+            },
+            {
+              "label": "Proksimal retansiyon",
+              "text": "Özofagus proksimal kesiminde bolus geçişi gecikmiş ve rezidü aktivite izlenmiştir.",
+              "page": 61,
+              "id": "7.7-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Distal staz",
+              "text": "Distal özofagusta persistan aktivite retansiyonu ve mideye geçişte gecikme mevcuttur.",
+              "page": 61,
+              "id": "7.7-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Tekrarlayan yutkunma",
+              "text": "Tekrarlayan yutkunmalarla özofageal rezidü aktivitesinde kısmi azalma izlenmiştir.",
+              "page": 62,
+              "id": "7.7-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Reflü seviyesi",
+              "text": "Gastrik içeriğe ait aktivitenin özofagusun (...) düzeyine kadar retrograd ulaştığı izlenmiştir.",
+              "page": 62,
+              "id": "7.7-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Pozisyon ilişkili reflü",
+              "text": "Reflü epizodu yalnızca (...) pozisyonunda izlenmiştir.",
+              "page": 62,
+              "id": "7.7-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif sınırlılık",
+              "text": "İzlem süresince reflü gösterilememiştir; aralıklı gastroözofageal reflü dışlanamaz.",
+              "page": 62,
+              "id": "7.7-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3309,6 +5794,41 @@ const library = {
               "label": "Sonuç",
               "text": "(...) düzeyinde transit gecikmesi/hızlanması ile uyumlu sintigrafik patern izlenmiştir.",
               "page": 36
+            },
+            {
+              "label": "Çekuma ulaşım",
+              "text": "İşaretli öğün aktivitesinin çekuma ilk ulaşımı (...) saat olarak kaydedilmiştir.",
+              "page": 62,
+              "id": "7.8-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "İnce bağırsak gecikmesi",
+              "text": "İzlem sonunda aktivitenin önemli bölümü ince bağırsak anslarında izlenmekte olup kolona geçiş gecikmiştir.",
+              "page": 62,
+              "id": "7.8-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Sağ kolon retansiyonu",
+              "text": "Geç görüntülerde aktivite ağırlıklı olarak sağ kolon segmentlerinde retansiyone kalmıştır.",
+              "page": 62,
+              "id": "7.8-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Rektosigmoid retansiyon",
+              "text": "Distal kolon ve rektosigmoid düzeyinde persistan aktivite birikimi izlenmiştir.",
+              "page": 63,
+              "id": "7.8-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Geometrik merkez",
+              "text": "Kolonik geometrik merkez (...) saat için (...) olarak hesaplanmış ve protokole özgü referanslarla değerlendirilmiştir.",
+              "page": 63,
+              "id": "7.8-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3364,6 +5884,41 @@ const library = {
               "label": "Sonuç",
               "text": "Retiküloendotelyal dağılımda (...) değişiklikler izlenmiştir; morfolojik görüntüleme ve laboratuvarla korelasyon önerilir.",
               "page": 37
+            },
+            {
+              "label": "Kolloid shift",
+              "text": "Karaciğer kolloid tutulumuna göre dalak ve kemik iliği aktivitesinde göreceli artış izlenmiştir.",
+              "page": 63,
+              "id": "7.9-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Portal hipertansiyon paterni",
+              "text": "Splenomegali ve karaciğer-dalak aktivite dağılımındaki değişiklikler kronik karaciğer hastalığı/portal hipertansiyon ile ilişkili olabilir.",
+              "page": 63,
+              "id": "7.9-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Fokal defekt",
+              "text": "Karaciğer (...) segmentinde kolloid tutulum defekti izlenmiştir; morfolojik karakterizasyon önerilir.",
+              "page": 63,
+              "id": "7.9-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kolloid-avid lezyon",
+              "text": "BT'de tanımlanan hepatik lezyonda çevre parankime benzer/artmış kolloid tutulumu izlenmiştir; Kupffer hücresi içeren lezyon olasılığı mevcuttur.",
+              "page": 63,
+              "id": "7.9-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterojen ekstraksiyon",
+              "text": "Karaciğer parankiminde heterojen retiküloendotelyal aktivite dağılımı mevcuttur.",
+              "page": 64,
+              "id": "7.9-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3410,6 +5965,41 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lokalizasyonunda fonksiyone dalak dokusu lehine sintigrafik bulgular mevcuttur.",
               "page": 37
+            },
+            {
+              "label": "Splenozis çoklu",
+              "text": "Abdominopelvik alanda multipl fokal hasarlanmış eritrosit tutulumu izlenmiştir; splenozis lehinedir.",
+              "page": 64,
+              "id": "7.10-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Pankreas kuyruğu",
+              "text": "Pankreas kuyruk komşuluğundaki nodülde dalak dokusuna benzer özgül tutulum izlenmiştir.",
+              "page": 64,
+              "id": "7.10-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Torakal splenozis",
+              "text": "Geçirilmiş splenik/diyafragmatik travma öyküsü bulunan hastada torakal nodüllerde dalak dokusu ile uyumlu tutulum mevcuttur.",
+              "page": 64,
+              "id": "7.10-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Dalak lojunda rezidü",
+              "text": "Splenektomi lojunda fonksiyone splenik doku lehine fokal aktivite izlenmiştir.",
+              "page": 64,
+              "id": "7.10-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Zayıf işaretleme",
+              "text": "Yüksek kan havuzu aktivitesi ve yetersiz splenik kontrast nedeniyle küçük splenik doku odaklarının değerlendirilmesi sınırlıdır.",
+              "page": 64,
+              "id": "7.10-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3452,6 +6042,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lezyonunun kan havuzu paterni hemanjiyomu desteklemektedir; anatomik görüntüleme ile birlikte değerlendirilmelidir.",
               "page": 38
+            },
+            {
+              "label": "Erken fotopeni, geç dolum",
+              "text": "Erken fazda düşük aktivite gösteren hepatik lezyonda gecikmiş kan havuzu görüntülerinde belirgin aktivite birikimi izlenmiştir.",
+              "page": 65,
+              "id": "7.11-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Periferik dolum",
+              "text": "Hepatik lezyonun periferinde geç kan havuzu aktivitesi izlenmekte olup santral komponent fotopeniktir.",
+              "page": 65,
+              "id": "7.11-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Küçük lezyon",
+              "text": "Küçük boyutlu hepatik lezyonun kan havuzu karakterizasyonu uzaysal çözünürlük nedeniyle sınırlıdır.",
+              "page": 65,
+              "id": "7.11-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Atipik patern",
+              "text": "Lezyonda tipik gecikmiş kan havuzu birikimi izlenmemiştir; skleroze hemanjiyom dahil ayırıcı tanı için dinamik MRG önerilir.",
+              "page": 65,
+              "id": "7.11-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3492,6 +6110,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) düzeyinden gastrointestinal protein kaybı olasılığını destekleyen bulgular mevcuttur.",
               "page": 38
+            },
+            {
+              "label": "Erken kaçak odağı",
+              "text": "(...) saatte (...) bağırsak segmenti düzeyinde vasküler dağılım dışında yeni aktivite birikimi izlenmiştir.",
+              "page": 66,
+              "id": "7.12-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "İntraluminal ilerleyiş",
+              "text": "Ekstravasküler aktivitenin sonraki görüntülerde bağırsak lümeni boyunca ilerlediği izlenmiştir.",
+              "page": 66,
+              "id": "7.12-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç yaygın aktivite",
+              "text": "Geç görüntülerde yaygın intestinal aktivite bulunmakla birlikte protein kaybının başlangıç odağı lokalize edilememiştir.",
+              "page": 66,
+              "id": "7.12-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Serbest ajan etkisi",
+              "text": "Mide/tiroid aktivitesi serbest radyofarmasötik olasılığını düşündürmekte olup intestinal aktivitenin yorumu sınırlıdır.",
+              "page": 66,
+              "id": "7.12-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3541,6 +6187,41 @@ const library = {
               "label": "Sonuç",
               "text": "Planlanan rezeksiyon alanı dışında kalan fonksiyonel karaciğer rezervi (...) olup cerrahi risk değerlendirmesinde diğer klinik parametrelerle birlikte kullanılmalıdır.",
               "page": 39
+            },
+            {
+              "label": "Gelecek karaciğer kalıntısı",
+              "text": "Planlanan rezeksiyon dışında kalacak segmentlerin fonksiyonel katkısı % (...) olarak hesaplanmıştır.",
+              "page": 67,
+              "id": "7.13-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Segmental fonksiyon",
+              "text": "Karaciğer segment (...) düzeyinde diğer segmentlere göre azalmış mebrofenin ekstraksiyonu izlenmiştir.",
+              "page": 67,
+              "id": "7.13-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Volüm-fonksiyon uyumsuzluğu",
+              "text": "Kalan karaciğer hacim oranı ile sintigrafik fonksiyon katkısı arasında farklılık mevcuttur.",
+              "page": 67,
+              "id": "7.13-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Embolizasyon sonrası",
+              "text": "Portal ven embolizasyonu sonrasında hedef dışı kalacak karaciğer segmentlerinin fonksiyonel katkısı % (...) düzeyinden % (...) düzeyine değişmiştir.",
+              "page": 67,
+              "id": "7.13-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilirubin etkisi",
+              "text": "Yüksek bilirubin düzeyi hepatobiliyer ajan ekstraksiyonunu etkileyebileceğinden kantitatif sonuç klinik bağlamda yorumlanmalıdır.",
+              "page": 67,
+              "id": "7.13-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3628,6 +6309,69 @@ const library = {
               "label": "Sonuç",
               "text": "(...) ekstremitede lenfatik transport bozukluğu ile uyumlu bulgular izlenmiştir; lenfödem lehine değerlendirilmiştir.",
               "page": 40
+            },
+            {
+              "label": "İnguinal geçiş gecikmesi",
+              "text": "(...) alt ekstremiteden inguinal lenf nodlarına aktivite ulaşımı karşı tarafa kıyasla gecikmiştir.",
+              "page": 68,
+              "id": "8.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Aksiller geçiş yok",
+              "text": "(...) üst ekstremitede inceleme süresince aksiller lenf nodu vizüalizasyonu izlenmemiştir.",
+              "page": 68,
+              "id": "8.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Dermal backflow lokal",
+              "text": "(...) ekstremitenin distal kesiminde sınırlı dermal geri akım paterni izlenmiştir.",
+              "page": 68,
+              "id": "8.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Dermal backflow yaygın",
+              "text": "Ekstremite boyunca geniş alana yayılan dermal geri akım ve subkutan aktivite retansiyonu mevcuttur.",
+              "page": 68,
+              "id": "8.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Kollateral akım",
+              "text": "Ana lenfatik drenaj trasesine alternatif kollateral lenfatik kanallar izlenmiştir.",
+              "page": 68,
+              "id": "8.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Popliteal drenaj",
+              "text": "Popliteal fossada lenf nodu vizüalizasyonu derin/kollateral drenaj yolu ile ilişkili olabilir.",
+              "page": 69,
+              "id": "8.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Egzersiz yanıtı",
+              "text": "Standart egzersiz sonrası proksimal lenfatik geçişte belirgin artış izlenmiştir.",
+              "page": 69,
+              "id": "8.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Egzersize yanıtsız",
+              "text": "Egzersiz sonrası görüntülerde de lenfatik geçiş ve bölgesel nodal tutulum belirgin düzelmemiştir.",
+              "page": 69,
+              "id": "8.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Cerrahi ilişkili",
+              "text": "Lenf nodu diseksiyonu yapılan tarafta proksimal drenaj azalması ve alternatif drenaj yolları izlenmiştir.",
+              "page": 69,
+              "id": "8.1-v2-09",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3701,6 +6445,55 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lokalizasyonunda (...) adet olası sentinel lenf nodu görüntülenmiş olup cerrahi gamma prob ile korelasyon önerilir.",
               "page": 41
+            },
+            {
+              "label": "Tek aksiller sentinel",
+              "text": "Enjeksiyon alanından doğrudan lenfatik kanal ile ulaşılan tek aksiller nodal odak sentinel lenf nodu olarak işaretlenmiştir.",
+              "page": 70,
+              "id": "8.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Çoklu sentinel",
+              "text": "Birden fazla doğrudan drenaj yolu ile ilişkili aksiller nodal odaklar sentinel adayları olarak belirlenmiştir.",
+              "page": 70,
+              "id": "8.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "İnternal mammarian drenaj",
+              "text": "İnternal mammarian zincirde doğrudan lenfatik drenajla ilişkili nodal tutulum izlenmiştir.",
+              "page": 70,
+              "id": "8.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "İnterpektoral sentinel",
+              "text": "SPECT/BT'de pektoral kaslar arasında sentinel lenf nodu adayı lokalize edilmiştir.",
+              "page": 70,
+              "id": "8.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç ikinci istasyon",
+              "text": "Geç seride ilk nodal odağın proksimalinde ek lenf nodu vizüalizasyonu izlenmiş olup ikinci istasyon olasılığı mevcuttur.",
+              "page": 70,
+              "id": "8.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Enjeksiyon süperpozisyonu",
+              "text": "Enjeksiyon sahasına yakın nodal odağın planar görüntülerde ayrımı güç olup SPECT/BT ile lokalizasyon yapılmıştır.",
+              "page": 70,
+              "id": "8.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Cilt işaretleme",
+              "text": "Sentinel nodal odağın cilt izdüşümü (...) pozisyonunda işaretlenmiştir; intraoperatif gama probu ile doğrulama gereklidir.",
+              "page": 70,
+              "id": "8.2-v2-07",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3768,6 +6561,48 @@ const library = {
               "label": "Sonuç",
               "text": "(...) havza ve (...) anatomik lokalizasyonda sentinel lenf nodları haritalanmıştır.",
               "page": 41
+            },
+            {
+              "label": "İnterval nod",
+              "text": "Primer lezyon ile bölgesel lenfatik havza arasında interval sentinel nod izlenmiştir.",
+              "page": 71,
+              "id": "8.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Çoklu havza",
+              "text": "Enjeksiyon bölgesinden (...) ve (...) lenfatik havzalarına ayrı drenaj yolları izlenmiştir.",
+              "page": 71,
+              "id": "8.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Kontralateral drenaj",
+              "text": "Primer lezyon tarafının karşısındaki lenfatik havzaya doğrudan drenaj izlenmiştir.",
+              "page": 71,
+              "id": "8.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Baş-boyun derin nod",
+              "text": "SPECT/BT'de derin servikal/parotid komşuluğunda sentinel nodal odak lokalize edilmiştir.",
+              "page": 71,
+              "id": "8.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Popliteal sentinel",
+              "text": "Alt ekstremite primer lezyonundan popliteal havzaya doğrudan lenfatik drenaj izlenmiştir.",
+              "page": 71,
+              "id": "8.3-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Gecikmiş vizüalizasyon",
+              "text": "Erken görüntülerde nodal odak izlenmemiş, gecikmiş seride (...) havzasında sentinel adayları belirginleşmiştir.",
+              "page": 71,
+              "id": "8.3-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3814,6 +6649,41 @@ const library = {
               "label": "Negatif",
               "text": "İnceleme süresince belirgin ekstralenfatik aktivite birikimi saptanmamıştır.",
               "page": 42
+            },
+            {
+              "label": "Plevral kaçak",
+              "text": "Lenfatik trasesi dışında (...) hemitoraksta zamanla artan aktivite birikimi şilöz kaçak lehinedir.",
+              "page": 72,
+              "id": "8.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Peritoneal kaçak",
+              "text": "Abdominal kavite içinde lenfatik sistem dışına yayılan aktivite izlenmiştir.",
+              "page": 72,
+              "id": "8.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Dren torbası",
+              "text": "Lenfatik ajan aktivitesinin cerrahi dren torbasına geçtiği gösterilmiştir.",
+              "page": 72,
+              "id": "8.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kesin kaynak yok",
+              "text": "Ekstralenfatik aktivite birikimi gösterilmiş olmakla birlikte kaçak noktası uzaysal çözünürlük nedeniyle belirlenememiştir.",
+              "page": 72,
+              "id": "8.4-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Geç düşük debi",
+              "text": "Erken seride izlenmeyen ekstralenfatik aktivite gecikmiş görüntülerde belirginleşmiştir.",
+              "page": 72,
+              "id": "8.4-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3929,6 +6799,76 @@ const library = {
               "label": "Sonuç - negatif",
               "text": "İnceleme alanında aktif lökosit akümülasyonu gösteren enfeksiyon odağı saptanmamıştır.",
               "page": 43
+            },
+            {
+              "label": "Zamana bağlı artış",
+              "text": "Zaman ve bozunma düzeltmesi dikkate alınmış seri görüntülerde (...) odağının referans dokuya göre aktivitesi artmaktadır.",
+              "page": 74,
+              "id": "9.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Azalan tutulum",
+              "text": "(...) lokalizasyonunda izlenen erken lökosit aktivitesi gecikmiş görüntülerde göreceli olarak azalmıştır.",
+              "page": 74,
+              "id": "9.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Kemik iliği uyumsuzluğu",
+              "text": "Lökosit tutulumu izlenen osseöz alanın kolloid kemik iliği görüntülerinde karşılığı bulunmamaktadır; enfeksiyon lehine uyumsuz patern mevcuttur.",
+              "page": 74,
+              "id": "9.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kemik iliği uyumu",
+              "text": "Lökosit aktivitesi fizyolojik/genişlemiş kemik iliği dağılımı ile örtüşmektedir; enfeksiyon açısından özgül değildir.",
+              "page": 74,
+              "id": "9.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Yumuşak doku odak",
+              "text": "SPECT/BT'de lökosit tutulumu kemik korteksinden ayrı, yumuşak doku koleksiyonu ile ilişkili olarak lokalize edilmiştir.",
+              "page": 74,
+              "id": "9.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Protez arayüzü",
+              "text": "Protez çevresinde kemik-komponent arayüzüne lokalize, geç görüntülerde artan lökosit tutulumu izlenmiştir.",
+              "page": 74,
+              "id": "9.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Greft çevresi",
+              "text": "Vasküler greft komşuluğunda progresif lökosit birikimi izlenmiştir; greft enfeksiyonu açısından şüphelidir.",
+              "page": 74,
+              "id": "9.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Diabetik ayak",
+              "text": "Ülser komşuluğundaki lökosit odağı SPECT/BT'de (...) kemiğine lokalize edilmiştir.",
+              "page": 74,
+              "id": "9.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Antibiyotik etkisi",
+              "text": "Devam eden antimikrobiyal tedavi ve klinik koşullar negatif incelemenin yorumunda dikkate alınmalıdır.",
+              "page": 74,
+              "id": "9.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Fizyolojik barsak",
+              "text": "Gecikmiş görüntülerdeki intestinal aktivitenin kullanılan ajana özgü fizyolojik dağılım ile ilişkili olabileceği değerlendirilmiştir.",
+              "page": 74,
+              "id": "9.1-v2-10",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -3978,6 +6918,34 @@ const library = {
               "label": "Uyumsuz patern",
               "text": "Lökosit görüntüsündeki (...) odağa karşılık gelen kolloid tutulumu bulunmamaktadır; enfeksiyon lehine değerlendirilebilir.",
               "page": 44
+            },
+            {
+              "label": "Periferik ekspansiyon",
+              "text": "Kemik iliği aktivitesi uzun kemiklerin distal kesimlerine kadar uzanmaktadır; hematopoetik ekspansiyon ile ilişkili olabilir.",
+              "page": 75,
+              "id": "9.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Radyoterapi alanı",
+              "text": "Radyoterapi alanına uyan kemik iliği segmentlerinde kolloid aktivitesi belirgin azalmıştır.",
+              "page": 75,
+              "id": "9.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Protez sonrası yeniden dağılım",
+              "text": "Protez çevresinde kemik iliği dağılımının cerrahiye sekonder değiştiği izlenmiştir.",
+              "page": 75,
+              "id": "9.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Fokal ilik defekti",
+              "text": "(...) kemiği düzeyinde fokal kolloid tutulum defekti mevcuttur; özgül değildir.",
+              "page": 75,
+              "id": "9.2-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4036,6 +7004,41 @@ const library = {
               "label": "Negatif",
               "text": "İnceleme alanında belirgin patolojik Ga-67 akümülasyonu saptanmamıştır.",
               "page": 44
+            },
+            {
+              "label": "Pulmoner diffüz tutulum",
+              "text": "Her iki akciğerde diffüz Ga-67 tutulumu izlenmiştir; enfeksiyöz/inflamatuar süreçler klinik bağlamda değerlendirilmelidir.",
+              "page": 76,
+              "id": "9.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hiler patern",
+              "text": "Bilateral hiler ve mediastinal Ga-67 tutulumu izlenmiştir; granülomatöz hastalık dahil ayırıcı tanı gereklidir.",
+              "page": 76,
+              "id": "9.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Parotis-lakrimal patern",
+              "text": "Parotis ve lakrimal bezlerde simetrik Ga-67 aktivite artışı mevcuttur; sarkoidoz dahil klinik korelasyon önerilir.",
+              "page": 76,
+              "id": "9.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Gecikmiş fokal odak",
+              "text": "(...) lokalizasyonundaki aktivite gecikmiş görüntülerde persiste etmektedir.",
+              "page": 76,
+              "id": "9.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Barsak retansiyonu",
+              "text": "Abdominal odak seri görüntülerde yer değiştirmekte olup fizyolojik bağırsak aktivitesi lehinedir.",
+              "page": 76,
+              "id": "9.3-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4146,6 +7149,69 @@ const library = {
               "label": "Sonuç - pozitif",
               "text": "(...) bölgelerinde MIBG avid hastalık lehine tutulumlar izlenmiştir.",
               "page": 45
+            },
+            {
+              "label": "Adrenal primer",
+              "text": "(...) adrenal lojda yoğun MIBG tutulumu gösteren kitle izlenmiştir; feokromositoma/nöroblastik tümör klinik bağlamda değerlendirilmelidir.",
+              "page": 77,
+              "id": "10.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstraadrenal primer",
+              "text": "Paraaortik/retroperitoneal alanda fokal MIBG-avid kitle izlenmiştir; paraganglioma açısından korelasyon önerilir.",
+              "page": 78,
+              "id": "10.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Kemik iliği paterni",
+              "text": "Aksiyel iskelet ve proksimal uzun kemiklerde heterojen MIBG tutulumu kemik iliği tutulumunu düşündürmektedir.",
+              "page": 78,
+              "id": "10.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kortikal kemik odakları",
+              "text": "(...) kemiklerinde ayrı fokal MIBG tutulumları izlenmiştir.",
+              "page": 78,
+              "id": "10.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Karaciğer referansı",
+              "text": "Hepatik fizyolojik aktivite içinde seçilebilen fokal artış BT'deki lezyon ile örtüşmektedir.",
+              "page": 78,
+              "id": "10.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Nonavid primer",
+              "text": "Bilinen primer kitlede belirgin MIBG tutulumu saptanmamıştır; tümörün MIBG aviditesi gösterilememiştir.",
+              "page": 78,
+              "id": "10.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterojen tümör aviditesi",
+              "text": "Aynı hastada MIBG-avid ve belirgin tutulum göstermeyen lezyonlar bir arada izlenmiştir.",
+              "page": 78,
+              "id": "10.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Curie skor",
+              "text": "Uygun nöroblastom değerlendirmesinde Curie skoru (...) olarak hesaplanmıştır; bölgesel alt skorlar (...) olarak kaydedilmiştir.",
+              "page": 78,
+              "id": "10.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "SIOPEN skor",
+              "text": "İskelet bölgeleri için SIOPEN skoru (...) olarak belirlenmiştir; aynı sistemle önceki incelemeyle karşılaştırılmıştır.",
+              "page": 78,
+              "id": "10.1-v2-09",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4225,6 +7291,55 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lokalizasyonlarında somatostatin reseptör ekspresyonu gösteren hastalık lehine bulgular izlenmiştir.",
               "page": 46
+            },
+            {
+              "label": "Pankreatik odak",
+              "text": "Pankreas (...) kesiminde SSTR analoğu tutulumu gösteren fokal lezyon izlenmiştir.",
+              "page": 79,
+              "id": "10.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Unsinat fizyoloji",
+              "text": "Pankreas unsinat prosesindeki tutulumun fizyolojik varyasyon olabileceği değerlendirilmiş olup anatomik korelasyon önerilir.",
+              "page": 79,
+              "id": "10.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Mezenterik desmoplazi",
+              "text": "Mezenterde radyal uzanımlı yumuşak doku lezyonunda reseptör tutulumu izlenmiştir.",
+              "page": 79,
+              "id": "10.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Hepatik heterojenite",
+              "text": "Karaciğer lezyonlarının reseptör tutulum yoğunlukları arasında belirgin farklılık bulunmaktadır.",
+              "page": 79,
+              "id": "10.2-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Splenik taklit",
+              "text": "Pankreas kuyruğuna komşu odağın aksesuar dalakla ilişkili olabileceği değerlendirilmiştir.",
+              "page": 79,
+              "id": "10.2-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Referans kıyası",
+              "text": "Hedef lezyonun aktivitesi normal karaciğer/dalak referans aktivitesiyle görsel olarak karşılaştırılmıştır.",
+              "page": 79,
+              "id": "10.2-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Tedavi uygunluğu sınırlılığı",
+              "text": "Reseptör tutulumu gösterilmekle birlikte PRRT uygunluğu tüm lezyonların aviditesi, klinik ve organ fonksiyonlarıyla birlikte değerlendirilmelidir.",
+              "page": 79,
+              "id": "10.2-v2-07",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4287,6 +7402,41 @@ const library = {
               "label": "Sonuç",
               "text": "(...) memede fokal artmış sestamibi tutulumu gösteren lezyon mevcuttur; mamografi/USG/MRG ve gerektiğinde biyopsi ile korelasyon önerilir.",
               "page": 47
+            },
+            {
+              "label": "Segmenter tutulum",
+              "text": "(...) meme parankiminde segmenter dağılım gösteren nonmass sestamibi tutulumu izlenmiştir.",
+              "page": 80,
+              "id": "10.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Fokal asimetri",
+              "text": "(...) meme (...) kadranında karşı memeye göre fokal aktivite artışı mevcuttur.",
+              "page": 80,
+              "id": "10.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Multifokal tutulum",
+              "text": "Aynı memede birbirinden ayrı birden fazla sestamibi-avid odak izlenmiştir.",
+              "page": 80,
+              "id": "10.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Posterior lezyon",
+              "text": "Göğüs duvarına yakın posterior lezyon dedektör görüş alanı nedeniyle sınırlı değerlendirilebilmiştir.",
+              "page": 80,
+              "id": "10.3-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Postbiyopsi değişiklik",
+              "text": "Biyopsi lojunda izlenen aktivite artışı işlem sonrası inflamasyon ile ilişkili olabilir.",
+              "page": 80,
+              "id": "10.3-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4336,6 +7486,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) adrenal kortekste baskın fonksiyonel aktivite izlenmiştir; endokrinolojik testler ve diğer lateralizasyon yöntemleriyle korelasyon önerilir.",
               "page": 47
+            },
+            {
+              "label": "Unilateral baskın",
+              "text": "Deksametazon supresyonu altında (...) adrenal bezde belirgin baskın NP-59 tutulumu izlenmiştir.",
+              "page": 81,
+              "id": "10.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Kontralateral supresyon",
+              "text": "(...) adrenal lezyonda aktivite tutulumu mevcut olup karşı adrenal bez aktivitesi baskılanmış görünmektedir.",
+              "page": 81,
+              "id": "10.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral erken aktivite",
+              "text": "Her iki adrenal bezde erken aktivite tutulumu izlenmiş olup bilateral kortikal aktivite açısından klinik korelasyon gereklidir.",
+              "page": 81,
+              "id": "10.4-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Küçük nodül kısıtı",
+              "text": "Küçük adrenal nodülün fonksiyonel karakterizasyonu uzaysal çözünürlük nedeniyle sınırlıdır.",
+              "page": 81,
+              "id": "10.4-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4410,6 +7588,62 @@ const library = {
               "label": "Sonuç",
               "text": "MAA dağılımı (...) olup hedef dışı gastrointestinal tutulum izlenmiştir/izlenmemiştir; şant fraksiyonu % (...). Tedavi planlaması girişimsel radyoloji ve dozimetri ile birlikte değerlendirilmelidir.",
               "page": 48
+            },
+            {
+              "label": "Hedef segment dağılımı",
+              "text": "MAA aktivitesi planlanan (...) segmentlerinin arteriyel dağılım alanında izlenmiştir.",
+              "page": 82,
+              "id": "10.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hedef dışı karaciğer",
+              "text": "Planlanan tedavi alanı dışında kalan karaciğer segmentlerinde MAA tutulumu mevcuttur.",
+              "page": 82,
+              "id": "10.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Gastrik hedef dışı",
+              "text": "Mide duvarına lokalize ekstrahepatik aktivite izlenmiştir; hedef dışı dağılım açısından girişimsel değerlendirme gereklidir.",
+              "page": 82,
+              "id": "10.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Duodenal hedef dışı",
+              "text": "Duodenum komşuluğunda MAA tutulumu izlenmiş olup SPECT/BT ile lokalizasyon doğrulanmıştır.",
+              "page": 82,
+              "id": "10.5-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Safra kesesi dağılımı",
+              "text": "Safra kesesi duvarında aktivite birikimi izlenmiştir; arteriyel hedef dışı dağılım açısından değerlendirilmelidir.",
+              "page": 82,
+              "id": "10.5-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Tümör/normal oranı",
+              "text": "Segmentasyon yöntemi (...) ile tümör/normal karaciğer aktivite oranı (...) olarak hesaplanmıştır.",
+              "page": 82,
+              "id": "10.5-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "Akciğer şant farkı",
+              "text": "Planar ve SPECT/BT tabanlı akciğer şant fraksiyonu sırasıyla % (...) ve % (...) olup yöntem farklılıkları dikkate alınmıştır.",
+              "page": 82,
+              "id": "10.5-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Kateter pozisyonu",
+              "text": "MAA uygulama kateterinin bildirilen lokalizasyonu (...) olup tedavi ile aynı dağılımın sağlanması klinik planlama açısından önemlidir.",
+              "page": 82,
+              "id": "10.5-v2-08",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4460,6 +7694,34 @@ const library = {
               "label": "Sonuç",
               "text": "Y-90 aktivite dağılımı ağırlıklı olarak planlanan hepatik tedavi alanında izlenmiştir; hedef dışı belirgin birikim (...).",
               "page": 48
+            },
+            {
+              "label": "Beklenen hedef dağılımı",
+              "text": "Y-90 bremsstrahlung aktivitesi planlanan tedavi hacmi içinde izlenmiştir.",
+              "page": 83,
+              "id": "10.6-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hedefte heterojen dağılım",
+              "text": "Tedavi edilen hacimde heterojen aktivite dağılımı izlenmektedir; rezidüel tümör canlılığı bu görüntüleme ile değerlendirilemez.",
+              "page": 83,
+              "id": "10.6-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Hedef dışı şüphe",
+              "text": "Tedavi hacmi dışında fokal aktivite izlenmiştir; saçılma ve uzaysal çözünürlük etkisi dikkate alınarak korelasyon önerilir.",
+              "page": 83,
+              "id": "10.6-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "MAA ile fark",
+              "text": "Planlama MAA dağılımı ile tedavi sonrası emisyon dağılımı arasında (...) bölgede farklılık izlenmiştir.",
+              "page": 83,
+              "id": "10.6-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4515,6 +7777,48 @@ const library = {
               "label": "Sonuç",
               "text": "Tedavi sonrası görüntülerde (...) lokalizasyonlarında PSMA hedefli radyoligand tutulumu izlenmiştir.",
               "page": 49
+            },
+            {
+              "label": "Tükürük bezi dağılımı",
+              "text": "Bilateral tükürük bezlerinde beklenen fizyolojik Lu-177 PSMA tutulumu izlenmiştir.",
+              "page": 84,
+              "id": "10.7-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Nodal hedef",
+              "text": "Bilinen (...) lenf nodu lezyonlarında tedavi ajanı tutulumu izlenmiştir.",
+              "page": 84,
+              "id": "10.7-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Osseöz hedef",
+              "text": "İskelet sistemindeki bilinen hedef lezyonlarda heterojen radyoligand dağılımı mevcuttur.",
+              "page": 84,
+              "id": "10.7-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Diskordant lezyon",
+              "text": "Önceki PSMA görüntülemede tanımlanan (...) lezyonda tedavi sonrası belirgin aktivite seçilememiştir; yöntem ve zaman farkları dikkate alınmalıdır.",
+              "page": 84,
+              "id": "10.7-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Seri dozimetri",
+              "text": "(...) saatlerde elde edilen seri SPECT/BT verileri organ/lezyon dozimetri analizi için kullanılmıştır.",
+              "page": 84,
+              "id": "10.7-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "Yanıt kısıtı",
+              "text": "Tedavi sonrası dağılım görüntüleri tek başına objektif tümör yanıtı ölçümü olarak değerlendirilmemiştir.",
+              "page": 84,
+              "id": "10.7-v2-06",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4570,6 +7874,41 @@ const library = {
               "label": "Sonuç",
               "text": "PRRT sonrası beklenen fizyolojik dağılım ile (...) lezyonlarında hedefe yönelik radyoligand tutulumu izlenmiştir.",
               "page": 49
+            },
+            {
+              "label": "Dalak-böbrek dağılımı",
+              "text": "Dalak ve bilateral böbreklerde ajanla uyumlu fizyolojik Lu-177 DOTATATE/DOTATOC tutulumu izlenmiştir.",
+              "page": 85,
+              "id": "10.8-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Hepatik hedef",
+              "text": "Bilinen hepatik nöroendokrin tümör lezyonlarında tedavi ajanı tutulumu mevcuttur.",
+              "page": 85,
+              "id": "10.8-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Mezenterik hedef",
+              "text": "Mezenterik kitlede radyoligand birikimi izlenmiştir.",
+              "page": 85,
+              "id": "10.8-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Heterojen reseptör dağılımı",
+              "text": "Hedef lezyonlar arasında tedavi ajanı tutulumu farklı yoğunluklardadır.",
+              "page": 85,
+              "id": "10.8-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Renal dozimetri",
+              "text": "Seri görüntülemeler üzerinden hesaplanan böbrek absorbe doz değerleri kullanılan dozimetri yöntemi ile (...) olarak bildirilmiştir.",
+              "page": 85,
+              "id": "10.8-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4626,6 +7965,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) tarafta (...) düzeyinde lakrimal drenaj bozukluğu lehine bulgular mevcuttur.",
               "page": 50
+            },
+            {
+              "label": "Kanaliküler gecikme",
+              "text": "Aktivitenin lakrimal punktumdan kanaliküler sisteme geçişi gecikmiştir.",
+              "page": 86,
+              "id": "11.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Kese retansiyonu",
+              "text": "Lakrimal kese düzeyinde persistan aktivite birikimi izlenmiştir.",
+              "page": 86,
+              "id": "11.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Nazolakrimal kanal gecikmesi",
+              "text": "Lakrimal keseye geçiş korunmuş olup nazal kaviteye ulaşım gecikmiştir.",
+              "page": 86,
+              "id": "11.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Asimetrik drenaj",
+              "text": "(...) tarafta nazal kaviteye geçiş karşı tarafa kıyasla belirgin gecikmiştir.",
+              "page": 86,
+              "id": "11.1-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4672,6 +8039,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) testiste perfüzyon bozukluğu izlenmiş olup akut torsiyon açısından acil ürolojik değerlendirme gereklidir.",
               "page": 50
+            },
+            {
+              "label": "Akut perfüzyon kaybı",
+              "text": "(...) testiküler bölgede belirgin perfüzyon azalması izlenmiştir; torsiyon şüphesinde acil ürolojik değerlendirme geciktirilmemelidir.",
+              "page": 87,
+              "id": "11.2-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Periferik hiperemi",
+              "text": "Merkezi düşük aktivite alanı çevresinde artmış skrotal aktivite mevcuttur; gecikmiş torsiyon dahil klinik değerlendirme gereklidir.",
+              "page": 87,
+              "id": "11.2-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Diffüz hiperemi",
+              "text": "(...) hemiskrotumda yaygın perfüzyon ve kan havuzu artışı izlenmiştir; inflamatuar süreç olasılığı mevcuttur.",
+              "page": 87,
+              "id": "11.2-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Sınırlı lokalizasyon",
+              "text": "Planar görüntülemede testis ve komşu skrotal yapıların ayrımı sınırlıdır; Doppler USG ile korelasyon gerekir.",
+              "page": 87,
+              "id": "11.2-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4728,6 +8123,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lokalizasyonunda peritoneal diyaliz sıvısı kaçağı lehine sintigrafik bulgular izlenmiştir.",
               "page": 51
+            },
+            {
+              "label": "Plevral geçiş",
+              "text": "İntraperitoneal ajanın (...) hemitoraksa geçtiği izlenmiştir; pleuroperitoneal ileti lehinedir.",
+              "page": 88,
+              "id": "11.3-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "İnguinoskrotal geçiş",
+              "text": "İnguinal kanal boyunca skrotuma uzanan aktivite izlenmiştir.",
+              "page": 88,
+              "id": "11.3-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Karın duvarı kaçağı",
+              "text": "Peritoneal kavite dışında karın duvarı yumuşak dokularına yayılan aktivite birikimi mevcuttur.",
+              "page": 88,
+              "id": "11.3-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Kateter tüneli",
+              "text": "Kateter trasesi çevresinde ekstraperitoneal aktivite izlenmiştir.",
+              "page": 88,
+              "id": "11.3-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4756,6 +8179,27 @@ const library = {
               "label": "Sonuç",
               "text": "(...) lokalizasyonundaki aktivite ektopik gastrik mukoza açısından destekleyici olup anatomik ve histopatolojik değerlendirme önerilir.",
               "page": 51
+            },
+            {
+              "label": "Duplikasyon kisti şüphesi",
+              "text": "Gastrik aktiviteyle eş zamanlı artış gösteren, BT'deki enterik duplikasyon kistiyle örtüşen fokal tutulum izlenmiştir.",
+              "page": 88,
+              "id": "11.4-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Atipik torasik odak",
+              "text": "Torakal lokalizasyonda perteknetat tutulumu izlenmiştir; ektopik gastrik mukoza dahil ayırıcı tanı anatomik korelasyon gerektirir.",
+              "page": 88,
+              "id": "11.4-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif sınırlılık",
+              "text": "Ektopik gastrik mukoza düşündüren özgül tutulum saptanmamıştır; küçük veya fonksiyon göstermeyen mukoza alanları dışlanamaz.",
+              "page": 88,
+              "id": "11.4-v2-03",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4790,6 +8234,34 @@ const library = {
               "label": "Sonuç",
               "text": "Bulgular vasküler/kan havuzu içeren lezyon olasılığını desteklemektedir; Doppler/MRG ile korelasyon önerilir.",
               "page": 51
+            },
+            {
+              "label": "Düşük akımlı malformasyon",
+              "text": "Erken vasküler fazda sınırlı aktivite, geç kan havuzu serisinde belirginleşen birikim izlenmiştir.",
+              "page": 89,
+              "id": "11.5-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Yüksek akım şüphesi",
+              "text": "Dinamik görüntülerde erken yoğun vasküler aktivite izlenmiştir; akım özellikleri Doppler/MRG ile birlikte değerlendirilmelidir.",
+              "page": 89,
+              "id": "11.5-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Ekstremite yayılımı",
+              "text": "Kan havuzu aktivitesi (...) ekstremitede birden fazla yumuşak doku kompartmanına uzanmaktadır.",
+              "page": 89,
+              "id": "11.5-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Tromboze komponent",
+              "text": "Lezyonun bazı kesimlerinde kan havuzu aktivitesinde azalma izlenmiş olup tromboze komponent olasılığı mevcuttur.",
+              "page": 89,
+              "id": "11.5-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4837,6 +8309,34 @@ const library = {
               "label": "Sonuç",
               "text": "(...) kondilde artmış kemik remodeling aktivitesi izlenmiştir; maksillofasiyal klinik ve seri anatomik ölçümlerle korelasyon önerilir.",
               "page": 52
+            },
+            {
+              "label": "Kondiler asimetri",
+              "text": "Sağ/sol kondiler aktivite katkısı sırasıyla % (...) / % (...) olarak hesaplanmıştır.",
+              "page": 90,
+              "id": "11.6-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Artmış kondiler aktivite",
+              "text": "(...) mandibular kondilde karşı tarafa kıyasla artmış osteoblastik aktivite izlenmiştir; aktif büyüme ve dejenerasyon ayrımı klinik verilerle yapılmalıdır.",
+              "page": 90,
+              "id": "11.6-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Dejeneratif BT karşılığı",
+              "text": "Kondiler aktivite artışı BT'deki subkondral skleroz ve osteofitik değişikliklerle örtüşmektedir.",
+              "page": 90,
+              "id": "11.6-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Bilateral artış",
+              "text": "Her iki kondilde artmış osteoblastik aktivite mevcuttur; relatif oran bilateral süreci maskeleyebilir.",
+              "page": 90,
+              "id": "11.6-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4879,6 +8379,34 @@ const library = {
               "label": "Sonuç",
               "text": "Tedavi sonrası aktivite dağılımı (...) olup belirgin ekstraartiküler kaçak izlenmiştir/izlenmemiştir.",
               "page": 52
+            },
+            {
+              "label": "Eklem içi homojen dağılım",
+              "text": "Radyofarmasötiğin tedavi edilen eklem kavitesinde homojen dağılımı izlenmiştir.",
+              "page": 90,
+              "id": "11.7-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Eklem içi heterojen dağılım",
+              "text": "Eklem kavitesi içinde yer yer yoğunlaşan heterojen aktivite dağılımı mevcuttur.",
+              "page": 90,
+              "id": "11.7-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Eklem dışı odak",
+              "text": "Eklem kavitesi dışında fokal aktivite izlenmiştir; ekstraartiküler kaçak açısından değerlendirilmelidir.",
+              "page": 91,
+              "id": "11.7-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Lenf nodu geçişi",
+              "text": "Bölgesel lenf nodlarında aktivite tutulumu izlenmiştir; lenfatik kaçak olasılığı mevcuttur.",
+              "page": 91,
+              "id": "11.7-v2-04",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4919,6 +8447,27 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgesinde aktif enfeksiyon lehine antigranülosit izleyici akümülasyonu izlenmiştir.",
               "page": 52
+            },
+            {
+              "label": "Progresif odak",
+              "text": "Seri görüntülerde (...) lokalizasyonunda giderek belirginleşen antigranülosit antikor tutulumu izlenmiştir.",
+              "page": 91,
+              "id": "11.8-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Fizyolojik ilik karşılığı",
+              "text": "Tanımlanan aktivite dağılımı fizyolojik/reaktif kemik iliği ile örtüşmektedir.",
+              "page": 91,
+              "id": "11.8-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Koleksiyon ilişkisi",
+              "text": "SPECT/BT'de aktivite odağı (...) yumuşak doku koleksiyonuna lokalize edilmiştir.",
+              "page": 91,
+              "id": "11.8-v2-03",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -4967,6 +8516,41 @@ const library = {
               "label": "Sonuç",
               "text": "(...) bölgelerinde PSMA ekspresyonu gösteren hastalık lehine sintigrafik bulgular mevcuttur.",
               "page": 53
+            },
+            {
+              "label": "Prostat lojunda odak",
+              "text": "Prostat/prostatektomi lojunda fokal PSMA ligand tutulumu izlenmiştir; üriner aktivite ile ayrım yapılmıştır.",
+              "page": 92,
+              "id": "11.9-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Pelvik nodal odak",
+              "text": "(...) iliak zincirde PSMA ligand tutulumu gösteren lenf nodu izlenmiştir.",
+              "page": 92,
+              "id": "11.9-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Ganglion taklidi",
+              "text": "Paravertebral/sakral bölgede izlenen aktivitenin sempatik ganglion lokalizasyonuyla örtüştüğü değerlendirilmiştir.",
+              "page": 92,
+              "id": "11.9-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Benign osseöz tutulum",
+              "text": "Kemik aktivite odağı BT'de dejeneratif/fraktür ilişkili değişiklikle örtüşmektedir; PSMA tutulumu maligniteye özgü değildir.",
+              "page": 92,
+              "id": "11.9-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "Negatif düşük hacim",
+              "text": "Patolojik PSMA ligand tutulumu gösteren odak izlenmemiştir; düşük hacimli hastalık ve PSMA ekspresyonu düşük lezyonlar dışlanamaz.",
+              "page": 92,
+              "id": "11.9-v2-05",
+              "edition": "V2"
             }
           ],
           "context": [
@@ -5161,6 +8745,118 @@ const library = {
               "label": "Kritik bulgu iletişimi",
               "text": "Klinik açıdan acil önem taşıyan bulgu (...) tarihinde saat (...) itibarıyla (...) hekimine iletilmiştir.",
               "page": 55
+            },
+            {
+              "label": "Doz ve birim",
+              "text": "Uygulanan net aktivite (...) MBq olup enjektör rezidüsü dikkate alınarak kaydedilmiştir.",
+              "page": 94,
+              "id": "12.1-v2-01",
+              "edition": "V2"
+            },
+            {
+              "label": "Enjeksiyon zamanı",
+              "text": "Radyofarmasötik uygulama saati (...) ve görüntüleme başlangıç saati (...) olarak kaydedilmiştir.",
+              "page": 94,
+              "id": "12.1-v2-02",
+              "edition": "V2"
+            },
+            {
+              "label": "Ek görüntüleme",
+              "text": "Şüpheli (...) lokalizasyonunun karakterizasyonu için ek oblik/gecikmiş/SPECT görüntüleri alınmıştır.",
+              "page": 94,
+              "id": "12.1-v2-03",
+              "edition": "V2"
+            },
+            {
+              "label": "Planar-SPECT farkı",
+              "text": "Planar görüntüde süperpoze izlenen odağın SPECT/BT'de (...) yapısına ait olduğu belirlenmiştir.",
+              "page": 94,
+              "id": "12.1-v2-04",
+              "edition": "V2"
+            },
+            {
+              "label": "AC artefakt kontrolü",
+              "text": "Şüpheli odak atenüasyon düzeltilmiş ve düzeltilmemiş görüntülerde karşılaştırılarak değerlendirilmiştir.",
+              "page": 94,
+              "id": "12.1-v2-05",
+              "edition": "V2"
+            },
+            {
+              "label": "BT karşılığı yok",
+              "text": "Sintigrafik aktivite odağının düşük doz BT'de belirgin morfolojik karşılığı seçilememiştir.",
+              "page": 95,
+              "id": "12.1-v2-06",
+              "edition": "V2"
+            },
+            {
+              "label": "BT pozitif emisyon negatif",
+              "text": "BT'de izlenen (...) lezyonda kullanılan radyofarmasötiğe ait belirgin tutulum izlenmemiştir; bu durum patolojiyi dışlamaz.",
+              "page": 95,
+              "id": "12.1-v2-07",
+              "edition": "V2"
+            },
+            {
+              "label": "Kısmi hacim",
+              "text": "Lezyonun küçük boyutu nedeniyle parsiyel volüm etkisi kantitatif aktivite ölçümünü sınırlamaktadır.",
+              "page": 95,
+              "id": "12.1-v2-08",
+              "edition": "V2"
+            },
+            {
+              "label": "Saha dışı",
+              "text": "Klinik olarak sorgulanan (...) bölgesi görüntüleme alanı dışında kalmıştır.",
+              "page": 95,
+              "id": "12.1-v2-09",
+              "edition": "V2"
+            },
+            {
+              "label": "Pozisyonel farklılık",
+              "text": "Önceki ve güncel incelemelerde hasta pozisyonu farklılığı nedeniyle görsel karşılaştırma sınırlıdır.",
+              "page": 95,
+              "id": "12.1-v2-10",
+              "edition": "V2"
+            },
+            {
+              "label": "Normalizasyon farkı",
+              "text": "Görüntüler farklı normalizasyon koşullarında oluşturulduğundan tutulum yoğunlukları doğrudan karşılaştırılmamıştır.",
+              "page": 95,
+              "id": "12.1-v2-11",
+              "edition": "V2"
+            },
+            {
+              "label": "Kantitatif belirsizlik",
+              "text": "Sayısal ölçüm ile görsel değerlendirme arasında uyumsuzluk bulunduğundan ROI ve rekonstrüksiyon kontrol edilmiştir.",
+              "page": 95,
+              "id": "12.1-v2-12",
+              "edition": "V2"
+            },
+            {
+              "label": "Klinik sonuç ayrımı",
+              "text": "Tanımlanan sintigrafik bulgu (...) olasılığını desteklemekte olup etiyolojik tanı için tek başına yeterli değildir.",
+              "page": 95,
+              "id": "12.1-v2-13",
+              "edition": "V2"
+            },
+            {
+              "label": "Korelasyon hedefli",
+              "text": "(...) lokalizasyonundaki bulgunun karakterizasyonu için hedefe yönelik (...) görüntüleme önerilir.",
+              "page": 95,
+              "id": "12.1-v2-14",
+              "edition": "V2"
+            },
+            {
+              "label": "Acil bulgu",
+              "text": "Sintigrafik bulgu acil klinik değerlendirme gerektirebilecek (...) ile uyumludur; iletişim bilgisi raporda ayrıca belirtilmiştir.",
+              "page": 95,
+              "id": "12.1-v2-15",
+              "edition": "V2"
+            },
+            {
+              "label": "İzlem ölçümü",
+              "text": "Takip incelemesinde aynı ajan, zamanlama, rekonstrüksiyon ve ölçüm yönteminin kullanılması önerilir.",
+              "page": 95,
+              "id": "12.1-v2-16",
+              "edition": "V2"
             }
           ],
           "context": [],
@@ -5176,13 +8872,19 @@ const library = {
             {
               "id": "report-template",
               "label": "Standart rapor şablonu",
-              "text": "İNCELEME: (...) sintigrafisi / SPECT / SPECT-BT\nENDİKASYON: (...)\n\nTEKNİK: (...) radyofarmasötiği, (...) MBq, (...) uygulama yolu; (...) zamanında (...) görüntüleri. Gerektiğinde stres/diüretik/stimülasyon, pozisyon, SPECT-BT ve kantifikasyon yöntemi belirtilir.\n\nKARŞILAŞTIRMA: (...) tarihli inceleme / karşılaştırma mevcut değil.\n\nBULGULAR: Görüntü kalitesi (...). Fizyolojik dağılım (...). Hedef organın lokalizasyonu, morfolojisi ve fonksiyonu (...). Patolojik tutulum/defekt/retansiyon (...). Kantitatif ölçümler (...). Önceki tetkike göre değişiklik (...). BT karşılığı ve klinik açıdan önemli ek bulgular (...).\n\nSONUÇ: Klinik soruyu yanıtlayan kısa sintigrafik kanaat (...). Gerekiyorsa sınırlılık, önerilen hedefe yönelik korelasyon ve acil iletişim bilgisi (...).",
-              "page": 56
+              "text": "İNCELEME: (...) sintigrafisi / SPECT / SPECT-BT\n\nENDIKASYON: (...)\n\nTEKNIK: Radyofarmasötik (...), net aktivite (...) MBq, uygulama yolu (...), çekim zamanı/fazı (...), stres/diüretik/stimülasyon (...), rekonstrüksiyon ve kantifikasyon yöntemi (...).\n\nKARŞILAŞTIRMA: (...) tarihli inceleme / karşılaştırma mevcut değil.\n\nBULGULAR: Görüntü kalitesi (...). Fizyolojik dağılım (...). Hedef organın lokalizasyonu, morfolojisi ve fonksiyonu (...). Patolojik tutulum/defekt/retansiyon (...). Kantitatif ölçümler (...). Önceki tetkike göre değişiklik (...). BT karşılığı ve klinik açıdan önemli ek bulgular (...).\n\nSONUÇ: Klinik soruyu yanıtlayan kısa sintigrafik kanaat (...). Gerekiyorsa sınırlılık, hedefe yönelik korelasyon ve acil iletişim bilgisi (...).",
+              "page": 105,
+              "edition": "V2"
             }
           ],
           "context": [],
           "notes": [
             "Kontrol: taraf ve anatomik bölge, kullanılan ajan, doz ve birim, görüntü zamanı, referans değerler, sayısal tutarlılık, klinik bağlam, sonuç-bulgu uyumu."
+          ],
+          "examples": [
+            "Cümle oluşturucu: alan sırası Tetkik → taraf/lokalizasyon → faz → fonksiyon veya tutulum paterni → şiddet/yaygınlık → ölçüm (birimi ve yöntemiyle) → varsa BT karşılığı → tanısal kanaat → öneri. Boş alanlar çıkarılır. Sonuç, seçilen ifadelerden otomatik tanı çıkarmamalıdır.",
+            "Örnek (DMSA): Sağ böbrek üst polünde kontur retraksiyonunun eşlik ettiği fokal kortikal tutulum azalması izlenmiştir. Uygun klinik bağlamda skar lehinedir.",
+            "Örnek (MAG3): Sol böbrekte parankimal transit korunmuş olup dilate pelvisteki retansiyone aktivitenin diüretik ve miksiyon sonrasında belirgin boşaldığı izlenmiştir."
           ]
         },
         {
@@ -5244,6 +8946,10 @@ const library = {
             {
               "label": "[13] Consensus recommendations for gastric emptying scintigraphy (2008).",
               "url": "https://pubmed.ncbi.nlm.nih.gov/18287197/"
+            },
+            {
+              "label": "[14] ASNC – Stress testing guideline (2026)",
+              "url": "https://www.asnc.org/clinical-guidelines-tools/stress-testing/"
             }
           ]
         }
@@ -5254,5 +8960,1488 @@ const library = {
     "(...) alanları gerçek hasta verileriyle doldurulur. Eğik çizgiyle ayrılan seçeneklerden yalnızca gözlenen bulgu seçilir. Uygun olmadığı durumda hazır cümle çıkarılır. Her alt başlıkta verilen ajan ve teknik, bir uygulama protokolü değil, raporlama bağlamıdır.",
     "Kapsam: Konvansiyonel gama kamera görüntülemelerinin yaygın klinik ve seçilmiş seyrek uygulamaları, tedavi sonrası emisyon görüntülemeleri ve genel raporlama. PET/BT, PET/MR ve yalnızca numune ölçümüne dayalı radyonüklid testler kapsam dışıdır.",
     "Bilimsel dayanak: TSNM, SNMMI, EANM ve ASNC kaynakları. Örnek cümleler özgün olarak oluşturulmuştur; kılavuzlardan birebir alıntı değildir. Yerel protokol ve hasta özelinde hekim değerlendirmesi esastır. Tüm olası klinik kombinasyonları kapsadığı veya resmi olarak valide edildiği iddia edilmez."
+  ],
+  "menuGroups": [
+    {
+      "title": "Genel",
+      "exams": [],
+      "fields": [
+        {
+          "label": "Taraf",
+          "options": [
+            "Sağ",
+            "Sol",
+            "Bilateral",
+            "Orta hat",
+            "İpsilateral",
+            "Kontralateral"
+          ]
+        },
+        {
+          "label": "Dağılım",
+          "options": [
+            "Fokal",
+            "Multifokal",
+            "Diffüz",
+            "Segmenter",
+            "Lineer",
+            "Nodüler",
+            "Periferik",
+            "Santral",
+            "Yamalı",
+            "Simetrik",
+            "Asimetrik",
+            "Homojen",
+            "Heterojen"
+          ]
+        },
+        {
+          "label": "Tutulum yoğunluğu",
+          "options": [
+            "Fizyolojik sınırlarda",
+            "Hafif artmış",
+            "Orta derecede artmış",
+            "Belirgin artmış",
+            "Hafif azalmış",
+            "Orta derecede azalmış",
+            "İleri derecede azalmış",
+            "Fotopenik",
+            "Belirgin tutulum yok",
+            "Referans dokuya eşit",
+            "Referans dokudan yüksek",
+            "Referans dokudan düşük"
+          ]
+        },
+        {
+          "label": "BT morfolojisi",
+          "options": [
+            "Solid",
+            "Kistik",
+            "Mikst solid-kistik",
+            "Hipodens",
+            "Hiperdens",
+            "İzodens",
+            "Yağ dansitesinde",
+            "Kalsifiye",
+            "Sklerotik",
+            "Litik",
+            "Litik-sklerotik",
+            "Kortikal destrüksiyon",
+            "Subkondral skleroz",
+            "Osteofit",
+            "Fraktür hattı",
+            "Yumuşak doku kalınlaşması",
+            "Koleksiyon",
+            "Dilatasyon",
+            "Atrofi",
+            "Hipertrofi",
+            "Morfolojik karşılık yok"
+          ]
+        },
+        {
+          "label": "Kontur ve şekil (BT)",
+          "options": [
+            "Düzgün konturlu",
+            "Düzensiz konturlu",
+            "Lobüle",
+            "Oval",
+            "Yuvarlak",
+            "Kama şeklinde",
+            "İnfiltratif",
+            "Ekspansil",
+            "Retraksiyon gösteren",
+            "Sınırları belirsiz"
+          ]
+        },
+        {
+          "label": "Görüntüleme fazı",
+          "options": [
+            "Vasküler faz",
+            "Kan havuzu fazı",
+            "Erken statik",
+            "Geç statik",
+            "Dinamik",
+            "SPECT",
+            "SPECT/BT",
+            "Atenüasyon düzeltilmiş",
+            "Atenüasyon düzeltilmemiş",
+            "Postmiksiyon",
+            "Gecikmiş görüntü"
+          ]
+        },
+        {
+          "label": "Kalite / artefakt",
+          "options": [
+            "Hareket artefaktı",
+            "Düşük sayım",
+            "Parsiyel volüm etkisi",
+            "Enjeksiyon ekstravazasyonu",
+            "Kontaminasyon",
+            "Süperpozisyon",
+            "Metal artefaktı",
+            "Emisyon-BT hizalanma uyumsuzluğu",
+            "Yetersiz bolus",
+            "Yetersiz görüntüleme süresi",
+            "ROI yerleşim hatası",
+            "Arka plan düzeltme etkisi",
+            "Atenüasyon",
+            "Normalizasyon farkı"
+          ]
+        },
+        {
+          "label": "Tanısal kanaat",
+          "options": [
+            "Fizyolojik varyasyon lehine",
+            "Benign süreç lehine",
+            "Dejeneratif değişiklik lehine",
+            "Travmatik değişiklik lehine",
+            "İnflamatuar süreç açısından şüpheli",
+            "Enfeksiyon lehine",
+            "Malign tutulum açısından şüpheli",
+            "Metastatik tutulum lehine",
+            "Tedaviye sekonder değişiklik lehine",
+            "Nonspesifik",
+            "İndetermine",
+            "Teknik olarak sınırlı",
+            "Tanısal değil",
+            "Klinik soruya yönelik negatif",
+            "Klinik soruya yönelik pozitif"
+          ]
+        },
+        {
+          "label": "Karşılaştırma",
+          "options": [
+            "Yeni gelişimli",
+            "Tamamen kaybolmuş",
+            "Yaygınlığı azalmış",
+            "Yoğunluğu azalmış",
+            "Yaygınlığı artmış",
+            "Yoğunluğu artmış",
+            "Stabil",
+            "Fonksiyonu iyileşmiş",
+            "Fonksiyonu kötüleşmiş",
+            "Morfolojik değişim var",
+            "Kantitatif karşılaştırma sınırlı"
+          ]
+        },
+        {
+          "label": "Öneri",
+          "options": [
+            "Klinik korelasyon",
+            "Laboratuvar korelasyonu",
+            "USG",
+            "Doppler USG",
+            "Kontrastlı BT",
+            "MRG",
+            "SPECT/BT",
+            "Önceki görüntüleme ile karşılaştırma",
+            "Hedefe yönelik takip",
+            "Histopatolojik korelasyon",
+            "Multidisipliner değerlendirme",
+            "Acil klinik değerlendirme"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Miyokard perfüzyon",
+      "exams": [
+        "1.1",
+        "1.2"
+      ],
+      "fields": [
+        {
+          "label": "17 segment",
+          "options": [
+            "Bazal anterior",
+            "Bazal anteroseptal",
+            "Bazal inferoseptal",
+            "Bazal inferior",
+            "Bazal inferolateral",
+            "Bazal anterolateral",
+            "Mid anterior",
+            "Mid anteroseptal",
+            "Mid inferoseptal",
+            "Mid inferior",
+            "Mid inferolateral",
+            "Mid anterolateral",
+            "Apikal anterior",
+            "Apikal septal",
+            "Apikal inferior",
+            "Apikal lateral",
+            "Apeks"
+          ]
+        },
+        {
+          "label": "Duvar",
+          "options": [
+            "Anterior",
+            "Anteroseptal",
+            "Septal",
+            "İnferoseptal",
+            "İnferior",
+            "İnferolateral",
+            "Lateral",
+            "Anterolateral",
+            "Apikal"
+          ]
+        },
+        {
+          "label": "Defekt paterni",
+          "options": [
+            "Normal perfüzyon",
+            "Tam reversibl",
+            "Parsiyel reversibl",
+            "Fiks",
+            "Mikst",
+            "Periinfarkt iskemi",
+            "Ters redistribüsyon",
+            "Atenüasyon olası",
+            "Belirsiz"
+          ]
+        },
+        {
+          "label": "Defekt şiddeti",
+          "options": [
+            "Hafif",
+            "Orta",
+            "İleri",
+            "Aktivite yokluğu"
+          ]
+        },
+        {
+          "label": "Defekt yaygınlığı",
+          "options": [
+            "Tek segment",
+            "Birden fazla komşu segment",
+            "Küçük alan",
+            "Orta genişlikte alan",
+            "Geniş alan",
+            "Birden fazla koroner alan"
+          ]
+        },
+        {
+          "label": "Koroner dağılım",
+          "options": [
+            "LAD",
+            "RCA",
+            "Cx",
+            "LAD-RCA",
+            "LAD-Cx",
+            "RCA-Cx",
+            "Çok damar paterni",
+            "Belirsiz damar alanı"
+          ]
+        },
+        {
+          "label": "Stres yöntemi",
+          "options": [
+            "Egzersiz",
+            "Vazodilatör",
+            "Dobutamin",
+            "Kombine düşük düzey egzersiz",
+            "Stres-only",
+            "Rest-only"
+          ]
+        },
+        {
+          "label": "Stres kalitesi",
+          "options": [
+            "Yeterli",
+            "Submaksimal",
+            "Erken sonlandırılmış",
+            "Kafein etkisi olası",
+            "Hemodinamik yanıt sınırlı"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gated fonksiyon",
+      "exams": [
+        "1.1",
+        "1.3"
+      ],
+      "fields": [
+        {
+          "label": "Duvar hareketi",
+          "options": [
+            "Normokinezi",
+            "Hipokinezi",
+            "Akinezi",
+            "Diskinezi",
+            "Paradoksal septal hareket",
+            "Global hipokinezi"
+          ]
+        },
+        {
+          "label": "Sistolik kalınlaşma",
+          "options": [
+            "Korunmuş",
+            "Azalmış",
+            "İleri derecede azalmış",
+            "Yok"
+          ]
+        },
+        {
+          "label": "Fonksiyon",
+          "options": [
+            "Korunmuş sistolik fonksiyon",
+            "Azalmış sistolik fonksiyon",
+            "Hiperdinamik",
+            "Stres sonrası fonksiyon azalması",
+            "Ölçüm güvenilir değil"
+          ]
+        },
+        {
+          "label": "Ölçüm alanları",
+          "options": [
+            "LVEF (%)",
+            "RVEF (%)",
+            "EDV (mL)",
+            "ESV (mL)",
+            "SSS",
+            "SRS",
+            "SDS",
+            "TPD (%)",
+            "TID oranı",
+            "İskemik yük (%)",
+            "MET",
+            "Maksimum kalp hızı (atım/dk)",
+            "Kan basıncı (mmHg)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kardiyak amiloidoz",
+      "exams": [
+        "1.4"
+      ],
+      "fields": [
+        {
+          "label": "Görsel derece",
+          "options": [
+            "Grade 0",
+            "Grade 1",
+            "Grade 2",
+            "Grade 3",
+            "Derecelendirilemedi"
+          ]
+        },
+        {
+          "label": "SPECT lokalizasyonu",
+          "options": [
+            "Miyokardiyal",
+            "Kan havuzu",
+            "Kostal",
+            "Valvüler/kalsifik",
+            "Fokal miyokardiyal",
+            "Diffüz miyokardiyal",
+            "Tutulum yok"
+          ]
+        },
+        {
+          "label": "Monoklonal tarama",
+          "options": [
+            "Negatif",
+            "Pozitif",
+            "Eksik",
+            "Sonuç bilinmiyor"
+          ]
+        },
+        {
+          "label": "Sonuç kategorisi",
+          "options": [
+            "ATTR lehine güçlü bulgu (uygun koşullarda)",
+            "Belirsiz",
+            "ATTR lehine değil",
+            "Teknik yetersiz"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kardiyak MIBG",
+      "exams": [
+        "1.5"
+      ],
+      "fields": [
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Erken H/M",
+            "Geç H/M",
+            "Washout (%)",
+            "Görüntüleme zamanı",
+            "Kolimatör türü"
+          ]
+        },
+        {
+          "label": "İnnervasyon paterni",
+          "options": [
+            "Homojen",
+            "Diffüz azalmış",
+            "Bölgesel azalmış",
+            "İleri kayıp",
+            "Perfüzyon-innervasyon uyumsuzluğu"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Kemik",
+      "exams": [
+        "2.1",
+        "2.2",
+        "2.3",
+        "11.6"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Kalvaryum",
+            "Maksilla",
+            "Mandibula",
+            "Klavikula",
+            "Skapula",
+            "Sternum",
+            "Kosta",
+            "Servikal vertebra",
+            "Torakal vertebra",
+            "Lomber vertebra",
+            "Sakrum",
+            "Sakral ala",
+            "İlium",
+            "İskium",
+            "Pubis",
+            "Asetabulum",
+            "Humerus",
+            "Radius",
+            "Ulna",
+            "El bileği",
+            "Femur",
+            "Patella",
+            "Tibia",
+            "Fibula",
+            "Ayak bileği",
+            "Kalkaneus",
+            "Metatars",
+            "Falanks"
+          ]
+        },
+        {
+          "label": "Alt lokalizasyon",
+          "options": [
+            "Korpus",
+            "Pedikül",
+            "Posterior eleman",
+            "Faset eklemi",
+            "Son plak",
+            "Epifiz",
+            "Metafiz",
+            "Diafiz",
+            "Korteks",
+            "Medüller kanal",
+            "Subkondral bölge",
+            "Tendon insersiyonu",
+            "Periartiküler",
+            "Protez arayüzü",
+            "Komponent ucu"
+          ]
+        },
+        {
+          "label": "Osteoblastik patern",
+          "options": [
+            "Fokal artış",
+            "Multifokal artış",
+            "Lineer artış",
+            "Diffüz artış",
+            "Periartiküler artış",
+            "Süperscan",
+            "Fotopenik",
+            "Mikst artış-azalma",
+            "Simetrik dejeneratif patern"
+          ]
+        },
+        {
+          "label": "Faz karşılaştırma",
+          "options": [
+            "Üç fazda artış",
+            "Erken fazlarda artış",
+            "Yalnız geç fazda artış",
+            "Kan havuzu artışı",
+            "Perfüzyon azalması",
+            "Fazlar normal",
+            "Fazlar arasında uyumsuzluk"
+          ]
+        },
+        {
+          "label": "Protez lokalizasyonu",
+          "options": [
+            "Asetabular komponent",
+            "Femoral stem",
+            "Stem distal ucu",
+            "Tibial komponent",
+            "Patellar komponent",
+            "Çimento-kemik arayüzü",
+            "Kemik-protez arayüzü"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tiroid ve uptake",
+      "exams": [
+        "3.1",
+        "3.2"
+      ],
+      "fields": [
+        {
+          "label": "Tiroid lokalizasyonu",
+          "options": [
+            "Sağ lob",
+            "Sol lob",
+            "İstmus",
+            "Üst pol",
+            "Orta kesim",
+            "Alt pol",
+            "Piramidal lob",
+            "Dil kökü",
+            "Retrosternal",
+            "Tiroglossal trakt",
+            "Operasyon loju"
+          ]
+        },
+        {
+          "label": "Nodül fonksiyonu",
+          "options": [
+            "Hiperkaptan",
+            "Hipokaptan",
+            "Normokaptan",
+            "Heterojen",
+            "Santrali fotopenik",
+            "Fonksiyon ayrımı sınırlı"
+          ]
+        },
+        {
+          "label": "Parankim paterni",
+          "options": [
+            "Diffüz homojen artış",
+            "Diffüz azalma",
+            "Heterojen",
+            "Multinodüler",
+            "Nodül dışı baskılanmış",
+            "Nodül dışı korunmuş",
+            "Fonksiyone doku yok"
+          ]
+        },
+        {
+          "label": "Uptake ölçümü",
+          "options": [
+            "Perteknetat uptake (%)",
+            "Erken radyoiyot uptake (%)",
+            "Geç radyoiyot uptake (%)",
+            "Ölçüm zamanı (saat)",
+            "Referans aralığı"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Paratiroid",
+      "exams": [
+        "3.3"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Sağ üst",
+            "Sağ alt",
+            "Sol üst",
+            "Sol alt",
+            "Trakeoözofageal oluk",
+            "Retroözofageal",
+            "İntratiroidal",
+            "Timik",
+            "Anterior mediastinal",
+            "Karotis kılıfı komşuluğu"
+          ]
+        },
+        {
+          "label": "Zaman paterni",
+          "options": [
+            "Erken fokal tutulum",
+            "Geç persistan tutulum",
+            "Hızlı washout",
+            "Subtraksiyonda rezidüel odak",
+            "İki odak",
+            "Multiglandüler patern",
+            "Lokalize edilemedi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Radyoiyot",
+      "exams": [
+        "3.4"
+      ],
+      "fields": [
+        {
+          "label": "Tutulum lokalizasyonu",
+          "options": [
+            "Tiroid yatağı",
+            "Tiroglossal kalıntı",
+            "Santral servikal",
+            "Lateral servikal",
+            "Mediastinal",
+            "Pulmoner",
+            "Osseöz",
+            "Diğer uzak organ",
+            "Fizyolojik",
+            "Kontaminasyon"
+          ]
+        },
+        {
+          "label": "Avidite",
+          "options": [
+            "İyot-avid",
+            "İyot-nonavid",
+            "Heterojen",
+            "Şüpheli",
+            "Fizyolojik aktivite ile ayrımı sınırlı"
+          ]
+        },
+        {
+          "label": "Biyokimyasal bağlam",
+          "options": [
+            "TSH",
+            "Stimüle Tg",
+            "Baskılı Tg",
+            "TgAb",
+            "Uyarım yöntemi",
+            "Uygulanan aktivite",
+            "Görüntü zamanı"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DMSA",
+      "exams": [
+        "4.1"
+      ],
+      "fields": [
+        {
+          "label": "Kortikal lokalizasyon",
+          "options": [
+            "Üst pol",
+            "Orta zon",
+            "Alt pol",
+            "Lateral korteks",
+            "Medial korteks",
+            "Anterior korteks",
+            "Posterior korteks",
+            "Global korteks"
+          ]
+        },
+        {
+          "label": "Kortikal patern",
+          "options": [
+            "Homojen",
+            "Fokal defekt",
+            "Multifokal defekt",
+            "Kama şeklinde defekt",
+            "Kontur korunmuş",
+            "Kontur retrakte",
+            "Kortikal incelme",
+            "Global düşük tutulum",
+            "Hiler fizyolojik fotopeni"
+          ]
+        },
+        {
+          "label": "Renal morfoloji",
+          "options": [
+            "Normal boyut",
+            "Küçük",
+            "Atrofik",
+            "Kompansatuar büyük",
+            "Ektopik",
+            "At nalı",
+            "Çapraz füzyone",
+            "Duplike",
+            "Malrotasyon",
+            "Fetal lobülasyon",
+            "Bertin kolonu",
+            "Dromedary hump"
+          ]
+        },
+        {
+          "label": "Kantifikasyon",
+          "options": [
+            "Sağ relatif fonksiyon (%)",
+            "Sol relatif fonksiyon (%)",
+            "Posterior projeksiyon",
+            "Geometrik ortalama",
+            "SPECT tabanlı ölçüm"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Renografi",
+      "exams": [
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5"
+      ],
+      "fields": [
+        {
+          "label": "Perfüzyon",
+          "options": [
+            "Korunmuş",
+            "Azalmış",
+            "Gecikmiş",
+            "İleri azalmış",
+            "Vasküler bolus yetersiz"
+          ]
+        },
+        {
+          "label": "Konsantrasyon",
+          "options": [
+            "Korunmuş",
+            "Azalmış",
+            "Gecikmiş",
+            "Heterojen",
+            "Yetersiz"
+          ]
+        },
+        {
+          "label": "Eğri tipi",
+          "options": [
+            "Normal pik ve düşüş",
+            "Gecikmiş pik",
+            "Plato",
+            "Yükselen",
+            "Parankimal retansiyon",
+            "Pelvik retansiyon",
+            "Üreteral staz",
+            "Düşük amplitüd",
+            "Hesaplanamayan pik"
+          ]
+        },
+        {
+          "label": "Drenaj",
+          "options": [
+            "Spontan yeterli",
+            "Diüretik sonrası yeterli",
+            "Gecikmiş fakat postmiksiyon yeterli",
+            "Yetersiz",
+            "Belirsiz",
+            "Yetersiz renal fonksiyon nedeniyle yorumlanamaz"
+          ]
+        },
+        {
+          "label": "Protokol",
+          "options": [
+            "Bazal",
+            "F+20",
+            "F0",
+            "F-15",
+            "Diğer diüretik protokolü",
+            "Kaptopril sonrası",
+            "Transplant",
+            "Postmiksiyon",
+            "Gravite yardımlı"
+          ]
+        },
+        {
+          "label": "Ölçüm alanları",
+          "options": [
+            "Tmax (dk)",
+            "T1/2 (dk)",
+            "Sağ relatif fonksiyon (%)",
+            "Sol relatif fonksiyon (%)",
+            "DTPA GFR (mL/dk, yöntem belirtilir)",
+            "MAG3 klirens (mL/dk, yöntem belirtilir)",
+            "NORA",
+            "Rezidü aktivite",
+            "İdrar hacmi (mL)",
+            "Kortikal transit zamanı"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Sistografi",
+      "exams": [
+        "4.6"
+      ],
+      "fields": [
+        {
+          "label": "Reflü fazı",
+          "options": [
+            "Dolum",
+            "Miksiyon",
+            "Postmiksiyon",
+            "İntermittan",
+            "İzlenmedi",
+            "İşeme fazı değerlendirilemedi"
+          ]
+        },
+        {
+          "label": "Reflü yayılımı",
+          "options": [
+            "Distal üreter",
+            "Proksimal üreter",
+            "Renal pelvis",
+            "Kaliksler",
+            "Bilateral",
+            "Tek taraflı"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Renal kitle MIBI",
+      "exams": [
+        "4.7"
+      ],
+      "fields": [
+        {
+          "label": "Kitle lokalizasyonu",
+          "options": [
+            "Sağ böbrek",
+            "Sol böbrek",
+            "Üst pol",
+            "Orta zon",
+            "Alt pol",
+            "Endofitik",
+            "Ekzofitik",
+            "Kortikal",
+            "Hiler"
+          ]
+        },
+        {
+          "label": "Avidite",
+          "options": [
+            "Korteksten düşük",
+            "Kortekse yakın",
+            "Korteksten yüksek",
+            "Heterojen",
+            "Nonavid",
+            "Belirsiz"
+          ]
+        },
+        {
+          "label": "Kantifikasyon",
+          "options": [
+            "Kitle/korteks oranı",
+            "Kitle çapı (mm)",
+            "Solid komponent ROI",
+            "Referans korteks ROI"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Akciğer",
+      "exams": [
+        "5.1",
+        "5.2",
+        "5.3"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Sağ üst lob",
+            "Sağ orta lob",
+            "Sağ alt lob",
+            "Sol üst lob",
+            "Lingula",
+            "Sol alt lob",
+            "Apikal",
+            "Anterior",
+            "Posterior",
+            "Lateral",
+            "Medial",
+            "Superior",
+            "Anterobazal",
+            "Laterobazal",
+            "Posterobazal",
+            "Mediyobazal"
+          ]
+        },
+        {
+          "label": "Defekt paterni",
+          "options": [
+            "Segmenter mismatch",
+            "Subsegmenter mismatch",
+            "Matched defekt",
+            "Reverse mismatch",
+            "Nonsegmenter defekt",
+            "Kama şeklinde",
+            "Fissüral",
+            "Diffüz heterojen",
+            "Global tek taraflı azalma"
+          ]
+        },
+        {
+          "label": "Ventilasyon",
+          "options": [
+            "Korunmuş",
+            "Azalmış",
+            "Santral aerosol birikimi",
+            "Periferik dağılım azlığı",
+            "Belirgin defekt"
+          ]
+        },
+        {
+          "label": "Perfüzyon",
+          "options": [
+            "Korunmuş",
+            "Azalmış",
+            "Segmenter defekt",
+            "Subsegmenter defekt",
+            "Global azalma"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Sağ perfüzyon (%)",
+            "Sol perfüzyon (%)",
+            "Lober katkı (%)",
+            "Zonal katkı (%)",
+            "Sağdan sola şant (%)",
+            "Planlanan rezeksiyon katkısı (%)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "DaTSCAN",
+      "exams": [
+        "6.1"
+      ],
+      "fields": [
+        {
+          "label": "Striatal lokalizasyon",
+          "options": [
+            "Sağ striatum",
+            "Sol striatum",
+            "Sağ putamen",
+            "Sol putamen",
+            "Sağ posterior putamen",
+            "Sol posterior putamen",
+            "Sağ anterior putamen",
+            "Sol anterior putamen",
+            "Sağ kaudat",
+            "Sol kaudat"
+          ]
+        },
+        {
+          "label": "Görsel patern",
+          "options": [
+            "Virgül korunmuş",
+            "Virgül kısalmış",
+            "Noktasal",
+            "Posterior baskın kayıp",
+            "Bilateral simetrik kayıp",
+            "Bilateral asimetrik kayıp",
+            "Kaudat baskın kayıp",
+            "İleri global kayıp",
+            "Sınırda",
+            "Yapısal defekt"
+          ]
+        },
+        {
+          "label": "Kantifikasyon",
+          "options": [
+            "SBR",
+            "Z-skor",
+            "Sağ-sol asimetri indeksi (%)",
+            "Putamen/kaudat oranı",
+            "Posterior/anterior putamen oranı",
+            "Counts (ham sayım, yöntem belirtilir)"
+          ]
+        },
+        {
+          "label": "Rekonstrüksiyon",
+          "options": [
+            "Chang düzeltilmiş",
+            "BT atenüasyon düzeltilmiş",
+            "Atenüasyon düzeltmesiz",
+            "Scatter düzeltmeli",
+            "Referans veri tabanı uyumlu",
+            "Kantitatif kıyas uygun değil"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Beyin perfüzyonu",
+      "exams": [
+        "6.2",
+        "6.3",
+        "6.4",
+        "6.5",
+        "6.6"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Frontal",
+            "Pariyetal",
+            "Temporal",
+            "Mezial temporal",
+            "Anterior temporal",
+            "Oksipital",
+            "Prekuneus",
+            "Posterior singulat",
+            "Anterior singulat",
+            "İnsula",
+            "Bazal gangliyon",
+            "Talamus",
+            "Serebellum",
+            "Beyin sapı",
+            "MCA alanı",
+            "ACA alanı",
+            "PCA alanı",
+            "Konveksite",
+            "Bazal sisterna"
+          ]
+        },
+        {
+          "label": "Fonksiyon paterni",
+          "options": [
+            "Hipoperfüzyon",
+            "Hiperperfüzyon",
+            "Korunmuş",
+            "Asimetrik",
+            "Diasşizis",
+            "İktal hiperperfüzyon",
+            "İnteriktal hipoperfüzyon",
+            "Rezerv azlığı",
+            "Steal paterni",
+            "Parankimal perfüzyon yokluğu",
+            "Teknik yetersizlik"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Tükürük",
+      "exams": [
+        "7.1"
+      ],
+      "fields": [
+        {
+          "label": "Bez",
+          "options": [
+            "Sağ parotis",
+            "Sol parotis",
+            "Sağ submandibular",
+            "Sol submandibular",
+            "Bilateral parotis",
+            "Bilateral submandibular",
+            "Dört bez"
+          ]
+        },
+        {
+          "label": "Konsantrasyon",
+          "options": [
+            "Normal",
+            "Hafif azalmış",
+            "Orta azalmış",
+            "İleri azalmış",
+            "Gecikmiş",
+            "Yok"
+          ]
+        },
+        {
+          "label": "Sekresyon",
+          "options": [
+            "Normal",
+            "Gecikmiş",
+            "Azalmış",
+            "İleri azalmış",
+            "Yok",
+            "Spontan",
+            "Retansiyone",
+            "Yeniden dolum"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Tmax (dk)",
+            "Sekresyon fraksiyonu (%)",
+            "Tutulum oranı",
+            "Stimülasyon zamanı (dk)",
+            "Oral kavite aktivitesi"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hepatobiliyer",
+      "exams": [
+        "7.2",
+        "7.3",
+        "7.13"
+      ],
+      "fields": [
+        {
+          "label": "Ekstraksiyon",
+          "options": [
+            "Hızlı",
+            "Gecikmiş",
+            "Heterojen",
+            "İleri azalmış",
+            "Kan havuzu persistan"
+          ]
+        },
+        {
+          "label": "Vizüalizasyon",
+          "options": [
+            "İntrahepatik safra yolu",
+            "Koledok",
+            "Safra kesesi",
+            "Duodenum",
+            "İnce bağırsak",
+            "Ekstrabiliyer alan",
+            "Cerrahi dren"
+          ]
+        },
+        {
+          "label": "Transit",
+          "options": [
+            "Normal",
+            "Gecikmiş",
+            "İzlenmedi",
+            "Retrograd",
+            "Kaçak"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Safra kesesi vizüalizasyon süresi (dk)",
+            "Bağırsak vizüalizasyon süresi (dk)",
+            "GBEF (%)",
+            "Hepatik ekstraksiyon",
+            "Gelecek karaciğer kalıntısı fonksiyonu (%)",
+            "Bilirubin"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Gastrointestinal dinamik",
+      "exams": [
+        "7.4",
+        "7.5",
+        "7.6",
+        "7.7",
+        "7.8",
+        "7.12",
+        "11.4"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Mide fundus",
+            "Korpus",
+            "Antrum",
+            "Duodenum",
+            "Jejunum",
+            "İleum",
+            "Sağ alt kadran",
+            "Çekum",
+            "Asendan kolon",
+            "Transvers kolon",
+            "Desendan kolon",
+            "Sigmoid",
+            "Rektum",
+            "Özofagus proksimal",
+            "Özofagus distal"
+          ]
+        },
+        {
+          "label": "Dinamik patern",
+          "options": [
+            "Eş zamanlı ortaya çıkış",
+            "Zamanla artan",
+            "Sabit odak",
+            "Yer değiştiren",
+            "Antegrad yayılım",
+            "Retrograd yayılım",
+            "İntermittan",
+            "Gecikmiş görünüm",
+            "Ekstravazasyon",
+            "Retansiyon",
+            "Hızlı boşalma",
+            "Yavaş boşalma"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "İlk görünüm zamanı",
+            "Gastrik retansiyon 1. saat (%)",
+            "2. saat (%)",
+            "4. saat (%)",
+            "Rawdata T1/2 (dk)",
+            "Fit T1/2 (dk)",
+            "Öğün tüketim oranı (%)",
+            "Çekuma ulaşma süresi",
+            "Kolonik geometrik merkez"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Lenfatik",
+      "exams": [
+        "8.1",
+        "8.2",
+        "8.3",
+        "8.4",
+        "11.7"
+      ],
+      "fields": [
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Aksiller",
+            "İnternal mammarian",
+            "İnterpektoral",
+            "Servikal",
+            "Supraklavikular",
+            "İnguinal",
+            "Popliteal",
+            "İliak",
+            "Pelvik",
+            "Mezenterik",
+            "Interval nod",
+            "Plevral",
+            "Peritoneal"
+          ]
+        },
+        {
+          "label": "Drenaj paterni",
+          "options": [
+            "Normal lenfatik geçiş",
+            "Gecikmiş",
+            "Yok",
+            "Kollateral",
+            "Dermal backflow",
+            "Çoklu havza",
+            "Kontralateral",
+            "Doğrudan sentinel",
+            "İkinci istasyon olası",
+            "Ekstralenfatik kaçak"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "İlk nodal vizüalizasyon zamanı",
+            "Nod sayısı",
+            "Drenaj havzası sayısı",
+            "Egzersiz sonrası değişim"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Enfeksiyon",
+      "exams": [
+        "9.1",
+        "9.2",
+        "9.3",
+        "11.8"
+      ],
+      "fields": [
+        {
+          "label": "Zamansal değişim",
+          "options": [
+            "Artan",
+            "Azalan",
+            "Stabil",
+            "Belirsiz",
+            "Seri ölçüm uygun değil"
+          ]
+        },
+        {
+          "label": "İlik uyumu",
+          "options": [
+            "Lökosit-ilik uyumlu",
+            "Lökosit-ilik uyumsuz",
+            "İlik çalışması yok",
+            "İlik dağılımı değişmiş"
+          ]
+        },
+        {
+          "label": "Lokalizasyon",
+          "options": [
+            "Kemik korteksi",
+            "Medüller alan",
+            "Yumuşak doku",
+            "Eklem",
+            "Protez arayüzü",
+            "Vasküler greft",
+            "Koleksiyon",
+            "Cerrahi loju"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Moleküler onkoloji",
+      "exams": [
+        "10.1",
+        "10.2",
+        "10.3",
+        "10.4",
+        "10.7",
+        "10.8",
+        "11.9"
+      ],
+      "fields": [
+        {
+          "label": "Avidite",
+          "options": [
+            "Ajan-avid",
+            "Nonavid",
+            "Heterojen",
+            "Fizyolojik",
+            "Belirsiz",
+            "Referanstan düşük",
+            "Referansa eşit",
+            "Referanstan yüksek"
+          ]
+        },
+        {
+          "label": "Lezyon tipi",
+          "options": [
+            "Primer kitle",
+            "Lenf nodu",
+            "Kemik lezyonu",
+            "Kemik iliği tutulumu",
+            "Karaciğer lezyonu",
+            "Akciğer nodülü",
+            "Peritoneal implant",
+            "Yumuşak doku lezyonu",
+            "Operasyon lojunda odak",
+            "Ganglion",
+            "Benign taklitçi"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Curie skoru (yalnız MIBG)",
+            "SIOPEN skoru (yalnız MIBG)",
+            "Krenning derecesi (SSTR)",
+            "Organ absorbe dozu (Gy, uygun dozimetri)",
+            "Lezyon absorbe dozu (Gy, uygun dozimetri)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Radyoembolizasyon",
+      "exams": [
+        "10.5",
+        "10.6"
+      ],
+      "fields": [
+        {
+          "label": "Dağılım",
+          "options": [
+            "Hedef segment",
+            "Hedef lob",
+            "Tümör baskın",
+            "Normal karaciğer baskın",
+            "Hedef dışı karaciğer",
+            "Gastrik",
+            "Duodenal",
+            "Safra kesesi",
+            "Pulmoner",
+            "Belirsiz"
+          ]
+        },
+        {
+          "label": "Ölçüm",
+          "options": [
+            "Akciğer şant fraksiyonu (%)",
+            "Tümör/normal karaciğer oranı",
+            "Hedef hacim (mL)",
+            "Absorbe doz (Gy, valide yöntem)",
+            "Kateter lokalizasyonu"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Diğer özel tetkikler",
+      "exams": [
+        "7.9",
+        "7.10",
+        "7.11",
+        "11.1",
+        "11.2",
+        "11.3",
+        "11.5"
+      ],
+      "fields": [
+        {
+          "label": "Özel lokalizasyon",
+          "options": [
+            "Karaciğer segmenti",
+            "Dalak loju",
+            "Pankreas kuyruğu",
+            "Torakal splenozis",
+            "Lakrimal kese",
+            "Nazolakrimal kanal",
+            "Nazal kavite",
+            "Testis",
+            "Hemiskrotum",
+            "Peritoneal kavite",
+            "Plevral kavite",
+            "Karın duvarı",
+            "Kateter tüneli",
+            "Vasküler malformasyon"
+          ]
+        },
+        {
+          "label": "Özel dinamik patern",
+          "options": [
+            "Erken kan havuzu",
+            "Geç kan havuzu dolumu",
+            "Kolloid shift",
+            "Hasarlı eritrosit tutulumu",
+            "Drenaj gecikmesi",
+            "Ekstraperitoneal geçiş",
+            "Perfüzyon kaybı",
+            "Hiperemi"
+          ]
+        }
+      ]
+    }
+  ],
+  "guideV2": [
+    "(...) alanlarını gerçek hasta verisiyle doldurun; alternatif seçeneklerden yalnızca gözlenen bulguları seçin. Hazır ifadeler bir otomatik tanı sistemi değildir. Kantitatif ölçümler ajan, protokol, cihaz, yazılım ve yerel referanslarla birlikte yorumlanmalıdır. BT morfolojisi yalnız uygun anatomik görüntü mevcutsa kullanılır.",
+    "Konvansiyonel gama kamera incelemeleri ve seçilmiş tedavi sonrası emisyon görüntülemeleri. PET incelemeleri, yalnız laboratuvar numunesi ölçümüne dayalı testler ve tüm olası nadir varyantlar kapsam dışıdır. Klinik örnekler bağımsız olarak valide edilmemiştir.",
+    "V1 metinleri önceki PDF’den aktarılmıştır. V2 cümleleri özgün klinik örneklerdir; TSNM, SNMMI ve ASNC kılavuz dizinleri ile önceki kaynaklar başvuru amacıyla verilmiştir. Her ifade için ayrı kılavuz doğrulaması yapılmamıştır."
   ]
 };

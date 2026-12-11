@@ -170,7 +170,7 @@ function card(item) {
     link.setAttribute('aria-label', item.source.label + ' kılavuz kaynağı');
     attribution.append(link);
   } else {
-    attribution.textContent = 'PDF s. ' + item.page;
+    attribution.textContent = (item.edition || 'PDF') + ' s. ' + item.page;
   }
   footer.append(attribution);
   node.append(footer);
@@ -212,6 +212,30 @@ function sourceList(sources) {
   return list;
 }
 
+function examOptions(number) {
+  const menu = element('details', 'panel exam-options');
+  menu.append(element('summary', '', 'Tetkike uygun seçimler'));
+  for (const group of library.menuGroups) {
+    if (group.exams.length && !group.exams.includes(number)) continue;
+    const category = element('details');
+    category.append(element('summary', '', group.title));
+    category.addEventListener('toggle', () => {
+      if (!category.open || category.childElementCount > 1) return;
+      for (const field of group.fields) {
+        const row = element('div', 'option-field');
+        const choices = element('div', 'option-choices');
+        choices.append(...field.options.map(option =>
+          button('secondary', option, '', () => copy(option, field.label))
+        ));
+        row.append(element('h3', '', field.label), choices);
+        category.append(row);
+      }
+    });
+    menu.append(category);
+  }
+  return menu;
+}
+
 function render() {
   content.replaceChildren();
   const terms = folded(search.value).trim().split(/\s+/).filter(Boolean);
@@ -241,13 +265,31 @@ function render() {
   const region = element('section', 'block');
   region.append(element('h2', '', block.sub));
   if (block.context.length) region.append(element('p', 'exam-context', block.context.join(' ')));
-  if (count) grid(block.items, region);
+  if (block.number) {
+    region.append(examOptions(block.number));
+    for (const [edition, label] of [['V2', 'Yeni ifadeler · V2'], ['V1', 'Önceki ifadeler · V1']]) {
+      const items = block.items.filter(item => (item.edition || 'V1') === edition);
+      if (!items.length) continue;
+      const group = element('section', 'phrase-group');
+      group.append(element('h3', '', label));
+      grid(items, group);
+      region.append(group);
+    }
+  } else if (count) {
+    grid(block.items, region);
+  }
+  if (block.examples) {
+    const examples = element('details', 'panel');
+    examples.append(element('summary', '', 'Cümle oluşturma sırası ve örnekler'));
+    examples.append(...block.examples.map(text => element('p', '', text)));
+    region.append(examples);
+  }
   if (block.notes.length) region.append(element('p', 'note', block.notes.join(' ')));
   if (block.sources) {
     region.append(sourceList(block.sources));
     const guide = element('details', 'panel');
     guide.append(element('summary', '', 'PDF’deki kullanım rehberi'));
-    guide.append(...library.guide.map(text => element('p', '', text)));
+    guide.append(...library.guideV2.map(text => element('p', '', text)));
     region.append(guide);
   }
   content.append(region);
