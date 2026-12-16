@@ -1,6 +1,6 @@
-const cacheName = 'pet-library-v6';
+const cacheName = 'pet-library-v7';
 const files = [
-  './', './index.html', './app.js?v=6', './library.js?v=4', './pitfalls.js?v=6',
+  './', './index.html', './app.js?v=7', './library.js?v=4', './pitfalls.js?v=6',
   './style.css?v=6', './manifest.webmanifest', './icon-192.png', './icon-512.png',
   './rehber.html', './guide.css?v=6', './guide-data.js?v=6', './guide-index.js?v=6',
   './guide-page.js?v=6', './rehber-kaynak.pdf', './rehber-sema-7.webp', './rehber-sema-25.webp',

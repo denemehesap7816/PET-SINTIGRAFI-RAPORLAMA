@@ -203,7 +203,6 @@ function renderPitfalls(tracers) {
         if (first.description) row.append(element('p', 'pitfall-context', first.description));
         for (const source of sources) row.append(element('p', '', source.text));
       }
-      row.append(anchor('Rehber · PDF s. ' + first.page, guideSourceLink(first.id), 'pitfall-source'));
       list.append(row);
     }
   }
