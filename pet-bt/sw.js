@@ -1,5 +1,5 @@
-const cacheName = 'pet-library-v4';
-const files = ['./', './index.html', './app.js?v=4', './library.js?v=4', './style.css?v=4', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const cacheName = 'pet-library-v5';
+const files = ['./', './index.html', './app.js?v=5', './library.js?v=4', './pitfalls.js?v=5', './style.css?v=5', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', event => {
   const requests = files.map(file => new Request(file, { cache: 'reload' }));
   event.waitUntil(caches.open(cacheName)

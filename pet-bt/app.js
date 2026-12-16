@@ -54,6 +54,23 @@ const entries = sections.flatMap(group => group.blocks.flatMap(block => block.it
   ...item, context: [group.title, block.sub, block.title].filter(Boolean).join(' › ')
 }))));
 
+const pitfallsBySection = new Map(sections.map(group => {
+  const bySubsection = new Map();
+  for (const sub of new Set(group.blocks.map(block => block.sub))) {
+    const context = [group.title, sub].filter(Boolean).join(' › ');
+    const tracers = petPitfalls[group.id]?.[sub] ?? {};
+    const items = Object.entries(tracers).flatMap(([tracer, rows]) => rows.map(([page, label, text]) => ({
+      tracer, page, label, text, context,
+      searchText: folded(['İnciler ve Tuzaklar', tracer, label, text, context].join(' '))
+    })));
+    bySubsection.set(sub, items);
+  }
+  return [group.id, bySubsection];
+}));
+const pitfallEntries = Array.from(pitfallsBySection.values()).flatMap(bySubsection =>
+  Array.from(bySubsection.values()).flat()
+);
+
 function folded(text) {
   return text.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ı', 'i');
 }
@@ -182,6 +199,29 @@ function grid(items, parent) {
   parent.append(node);
 }
 
+function renderPitfalls(items, showContext = false, open = false) {
+  const panel = element('details', 'panel pitfalls');
+  panel.open = open;
+  panel.append(
+    element('summary', '', 'İnciler ve Tuzaklar · ' + items.length + ' kayıt'),
+    element('p', 'pitfall-source', 'Kaynak · PET/BT görüntülemede inciler ve tuzaklar (PDF)')
+  );
+  const lists = new Map();
+  for (const item of items) {
+    if (!lists.has(item.tracer)) {
+      const list = element('ol', 'pitfall-list');
+      lists.set(item.tracer, list);
+      panel.append(element('h2', '', item.tracer), list);
+    }
+    const row = element('li');
+    row.append(element('h3', '', item.label));
+    if (showContext) row.append(element('p', 'pitfall-context', item.context));
+    row.append(element('p', '', item.text), element('small', '', 'PDF s. ' + item.page));
+    lists.get(item.tracer).append(row);
+  }
+  content.append(panel);
+}
+
 function renderGenerator() {
   const block = section.blocks[0];
   const panel = element('section', 'panel');
@@ -268,8 +308,14 @@ function render() {
       const haystack = folded(item.label + ' ' + item.context + ' ' + item.text);
       return terms.every(term => haystack.includes(term));
     });
-    hero(showFavorites ? 'Favoriler' : 'Arama sonuçları', matches.length + ' kayıt');
+    const matchingPitfalls = searching && !showFavorites
+      ? pitfallEntries.filter(item => terms.every(term => item.searchText.includes(term)))
+      : [];
+    hero(showFavorites ? 'Favoriler' : 'Arama sonuçları', (matches.length + matchingPitfalls.length) + ' kayıt');
+    if (matchingPitfalls.length) renderPitfalls(matchingPitfalls, true, !matches.length);
+    if (!matches.length && matchingPitfalls.length) return;
     const block = element('section', 'block');
+    if (matchingPitfalls.length) block.append(element('h2', '', 'Rapor ifadeleri'));
     if (matches.length) grid(matches, block);
     else block.append(element('p', 'empty', searching ? 'Aramanıza uygun ifade bulunamadı.' : 'Sık kullandığınız ifadeleri yıldız simgesiyle kaydedebilirsiniz.'));
     content.append(block);
@@ -298,6 +344,8 @@ function render() {
     }
     content.append(tabs);
   }
+  const pitfalls = pitfallsBySection.get(section.id).get(subsection);
+  if (pitfalls?.length) renderPitfalls(pitfalls);
   for (const block of section.blocks.filter(block => block.sub === subsection)) {
     const region = element('section', 'block');
     if (block.title || block.sub) region.append(element('h2', '', block.title || block.sub));

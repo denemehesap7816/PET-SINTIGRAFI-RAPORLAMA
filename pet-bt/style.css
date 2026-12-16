@@ -91,3 +91,15 @@ textarea{display:block;margin:8px 0 12px;resize:vertical}
 .menu-options summary{cursor:pointer;padding:12px 0;font-size:14px;color:var(--accent)}
 .menu-choices{display:flex;flex-wrap:wrap;gap:6px;padding:0 0 12px}
 .menu-choices .chip{min-height:44px;max-width:100%;white-space:normal;text-align:left}
+.pitfalls{background:#f1f8f4}
+.pitfalls summary{cursor:pointer;color:var(--accent);font-weight:700;min-height:28px}
+.pitfalls summary:focus-visible{outline:2px solid #23836d;outline-offset:4px}
+.pitfall-source,.pitfall-list small,.pitfall-context{font-size:13px;color:var(--muted)}
+.pitfall-source{margin:4px 0 16px}
+.pitfalls h2{font-size:16px;margin:18px 0 6px}
+.pitfall-list{margin:0;padding-inline-start:1.75rem}
+.pitfall-list li{padding:10px 0;border-top:1px solid var(--line)}
+.pitfall-list li::marker{color:var(--accent);font-weight:650}
+.pitfall-list h3{margin:0;font-size:15px}
+.pitfall-list p{margin:4px 0;font-size:14px;line-height:1.5}
+.pitfall-list .pitfall-context{font-size:13px}
