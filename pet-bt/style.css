@@ -94,8 +94,8 @@ textarea{display:block;margin:8px 0 12px;resize:vertical}
 .pitfalls{background:#f1f8f4}
 .pitfalls summary{cursor:pointer;color:var(--accent);font-weight:700;min-height:28px}
 .pitfalls summary:focus-visible{outline:2px solid #23836d;outline-offset:4px}
-.pitfall-source,.pitfall-list small,.pitfall-context{font-size:13px;color:var(--muted)}
-.pitfall-source{margin:4px 0 16px}
+.pitfall-context{font-size:13px;color:var(--muted)}
+.pitfall-source{display:inline-block;margin:4px 0;color:var(--accent);font-size:13px;text-underline-offset:2px}
 .pitfalls h2{font-size:16px;margin:18px 0 6px}
 .pitfall-list{margin:0;padding-inline-start:1.75rem}
 .pitfall-list li{padding:10px 0;border-top:1px solid var(--line)}
@@ -103,3 +103,15 @@ textarea{display:block;margin:8px 0 12px;resize:vertical}
 .pitfall-list h3{margin:0;font-size:15px}
 .pitfall-list p{margin:4px 0;font-size:14px;line-height:1.5}
 .pitfall-list .pitfall-context{font-size:13px}
+.pitfall-result-title{color:var(--accent);font-weight:700;text-underline-offset:2px}
+.pitfall-details{font-size:14px;margin:8px 0}
+.pitfall-details dt{font-weight:650}
+.pitfall-details dd{margin:0 0 6px}
+.guide-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:8px 12px;border-radius:9px;background:#e7f3ed;color:var(--accent);font-size:13px;font-weight:750;text-decoration:none;text-align:center}
+.guide-link:hover{background:#d7eadf}
+.guide-link:focus-visible{outline:2px solid #23836d;outline-offset:3px}
+@media(max-width:760px){
+ .toolbar{display:grid;grid-template-columns:minmax(0,1fr) auto}
+ .search{width:100%}
+ .guide-link{grid-column:1/-1}
+}

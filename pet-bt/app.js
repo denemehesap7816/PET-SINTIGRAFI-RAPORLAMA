@@ -54,27 +54,6 @@ const entries = sections.flatMap(group => group.blocks.flatMap(block => block.it
   ...item, context: [group.title, block.sub, block.title].filter(Boolean).join(' › ')
 }))));
 
-const pitfallsBySection = new Map(sections.map(group => {
-  const bySubsection = new Map();
-  for (const sub of new Set(group.blocks.map(block => block.sub))) {
-    const context = [group.title, sub].filter(Boolean).join(' › ');
-    const tracers = petPitfalls[group.id]?.[sub] ?? {};
-    const items = Object.entries(tracers).flatMap(([tracer, rows]) => rows.map(([page, label, text]) => ({
-      tracer, page, label, text, context,
-      searchText: folded(['İnciler ve Tuzaklar', tracer, label, text, context].join(' '))
-    })));
-    bySubsection.set(sub, items);
-  }
-  return [group.id, bySubsection];
-}));
-const pitfallEntries = Array.from(pitfallsBySection.values()).flatMap(bySubsection =>
-  Array.from(bySubsection.values()).flat()
-);
-
-function folded(text) {
-  return text.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '').replaceAll('ı', 'i');
-}
-
 function notify(message) {
   const toast = document.querySelector('#toast');
   toast.textContent = message;
@@ -199,26 +178,58 @@ function grid(items, parent) {
   parent.append(node);
 }
 
-function renderPitfalls(items, showContext = false, open = false) {
+function renderPitfalls(tracers) {
   const panel = element('details', 'panel pitfalls');
-  panel.open = open;
+  const count = Object.values(tracers).reduce((sum, references) => sum + references.length, 0);
   panel.append(
-    element('summary', '', 'İnciler ve Tuzaklar · ' + items.length + ' kayıt'),
-    element('p', 'pitfall-source', 'Kaynak · PET/BT görüntülemede inciler ve tuzaklar (PDF)')
+    element('summary', '', 'Bölgeye ait İnciler ve Tuzaklar · ' + count + ' kayıt'),
+    anchor('Tüm PET/BT rehberini aç', './rehber.html', 'pitfall-source')
   );
-  const lists = new Map();
-  for (const item of items) {
-    if (!lists.has(item.tracer)) {
-      const list = element('ol', 'pitfall-list');
-      lists.set(item.tracer, list);
-      panel.append(element('h2', '', item.tracer), list);
+  for (const [tracer, references] of Object.entries(tracers)) {
+    const list = element('ol', 'pitfall-list');
+    panel.append(element('h2', '', tracer), list);
+    for (const reference of references) {
+      const {label, sources} = regionalGuideReferences(reference);
+      const [first] = sources;
+      const row = element('li');
+      row.append(element('h3', '', label || first.label));
+      if (sources.length > 1 && sources.every(source => source.type === 'table')) {
+        const details = element('dl', 'pitfall-details');
+        for (const source of sources) {
+          details.append(element('dt', '', source.label), element('dd', '', source.text));
+        }
+        row.append(details);
+      } else {
+        if (first.description) row.append(element('p', 'pitfall-context', first.description));
+        for (const source of sources) row.append(element('p', '', source.text));
+      }
+      row.append(anchor('Rehber · PDF s. ' + first.page, guideSourceLink(first.id), 'pitfall-source'));
+      list.append(row);
     }
-    const row = element('li');
-    row.append(element('h3', '', item.label));
-    if (showContext) row.append(element('p', 'pitfall-context', item.context));
-    row.append(element('p', '', item.text), element('small', '', 'PDF s. ' + item.page));
-    lists.get(item.tracer).append(row);
   }
+  content.append(panel);
+}
+
+function anchor(label, href, className) {
+  const link = element('a', className, label);
+  link.href = href;
+  return link;
+}
+
+function renderGuideMatches(items) {
+  const panel = element('section', 'panel pitfalls');
+  panel.append(element('h2', '', 'Rehber sonuçları · ' + items.length + ' kayıt'));
+  const list = element('ol', 'pitfall-list');
+  for (const item of items.slice(0, 4)) {
+    const row = element('li');
+    row.append(
+      anchor(item.label, guideSourceLink(item.id), 'pitfall-result-title'),
+      element('p', 'pitfall-context', item.context + ' · PDF s. ' + item.page),
+      element('p', '', item.text)
+    );
+    list.append(row);
+  }
+  panel.append(list, anchor('Rehberdeki tüm sonuçları aç', './rehber.html?ara=' + encodeURIComponent(search.value), 'pitfall-source'));
   content.append(panel);
 }
 
@@ -296,7 +307,7 @@ function renderMenuOptions() {
 
 function render() {
   content.replaceChildren();
-  const terms = folded(search.value).trim().split(/\s+/).filter(Boolean);
+  const terms = petSearchTerms(search.value);
   const searching = terms.length > 0;
   favoritesButton.setAttribute('aria-pressed', String(showFavorites));
   for (const [id, control] of navButtons) {
@@ -305,14 +316,12 @@ function render() {
   if (searching || showFavorites) {
     const matches = entries.filter(item => {
       if (showFavorites && !favoriteIds.has(item.id)) return false;
-      const haystack = folded(item.label + ' ' + item.context + ' ' + item.text);
+      const haystack = foldPetText(item.label + ' ' + item.context + ' ' + item.text);
       return terms.every(term => haystack.includes(term));
     });
-    const matchingPitfalls = searching && !showFavorites
-      ? pitfallEntries.filter(item => terms.every(term => item.searchText.includes(term)))
-      : [];
+    const matchingPitfalls = searching && !showFavorites ? matchingGuideEntries(terms) : [];
     hero(showFavorites ? 'Favoriler' : 'Arama sonuçları', (matches.length + matchingPitfalls.length) + ' kayıt');
-    if (matchingPitfalls.length) renderPitfalls(matchingPitfalls, true, !matches.length);
+    if (matchingPitfalls.length) renderGuideMatches(matchingPitfalls);
     if (!matches.length && matchingPitfalls.length) return;
     const block = element('section', 'block');
     if (matchingPitfalls.length) block.append(element('h2', '', 'Rapor ifadeleri'));
@@ -344,8 +353,8 @@ function render() {
     }
     content.append(tabs);
   }
-  const pitfalls = pitfallsBySection.get(section.id).get(subsection);
-  if (pitfalls?.length) renderPitfalls(pitfalls);
+  const pitfalls = petPitfalls[section.id]?.[subsection];
+  if (pitfalls) renderPitfalls(pitfalls);
   for (const block of section.blocks.filter(block => block.sub === subsection)) {
     const region = element('section', 'block');
     if (block.title || block.sub) region.append(element('h2', '', block.title || block.sub));
